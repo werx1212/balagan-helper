@@ -1,0 +1,9264 @@
+{
+ "source": "battlepass.ru, 21-23.12.2026",
+ "heroes": {
+  "Legion Commander": {
+   "delta": 9.6,
+   "items": {
+    "Assault Cuirass": 48.7,
+    "Ristul's Devotion": 41.6,
+    "Aghanim's Scepter": 38.7,
+    "Daedalus": 37.3,
+    "Satanic": 30.3,
+    "Sange and Yasha": 27.3,
+    "Radiance": 13.6,
+    "Watcher's Gaze": 17.5,
+    "Giant's Ring": 14.5,
+    "Havoc Hammer": 10.4,
+    "Spell Prism": 9.9
+   },
+   "boots": {
+    "Sabatons of Mordiggian": 53.0,
+    "Power Treads": 14.3,
+    "Phase Boots": 10.2,
+    "Treads of Ermacor": 9.5
+   },
+   "builds": [
+    {
+     "name": "Gladiators, Unite!",
+     "share": 53,
+     "delta": 3.2,
+     "souvenir": "Commander's Warhorn",
+     "trinkets": "перезарядка, урон за убитого крипа, радиус",
+     "items": {
+      "Daedalus": 58,
+      "Ristul's Devotion": 38,
+      "Echo Sabre": 31,
+      "Satanic": 27,
+      "Spell Prism": 23,
+      "Assault Cuirass": 22
+     },
+     "boots": {
+      "Sabatons of Mordiggian": 35
+     },
+     "start": {
+      "Commander's Warhorn": 28.3,
+      "Stonehall Gauntlet": 18.2
+     },
+     "souvenirs": {
+      "Stonehall Gauntlet": 26.9,
+      "Bronze Legion Emblem": 21.1,
+      "Pyrebrand": 13.7
+     },
+     "trinket_shares": [
+      [
+       "Gladiators, Unite!",
+       "Перезарядка",
+       92.3
+      ],
+      [
+       "Gladiators, Unite!",
+       "Доп. урон за убитого крипа",
+       80
+      ],
+      [
+       "Gladiators, Unite!",
+       "Радиус",
+       72.2
+      ],
+      [
+       "Moment of Courage",
+       "Доля урона от атаки",
+       47.6
+      ],
+      [
+       "Moment of Courage",
+       "Вампиризм",
+       42.8
+      ],
+      [
+       "Augment Amplifier",
+       "Сила остальных примочек предмета",
+       46.4
+      ],
+      [
+       "Item Base Stats",
+       "Характеристики и пассивные способности предмета",
+       43.2
+      ]
+     ]
+    },
+    {
+     "name": "Moment of Courage",
+     "share": 23,
+     "delta": -1.6,
+     "souvenir": "Stonehall Gauntlet",
+     "trinkets": "доля урона от атаки, вампиризм",
+     "items": {
+      "Daedalus": 72,
+      "Echo Sabre": 39,
+      "Satanic": 36,
+      "Ristul's Devotion": 30,
+      "Assault Cuirass": 23,
+      "Watcher's Gaze": 20
+     },
+     "boots": {
+      "Sabatons of Mordiggian": 43
+     },
+     "start": {
+      "Stonehall Gauntlet": 29.5,
+      "Bronze Legion Emblem": 18.5
+     },
+     "souvenirs": {
+      "Commander's Warhorn": 24.1,
+      "Bronze Legion Emblem": 22.6,
+      "Snowball from Cobalt": 11.2
+     },
+     "trinket_shares": [
+      [
+       "Moment of Courage",
+       "Доля урона от атаки",
+       90
+      ],
+      [
+       "Moment of Courage",
+       "Вампиризм",
+       82.5
+      ],
+      [
+       "Gladiators, Unite!",
+       "Перезарядка",
+       52.2
+      ],
+      [
+       "Gladiators, Unite!",
+       "Радиус",
+       39.2
+      ],
+      [
+       "Item Base Stats",
+       "Характеристики и пассивные способности предмета",
+       45.5
+      ],
+      [
+       "Augment Amplifier",
+       "Сила остальных примочек предмета",
+       43.7
+      ]
+     ]
+    },
+    {
+     "name": "Gladiators, Unite! + Moment of Courage",
+     "share": 8,
+     "delta": 3.6,
+     "souvenir": "Stonehall Gauntlet",
+     "trinkets": "доля урона от атаки, перезарядка, вампиризм, урон за убитого крипа",
+     "items": {
+      "Daedalus": 78,
+      "Echo Sabre": 41,
+      "Ristul's Devotion": 39,
+      "Satanic": 36,
+      "Assault Cuirass": 26,
+      "Watcher's Gaze": 21
+     },
+     "boots": {
+      "Sabatons of Mordiggian": 45
+     },
+     "start": {
+      "Stonehall Gauntlet": 26.6,
+      "Commander's Warhorn": 25.6
+     },
+     "souvenirs": {
+      "Commander's Warhorn": 34.6,
+      "Bronze Legion Emblem": 20.6,
+      "Snowball from Cobalt": 11.7
+     },
+     "trinket_shares": [
+      [
+       "Moment of Courage",
+       "Доля урона от атаки",
+       89.6
+      ],
+      [
+       "Gladiators, Unite!",
+       "Перезарядка",
+       87.5
+      ],
+      [
+       "Moment of Courage",
+       "Вампиризм",
+       82.1
+      ],
+      [
+       "Gladiators, Unite!",
+       "Доп. урон за убитого крипа",
+       71.8
+      ],
+      [
+       "Item Base Stats",
+       "Характеристики и пассивные способности предмета",
+       47.6
+      ],
+      [
+       "Augment Amplifier",
+       "Сила остальных примочек предмета",
+       46.5
+      ]
+     ]
+    },
+    {
+     "name": "Overwhelming Odds",
+     "share": 9,
+     "delta": -10.4,
+     "souvenir": "Bronze Legion Emblem",
+     "trinkets": "скорость атаки, перезарядка, урон за крипа",
+     "items": {
+      "Daedalus": 60,
+      "Ristul's Devotion": 33,
+      "Satanic": 31,
+      "Echo Sabre": 25,
+      "Assault Cuirass": 24,
+      "Watcher's Gaze": 18
+     },
+     "boots": {
+      "Sabatons of Mordiggian": 36
+     },
+     "start": {
+      "Bronze Legion Emblem": 29.5,
+      "Stonehall Gauntlet": 18.5
+     },
+     "souvenirs": {
+      "Stonehall Gauntlet": 27.6,
+      "Commander's Warhorn": 24.8,
+      "Pyrebrand": 12.9
+     },
+     "trinket_shares": [
+      [
+       "Overwhelming Odds",
+       "Доп. скорость атаки",
+       70.8
+      ],
+      [
+       "Overwhelming Odds",
+       "Перезарядка",
+       65.2
+      ],
+      [
+       "Overwhelming Odds",
+       "Урон за крипа",
+       64
+      ],
+      [
+       "Gladiators, Unite!",
+       "Перезарядка",
+       50.5
+      ],
+      [
+       "Moment of Courage",
+       "Доля урона от атаки",
+       49.7
+      ],
+      [
+       "Moment of Courage",
+       "Вампиризм",
+       45.7
+      ],
+      [
+       "Gladiators, Unite!",
+       "Радиус",
+       39.9
+      ],
+      [
+       "Augment Amplifier",
+       "Сила остальных примочек предмета",
+       40.2
+      ],
+      [
+       "Item Base Stats",
+       "Характеристики и пассивные способности предмета",
+       39.2
+      ]
+     ]
+    }
+   ],
+   "souvenirs": [
+    "Stonehall Gauntlet",
+    "Bronze Legion Emblem",
+    "Aziyog Scythe",
+    "Old Pebble"
+   ],
+   "abilities": [
+    "Gladiators, Unite!",
+    "Moment of Courage",
+    "Outfight Them!",
+    "Overwhelming Odds",
+    "Press The Attack"
+   ]
+  },
+  "Snapfire": {
+   "delta": 6.9,
+   "items": {
+    "Daedalus": 58.5,
+    "Hydra's Breath": 46.0,
+    "Satanic": 33.8,
+    "Octarine Core": 29.7,
+    "Mjollnir": 26.6,
+    "Kaya and Sange": 20.6,
+    "Desolator": 17.9,
+    "Watcher's Gaze": 29.7,
+    "Ballista": 15.7,
+    "Spell Prism": 11.6
+   },
+   "boots": {
+    "Power Treads": 31.3,
+    "Phase Boots": 23.0,
+    "Boots of Speed": 6.9,
+    "Treads of Ermacor": 15.8,
+    "Slippers of the Abyss": 9.8
+   },
+   "builds": [
+    {
+     "name": "Lil' Shredder",
+     "share": 89,
+     "delta": 1.7,
+     "souvenir": "Spread Shooter",
+     "trinkets": "число атак, перезарядка, базовый урон",
+     "items": {
+      "Daedalus": 81,
+      "Ballista": 50,
+      "Satanic": 43,
+      "Watcher's Gaze": 34,
+      "Hydra's Breath": 29,
+      "Desolator": 20
+     },
+     "boots": {
+      "Treads of Ermacor": 35
+     },
+     "start": {
+      "Spread Shooter": 26.4
+     },
+     "souvenirs": {
+      "Dragon Shells": 13.1,
+      "Nightsilver Glaive": 10.6,
+      "Autocannon": 10.3
+     },
+     "trinket_shares": [
+      [
+       "Lil' Shredder",
+       "Число атак",
+       92.8
+      ],
+      [
+       "Lil' Shredder",
+       "Перезарядка",
+       87.5
+      ],
+      [
+       "Lil' Shredder",
+       "Базовый урон",
+       79.8
+      ],
+      [
+       "Augment Amplifier",
+       "Сила остальных примочек предмета",
+       56.8
+      ],
+      [
+       "Item Base Stats",
+       "Характеристики и пассивные способности предмета",
+       49.5
+      ]
+     ]
+    }
+   ],
+   "souvenirs": [
+    "Spread Shooter",
+    "Dragon Shells",
+    "Autocannon",
+    "Nightsilver Glaive"
+   ],
+   "abilities": [
+    "Boomstick",
+    "Firesnap Cookie",
+    "Lil' Shredder",
+    "Mortimer Kisses",
+    "Scatterblast"
+   ]
+  },
+  "Sniper": {
+   "delta": -3.8,
+   "items": {
+    "Hydra's Breath": 70.1,
+    "Daedalus": 68.1,
+    "Satanic": 43.4,
+    "Mjollnir": 42.5,
+    "Butterfly": 31.8,
+    "Moon Shard": 25.6,
+    "Aghanim's Scepter": 19.8,
+    "Ballista": 17.5,
+    "Watcher's Gaze": 15.8,
+    "Spell Prism": 3.9
+   },
+   "boots": {
+    "Power Treads": 38.2,
+    "Phase Boots": 9.2,
+    "Sabatons of Mordiggian": 8.3,
+    "Treads of Ermacor": 22.1,
+    "Slippers of the Abyss": 11.2
+   },
+   "builds": [
+    {
+     "name": "Headshot",
+     "share": 33,
+     "delta": 0.3,
+     "souvenir": "Flak Bombs",
+     "trinkets": "урон, шанс",
+     "items": {
+      "Daedalus": 80,
+      "Hydra's Breath": 57,
+      "Satanic": 35,
+      "Ballista": 31,
+      "Moon Shard": 24,
+      "Mjollnir": 24
+     },
+     "boots": {
+      "Treads of Ermacor": 38
+     },
+     "start": {
+      "Flak Bombs": 16,
+      "Sawed-off Barrel": 14.6
+     },
+     "souvenirs": {
+      "Drum Magazine": 20.5,
+      "Training Scope": 18.8,
+      "Sawed-off Barrel": 16.7
+     },
+     "trinket_shares": [
+      [
+       "Headshot",
+       "Урон",
+       83.6
+      ],
+      [
+       "Headshot",
+       "Шанс",
+       81.8
+      ],
+      [
+       "Take Aim",
+       "Доп. дальность атаки при активации",
+       48.6
+      ],
+      [
+       "Take Aim",
+       "Длительность",
+       41.7
+      ],
+      [
+       "Assassinate",
+       "Урон",
+       37.3
+      ],
+      [
+       "Assassinate",
+       "Перезарядка",
+       36.3
+      ],
+      [
+       "Augment Amplifier",
+       "Сила остальных примочек предмета",
+       50.4
+      ],
+      [
+       "Item Base Stats",
+       "Характеристики и пассивные способности предмета",
+       44.8
+      ]
+     ]
+    },
+    {
+     "name": "Take Aim",
+     "share": 29,
+     "delta": 0.7,
+     "souvenir": "Drum Magazine",
+     "trinkets": "дальность атаки, длительность",
+     "items": {
+      "Daedalus": 80,
+      "Hydra's Breath": 57,
+      "Satanic": 37,
+      "Ballista": 31,
+      "Mjollnir": 22,
+      "Moon Shard": 22
+     },
+     "boots": {
+      "Treads of Ermacor": 37
+     },
+     "start": {
+      "Drum Magazine": 23.9,
+      "Flak Bombs": 14.7
+     },
+     "souvenirs": {
+      "Training Scope": 18.6,
+      "Flak Bombs": 17.3,
+      "Gatling Core": 15
+     },
+     "trinket_shares": [
+      [
+       "Take Aim",
+       "Доп. дальность атаки при активации",
+       85.3
+      ],
+      [
+       "Take Aim",
+       "Длительность",
+       77.3
+      ],
+      [
+       "Headshot",
+       "Урон",
+       46.3
+      ],
+      [
+       "Headshot",
+       "Шанс",
+       45.7
+      ],
+      [
+       "Assassinate",
+       "Урон",
+       36
+      ],
+      [
+       "Augment Amplifier",
+       "Сила остальных примочек предмета",
+       48.9
+      ],
+      [
+       "Item Base Stats",
+       "Характеристики и пассивные способности предмета",
+       46.3
+      ]
+     ]
+    },
+    {
+     "name": "Assassinate",
+     "share": 19,
+     "delta": -1.3,
+     "souvenir": "Training Scope",
+     "trinkets": "урон, перезарядка",
+     "items": {
+      "Daedalus": 70,
+      "Hydra's Breath": 49,
+      "Satanic": 29,
+      "Ballista": 26,
+      "Mjollnir": 20,
+      "Aghanim's Scepter": 19
+     },
+     "boots": {
+      "Treads of Ermacor": 34
+     },
+     "start": {
+      "Training Scope": 43.7
+     },
+     "souvenirs": {
+      "Flak Bombs": 14.6,
+      "Drum Magazine": 12.9,
+      "Gatling Core": 11.2
+     },
+     "trinket_shares": [
+      [
+       "Assassinate",
+       "Урон",
+       84.1
+      ],
+      [
+       "Assassinate",
+       "Перезарядка",
+       82.9
+      ],
+      [
+       "Take Aim",
+       "Доп. дальность атаки при активации",
+       42.6
+      ],
+      [
+       "Headshot",
+       "Шанс",
+       41.8
+      ],
+      [
+       "Headshot",
+       "Урон",
+       41
+      ],
+      [
+       "Take Aim",
+       "Длительность",
+       36.7
+      ],
+      [
+       "Augment Amplifier",
+       "Сила остальных примочек предмета",
+       48.1
+      ],
+      [
+       "Training Scope",
+       "Ловкость за убийство капитана",
+       41.9
+      ]
+     ]
+    },
+    {
+     "name": "Shrapnel",
+     "share": 19,
+     "delta": -0.4,
+     "souvenir": "Flak Bombs",
+     "trinkets": "восстановление заряда, урон, радиус",
+     "items": {
+      "Daedalus": 75,
+      "Hydra's Breath": 56,
+      "Satanic": 32,
+      "Ballista": 30,
+      "Moon Shard": 23,
+      "Mjollnir": 22
+     },
+     "boots": {
+      "Treads of Ermacor": 35
+     },
+     "start": {
+      "Flak Bombs": 23.7,
+      "Training Scope": 15.4
+     },
+     "souvenirs": {
+      "Training Scope": 21,
+      "Drum Magazine": 17,
+      "Gatling Core": 14.8
+     },
+     "trinket_shares": [
+      [
+       "Shrapnel",
+       "Время восстановления заряда",
+       65.9
+      ],
+      [
+       "Shrapnel",
+       "Урон",
+       65.7
+      ],
+      [
+       "Shrapnel",
+       "Радиус",
+       65.1
+      ],
+      [
+       "Take Aim",
+       "Доп. дальность атаки при активации",
+       44.6
+      ],
+      [
+       "Headshot",
+       "Шанс",
+       44.6
+      ],
+      [
+       "Headshot",
+       "Урон",
+       44.3
+      ],
+      [
+       "Take Aim",
+       "Длительность",
+       38.7
+      ],
+      [
+       "Augment Amplifier",
+       "Сила остальных примочек предмета",
+       45.6
+      ],
+      [
+       "Item Base Stats",
+       "Характеристики и пассивные способности предмета",
+       43.7
+      ]
+     ]
+    }
+   ],
+   "souvenirs": [
+    "Training Scope",
+    "Gatling Core",
+    "Nightsilver Glaive",
+    "Sawed-off Barrel"
+   ],
+   "abilities": [
+    "Assassinate",
+    "Concussive Grenade",
+    "Headshot",
+    "Keen Scope",
+    "Shrapnel",
+    "Take Aim"
+   ]
+  },
+  "Windranger": {
+   "delta": 2.6,
+   "items": {
+    "Daedalus": 85.0,
+    "Satanic": 48.0,
+    "Hydra's Breath": 43.0,
+    "Mjollnir": 26.0,
+    "Ballista": 42.0,
+    "Watcher's Gaze": 24.0
+   },
+   "boots": {
+    "Power Treads": 42.0
+   },
+   "builds": [
+    {
+     "name": "Focus Fire",
+     "share": 60,
+     "delta": 3.6,
+     "souvenir": "Scattering Prism",
+     "trinkets": "перезарядка, длительность, снижение урона",
+     "items": {
+      "Daedalus": 85,
+      "Satanic": 48,
+      "Hydra's Breath": 43,
+      "Ballista": 42,
+      "Mjollnir": 26,
+      "Watcher's Gaze": 24
+     },
+     "boots": {
+      "Power Treads": 42
+     },
+     "start": {
+      "Scattering Prism": 26,
+      "Bladed Fletchettes": 18.5
+     },
+     "souvenirs": {
+      "Bladed Fletchettes": 27.5,
+      "Flightless Tachi": 11.6,
+      "Sunbreeze Twine": 10.7
+     },
+     "trinket_shares": [
+      [
+       "Focus Fire",
+       "Перезарядка",
+       83.8
+      ],
+      [
+       "Focus Fire",
+       "Длительность",
+       83.6
+      ],
+      [
+       "Focus Fire",
+       "Снижение урона",
+       80.6
+      ],
+      [
+       "Windrun",
+       "Перезарядка",
+       38.9
+      ],
+      [
+       "Windrun",
+       "Длительность",
+       38.7
+      ],
+      [
+       "Augment Amplifier",
+       "Сила остальных примочек предмета",
+       54.6
+      ],
+      [
+       "Item Base Stats",
+       "Характеристики и пассивные способности предмета",
+       50.1
+      ]
+     ]
+    },
+    {
+     "name": "Windrun",
+     "share": 21,
+     "delta": -3.3,
+     "souvenir": "Bladed Fletchettes",
+     "trinkets": "перезарядка, длительность, скорость передвижения",
+     "items": {
+      "Daedalus": 78,
+      "Satanic": 43,
+      "Hydra's Breath": 42,
+      "Ballista": 35,
+      "Mjollnir": 29,
+      "Watcher's Gaze": 23
+     },
+     "boots": {
+      "Power Treads": 41
+     },
+     "start": {
+      "Bladed Fletchettes": 34.5
+     },
+     "souvenirs": {
+      "Scattering Prism": 26.7,
+      "Flightless Tachi": 10.3,
+      "Behemoth's Sinew": 9.9
+     },
+     "trinket_shares": [
+      [
+       "Windrun",
+       "Перезарядка",
+       76.8
+      ],
+      [
+       "Windrun",
+       "Длительность",
+       74.9
+      ],
+      [
+       "Windrun",
+       "Доп. скорость передвижения",
+       58.2
+      ],
+      [
+       "Focus Fire",
+       "Длительность",
+       49.2
+      ],
+      [
+       "Focus Fire",
+       "Перезарядка",
+       48.4
+      ],
+      [
+       "Focus Fire",
+       "Снижение урона",
+       43.2
+      ],
+      [
+       "Augment Amplifier",
+       "Сила остальных примочек предмета",
+       49.1
+      ],
+      [
+       "Item Base Stats",
+       "Характеристики и пассивные способности предмета",
+       46.4
+      ]
+     ]
+    },
+    {
+     "name": "Powershot",
+     "share": 12,
+     "delta": -8.1,
+     "souvenir": "Behemoth's Sinew",
+     "trinkets": "урон, перезарядка, ширина стрелы",
+     "items": {
+      "Daedalus": 61,
+      "Hydra's Breath": 38,
+      "Satanic": 31,
+      "Ballista": 24,
+      "Mjollnir": 22,
+      "Trident": 21
+     },
+     "boots": {
+      "Power Treads": 47
+     },
+     "start": {
+      "Behemoth's Sinew": 32.2
+     },
+     "souvenirs": {
+      "Scattering Prism": 23,
+      "Bladed Fletchettes": 20.2,
+      "Sunbreeze Twine": 9.2
+     },
+     "trinket_shares": [
+      [
+       "Powershot",
+       "Перезарядка",
+       68.5
+      ],
+      [
+       "Powershot",
+       "Урон",
+       67.2
+      ],
+      [
+       "Powershot",
+       "Ширина стрелы",
+       66.6
+      ],
+      [
+       "Focus Fire",
+       "Длительность",
+       39.2
+      ],
+      [
+       "Focus Fire",
+       "Снижение урона",
+       36.6
+      ],
+      [
+       "Focus Fire",
+       "Перезарядка",
+       36.1
+      ],
+      [
+       "Augment Amplifier",
+       "Сила остальных примочек предмета",
+       46
+      ],
+      [
+       "Item Base Stats",
+       "Характеристики и пассивные способности предмета",
+       40.4
+      ]
+     ]
+    }
+   ],
+   "souvenirs": [],
+   "abilities": [
+    "Focus Fire",
+    "Powershot",
+    "Shackleshot",
+    "Tailwind",
+    "Windrun"
+   ]
+  },
+  "Mars": {
+   "delta": -2.7,
+   "items": {
+    "Aghanim's Scepter": 79.0,
+    "Ristul's Devotion": 55.0,
+    "Octarine Core": 25.0,
+    "Wind Waker": 25.0,
+    "Spell Prism": 51.0,
+    "Arcanist's Armor": 32.0
+   },
+   "boots": {
+    "Sabatons of Mordiggian": 29.0
+   },
+   "builds": [
+    {
+     "name": "Arena Of Blood",
+     "share": 60,
+     "delta": 3.0,
+     "souvenir": "Colosseum",
+     "trinkets": "перезарядка, восстановление союзников, урон копья",
+     "items": {
+      "Aghanim's Scepter": 79,
+      "Ristul's Devotion": 55,
+      "Spell Prism": 51,
+      "Arcanist's Armor": 32,
+      "Octarine Core": 25,
+      "Wind Waker": 25
+     },
+     "boots": {},
+     "start": {
+      "Colosseum": 27.1,
+      "Legion Standard": 17.1
+     },
+     "souvenirs": {
+      "Legion Standard": 20.6,
+      "Boomstick": 16.8,
+      "Total Rebuke": 13.5
+     },
+     "trinket_shares": [
+      [
+       "Arena Of Blood",
+       "Перезарядка",
+       92.4
+      ],
+      [
+       "Arena Of Blood",
+       "Восстановление здоровья союзников",
+       78.1
+      ],
+      [
+       "Arena Of Blood",
+       "Урон копья",
+       56.2
+      ],
+      [
+       "Bulwark",
+       "Снижение урона спереди",
+       36.8
+      ],
+      [
+       "Augment Amplifier",
+       "Сила остальных примочек предмета",
+       58.3
+      ],
+      [
+       "Item Base Stats",
+       "Характеристики и пассивные способности предмета",
+       40.9
+      ]
+     ]
+    },
+    {
+     "name": "Spear of Mars",
+     "share": 12,
+     "delta": -4.1,
+     "souvenir": "Boomstick",
+     "trinkets": "урон, перезарядка, длительность оглушения",
+     "items": {
+      "Aghanim's Scepter": 61,
+      "Ristul's Devotion": 53,
+      "Spell Prism": 37,
+      "Arcanist's Armor": 32,
+      "Wind Waker": 27,
+      "Octarine Core": 19
+     },
+     "boots": {},
+     "start": {
+      "Boomstick": 29.5
+     },
+     "souvenirs": {
+      "Colosseum": 28.2,
+      "Legion Standard": 17.4,
+      "Total Rebuke": 14.7
+     },
+     "trinket_shares": [
+      [
+       "Spear of Mars",
+       "Урон",
+       73
+      ],
+      [
+       "Spear of Mars",
+       "Перезарядка",
+       71.6
+      ],
+      [
+       "Spear of Mars",
+       "Длительность оглушения",
+       66
+      ],
+      [
+       "Arena Of Blood",
+       "Перезарядка",
+       50
+      ],
+      [
+       "Arena Of Blood",
+       "Восстановление здоровья союзников",
+       40.5
+      ],
+      [
+       "Bulwark",
+       "Снижение урона спереди",
+       36.9
+      ],
+      [
+       "Augment Amplifier",
+       "Сила остальных примочек предмета",
+       44.5
+      ],
+      [
+       "Item Base Stats",
+       "Характеристики и пассивные способности предмета",
+       36.2
+      ]
+     ]
+    },
+    {
+     "name": "God's Rebuke",
+     "share": 17,
+     "delta": -4.3,
+     "souvenir": "Total Rebuke",
+     "trinkets": "критический урон, перезарядка, урон по боссам",
+     "items": {
+      "Aghanim's Scepter": 56,
+      "Ristul's Devotion": 54,
+      "Spell Prism": 33,
+      "Arcanist's Armor": 27,
+      "Wind Waker": 24,
+      "Assault Cuirass": 18
+     },
+     "boots": {},
+     "start": {
+      "Total Rebuke": 20.4,
+      "Colosseum": 17.2
+     },
+     "souvenirs": {
+      "Colosseum": 28.5,
+      "Legion Standard": 19.5,
+      "Boomstick": 15.8
+     },
+     "trinket_shares": [
+      [
+       "God's Rebuke",
+       "Критический урон",
+       77.6
+      ],
+      [
+       "God's Rebuke",
+       "Перезарядка",
+       73.4
+      ],
+      [
+       "God's Rebuke",
+       "Доп. урон по капитанам и боссам",
+       67.5
+      ],
+      [
+       "Arena Of Blood",
+       "Перезарядка",
+       51.7
+      ],
+      [
+       "Arena Of Blood",
+       "Восстановление здоровья союзников",
+       42.4
+      ],
+      [
+       "Bulwark",
+       "Снижение урона спереди",
+       37.9
+      ],
+      [
+       "Bulwark",
+       "Штраф к скорости при активации",
+       36.7
+      ],
+      [
+       "Augment Amplifier",
+       "Сила остальных примочек предмета",
+       48.1
+      ],
+      [
+       "Item Base Stats",
+       "Характеристики и пассивные способности предмета",
+       37.5
+      ]
+     ]
+    },
+    {
+     "name": "Bulwark",
+     "share": 11,
+     "delta": -5.3,
+     "souvenir": "Legion Standard",
+     "trinkets": "снижение урона спереди, штраф к скорости",
+     "items": {
+      "Aghanim's Scepter": 62,
+      "Ristul's Devotion": 55,
+      "Spell Prism": 32,
+      "Arcanist's Armor": 31,
+      "Wind Waker": 24,
+      "Octarine Core": 19
+     },
+     "boots": {},
+     "start": {
+      "Legion Standard": 30.3,
+      "Colosseum": 18.4
+     },
+     "souvenirs": {
+      "Colosseum": 29.9,
+      "Boomstick": 15.5,
+      "Total Rebuke": 13.9
+     },
+     "trinket_shares": [
+      [
+       "Bulwark",
+       "Снижение урона спереди",
+       82
+      ],
+      [
+       "Bulwark",
+       "Штраф к скорости при активации",
+       77.9
+      ],
+      [
+       "Arena Of Blood",
+       "Перезарядка",
+       54.9
+      ],
+      [
+       "Arena Of Blood",
+       "Восстановление здоровья союзников",
+       42.7
+      ],
+      [
+       "Augment Amplifier",
+       "Сила остальных примочек предмета",
+       45.7
+      ],
+      [
+       "Item Base Stats",
+       "Характеристики и пассивные способности предмета",
+       36.8
+      ]
+     ]
+    }
+   ],
+   "souvenirs": [],
+   "abilities": [
+    "Arena Of Blood",
+    "Bulwark",
+    "Dauntless",
+    "God's Rebuke",
+    "Spear of Mars"
+   ]
+  },
+  "Kunkka": {
+   "delta": -0.2,
+   "items": {
+    "Aghanim's Scepter": 69.3,
+    "Octarine Core": 53.6,
+    "Ristul's Devotion": 38.9,
+    "Shiva's Guard": 30.6,
+    "Daedalus": 28.2,
+    "Assault Cuirass": 20.1,
+    "Satanic": 13.6,
+    "Spell Prism": 23.0,
+    "Giant's Ring": 13.7,
+    "Havoc Hammer": 10.8,
+    "Paladin Sword": 9.1,
+    "Timeless Relic": 8.3
+   },
+   "boots": {
+    "Sabatons of Mordiggian": 39.6,
+    "Phase Boots": 22.9,
+    "Power Treads": 13.6
+   },
+   "builds": [
+    {
+     "name": "Ghostship",
+     "share": 39,
+     "delta": 5.0,
+     "souvenir": "Captain's Wheel",
+     "trinkets": "перезарядка, урон, ширина",
+     "items": {
+      "Aghanim's Scepter": 71,
+      "Octarine Core": 63,
+      "Spell Prism": 49,
+      "Ristul's Devotion": 38,
+      "Wind Waker": 21,
+      "Eul's Scepter of Divinity": 17
+     },
+     "boots": {
+      "Sabatons of Mordiggian": 30
+     },
+     "start": {
+      "Captain's Wheel": 29.4
+     },
+     "souvenirs": {
+      "Tiny Boat": 23.3,
+      "Claddish Cutlass": 18.9,
+      "Sea Legs": 11
+     },
+     "trinket_shares": [
+      [
+       "Ghostship",
+       "Перезарядка",
+       89.5
+      ],
+      [
+       "Ghostship",
+       "Урон",
+       54.5
+      ],
+      [
+       "Augment Amplifier",
+       "Сила остальных примочек предмета",
+       61.2
+      ],
+      [
+       "Item Base Stats",
+       "Характеристики и пассивные способности предмета",
+       43.9
+      ]
+     ]
+    },
+    {
+     "name": "Tidebringer",
+     "share": 33,
+     "delta": -1.3,
+     "souvenir": "Claddish Cutlass",
+     "trinkets": "дополнительный урон, перезарядка, дальность прорубания",
+     "items": {
+      "Daedalus": 67,
+      "Echo Sabre": 40,
+      "Satanic": 31,
+      "Ristul's Devotion": 30,
+      "Aghanim's Scepter": 22,
+      "Octarine Core": 18
+     },
+     "boots": {
+      "Sabatons of Mordiggian": 42
+     },
+     "start": {
+      "Claddish Cutlass": 36
+     },
+     "souvenirs": {
+      "Captain's Wheel": 15.2,
+      "Tiny Boat": 12.7,
+      "Snowball from Cobalt": 10.9
+     },
+     "trinket_shares": [
+      [
+       "Tidebringer",
+       "Дополнительный урон",
+       81.4
+      ],
+      [
+       "Tidebringer",
+       "Перезарядка",
+       75.4
+      ],
+      [
+       "Tidebringer",
+       "Дальность прорубания",
+       66.8
+      ],
+      [
+       "Item Base Stats",
+       "Характеристики и пассивные способности предмета",
+       46.5
+      ],
+      [
+       "Item Extra Charge",
+       "Доп. заряды активной способности",
+       41.5
+      ]
+     ]
+    },
+    {
+     "name": "Torrent",
+     "share": 22,
+     "delta": -6.1,
+     "souvenir": "Captain's Wheel",
+     "trinkets": "урон, радиус, перезарядка",
+     "items": {
+      "Aghanim's Scepter": 58,
+      "Octarine Core": 52,
+      "Ristul's Devotion": 38,
+      "Spell Prism": 37,
+      "Wind Waker": 24,
+      "Daedalus": 18
+     },
+     "boots": {
+      "Sabatons of Mordiggian": 28
+     },
+     "start": {
+      "Captain's Wheel": 30.6,
+      "Tiny Boat": 21.2
+     },
+     "souvenirs": {
+      "Tiny Boat": 28.8,
+      "Sea Legs": 23.3,
+      "Claddish Cutlass": 13.5
+     },
+     "trinket_shares": [
+      [
+       "Torrent",
+       "Урон",
+       78.7
+      ],
+      [
+       "Torrent",
+       "Радиус",
+       66
+      ],
+      [
+       "Torrent",
+       "Перезарядка",
+       60.8
+      ],
+      [
+       "Ghostship",
+       "Перезарядка",
+       52
+      ],
+      [
+       "Ghostship",
+       "Урон",
+       37.2
+      ],
+      [
+       "Augment Amplifier",
+       "Сила остальных примочек предмета",
+       51.5
+      ],
+      [
+       "Item Base Stats",
+       "Характеристики и пассивные способности предмета",
+       37.9
+      ]
+     ]
+    }
+   ],
+   "souvenirs": [
+    "Claddish Cutlass",
+    "Old Pebble",
+    "Trample Claws",
+    "Captain's Wheel"
+   ],
+   "abilities": [
+    "Admiral's Rum",
+    "Ghostship",
+    "Tidal Wave",
+    "Tidebringer",
+    "Torrent",
+    "X Marks the Spot"
+   ]
+  },
+  "Troll Warlord": {
+   "delta": -0.8,
+   "items": {
+    "Daedalus": 62.6,
+    "Satanic": 58.6,
+    "Butterfly": 34.6,
+    "Sange and Yasha": 32.8,
+    "Mjollnir": 31.2,
+    "Aghanim's Scepter": 23.5,
+    "Battle Fury": 18.8,
+    "Watcher's Gaze": 18.3,
+    "Paladin Sword": 8.8,
+    "Penta-Edged Sword": 7.8
+   },
+   "boots": {
+    "Sabatons of Mordiggian": 30.7,
+    "Power Treads": 21.7,
+    "Phase Boots": 10.8,
+    "Treads of Ermacor": 15.6,
+    "Slippers of the Abyss": 13.6
+   },
+   "builds": [
+    {
+     "name": "Fervor",
+     "share": 29,
+     "delta": 2.8,
+     "souvenir": "Rage Band",
+     "trinkets": "скорость атаки за эффект",
+     "items": {
+      "Daedalus": 81,
+      "Satanic": 57,
+      "Watcher's Gaze": 30,
+      "Sange and Yasha": 20,
+      "Butterfly": 16,
+      "Mjollnir": 15
+     },
+     "boots": {
+      "Treads of Ermacor": 27
+     },
+     "start": {
+      "Rage Band": 13,
+      "Hypnotic Salts": 10.7
+     },
+     "souvenirs": {
+      "Snowball from Cobalt": 18.2,
+      "Yurnero's Katana": 17.9,
+      "Hypnotic Salts": 14.7
+     },
+     "trinket_shares": [
+      [
+       "Fervor",
+       "Скорость атаки за эффект",
+       97.5
+      ],
+      [
+       "Battle Trance",
+       "Перезарядка",
+       42.2
+      ],
+      [
+       "Battle Trance",
+       "Вампиризм",
+       36
+      ],
+      [
+       "Battle Trance",
+       "Доп. скорость атаки",
+       35.5
+      ],
+      [
+       "Augment Amplifier",
+       "Сила остальных примочек предмета",
+       55.5
+      ],
+      [
+       "Item Base Stats",
+       "Характеристики и пассивные способности предмета",
+       46.4
+      ]
+     ]
+    },
+    {
+     "name": "Battle Trance",
+     "share": 26,
+     "delta": 3.7,
+     "souvenir": "Hypnotic Salts",
+     "trinkets": "перезарядка, вампиризм, скорость атаки",
+     "items": {
+      "Daedalus": 80,
+      "Satanic": 54,
+      "Watcher's Gaze": 31,
+      "Sange and Yasha": 22,
+      "Butterfly": 15,
+      "Mjollnir": 14
+     },
+     "boots": {
+      "Sabatons of Mordiggian": 27
+     },
+     "start": {
+      "Hypnotic Salts": 13.4,
+      "Rage Band": 12.4
+     },
+     "souvenirs": {
+      "Snowball from Cobalt": 18.1,
+      "Rage Band": 17.5,
+      "Yurnero's Katana": 16.6
+     },
+     "trinket_shares": [
+      [
+       "Battle Trance",
+       "Перезарядка",
+       79.8
+      ],
+      [
+       "Battle Trance",
+       "Вампиризм",
+       66
+      ],
+      [
+       "Battle Trance",
+       "Доп. скорость атаки",
+       65.9
+      ],
+      [
+       "Fervor",
+       "Скорость атаки за эффект",
+       70.8
+      ],
+      [
+       "Augment Amplifier",
+       "Сила остальных примочек предмета",
+       52.4
+      ],
+      [
+       "Item Base Stats",
+       "Характеристики и пассивные способности предмета",
+       46.1
+      ]
+     ]
+    },
+    {
+     "name": "Berserker's Rage",
+     "share": 14,
+     "delta": 3.6,
+     "souvenir": "Rage Band",
+     "trinkets": "скорость передвижения, урон от травмы, шанс оцепенения",
+     "items": {
+      "Daedalus": 77,
+      "Satanic": 54,
+      "Watcher's Gaze": 32,
+      "Sange and Yasha": 18,
+      "Butterfly": 16,
+      "Mjollnir": 15
+     },
+     "boots": {
+      "Sabatons of Mordiggian": 25
+     },
+     "start": {
+      "Rage Band": 11.9,
+      "Hypnotic Salts": 10.2
+     },
+     "souvenirs": {
+      "Snowball from Cobalt": 17.8,
+      "Yurnero's Katana": 17.6,
+      "Hypnotic Salts": 14.5
+     },
+     "trinket_shares": [
+      [
+       "Berserker's Rage",
+       "Урон от травмы",
+       67.3
+      ],
+      [
+       "Berserker's Rage",
+       "Доп. скорость передвижения",
+       67.2
+      ],
+      [
+       "Berserker's Rage",
+       "Шанс оцепенения",
+       66.1
+      ],
+      [
+       "Fervor",
+       "Скорость атаки за эффект",
+       70.4
+      ],
+      [
+       "Battle Trance",
+       "Перезарядка",
+       38.6
+      ],
+      [
+       "Augment Amplifier",
+       "Сила остальных примочек предмета",
+       49.8
+      ],
+      [
+       "Item Base Stats",
+       "Характеристики и пассивные способности предмета",
+       45.3
+      ]
+     ]
+    },
+    {
+     "name": "Whirling Axes",
+     "share": 31,
+     "delta": -7.5,
+     "souvenir": "Trick Hatchets",
+     "trinkets": "перезарядка, урон, дальность",
+     "items": {
+      "Aghanim's Scepter": 48,
+      "Daedalus": 47,
+      "Satanic": 33,
+      "Spell Prism": 20,
+      "Ristul's Devotion": 17,
+      "Watcher's Gaze": 17
+     },
+     "boots": {
+      "Treads of Ermacor": 24
+     },
+     "start": {
+      "Trick Hatchets": 12,
+      "Berserker's Kit": 11.5
+     },
+     "souvenirs": {
+      "Berserker's Kit": 16.1,
+      "Rage Band": 13.8,
+      "Snowball from Cobalt": 13.1
+     },
+     "trinket_shares": [
+      [
+       "Whirling Axes (Ranged)",
+       "Перезарядка",
+       82.2
+      ],
+      [
+       "Whirling Axes (Ranged)",
+       "Урон",
+       79.8
+      ],
+      [
+       "Whirling Axes (Ranged)",
+       "Дальность",
+       60.1
+      ],
+      [
+       "Fervor",
+       "Скорость атаки за эффект",
+       57.7
+      ],
+      [
+       "Battle Trance",
+       "Перезарядка",
+       35.4
+      ],
+      [
+       "Augment Amplifier",
+       "Сила остальных примочек предмета",
+       53.8
+      ],
+      [
+       "Item Base Stats",
+       "Характеристики и пассивные способности предмета",
+       38.8
+      ]
+     ]
+    }
+   ],
+   "souvenirs": [
+    "Rage Band",
+    "Yurnero's Katana",
+    "Flightless Tachi",
+    "Aziyog Scythe"
+   ],
+   "abilities": [
+    "Battle Stance",
+    "Battle Trance",
+    "Berserker's Rage",
+    "Fervor",
+    "Whirling Axes (Melee)",
+    "Whirling Axes (Ranged)"
+   ]
+  },
+  "Kez": {
+   "delta": 8.8,
+   "items": {
+    "Daedalus": 60.6,
+    "Aghanim's Scepter": 49.6,
+    "Satanic": 43.9,
+    "Butterfly": 38.2,
+    "Desolator": 20.6,
+    "Moon Shard": 17.6,
+    "Ristul's Devotion": 13.9,
+    "Watcher's Gaze": 28.0,
+    "Trident": 27.4,
+    "Penta-Edged Sword": 7.6
+   },
+   "boots": {
+    "Power Treads": 33.6,
+    "Sabatons of Mordiggian": 16.6,
+    "Phase Boots": 7.9,
+    "Treads of Ermacor": 19.8,
+    "Slippers of the Abyss": 10.5
+   },
+   "builds": [
+    {
+     "name": "Falcon Rush",
+     "share": 36,
+     "delta": 2.2,
+     "souvenir": "Resonant Uchigatana",
+     "trinkets": "урон повторных атак, длительность, перезарядка",
+     "items": {
+      "Daedalus": 82,
+      "Satanic": 52,
+      "Trident": 41,
+      "Watcher's Gaze": 31,
+      "Echo Sabre": 27,
+      "Aghanim's Scepter": 22
+     },
+     "boots": {
+      "Treads of Ermacor": 33
+     },
+     "start": {
+      "Resonant Uchigatana": 13.4,
+      "Kraw's Old Faithful": 8.9
+     },
+     "souvenirs": {
+      "Yurnero's Katana": 18.5,
+      "Snowball from Cobalt": 15.1,
+      "Azwraith's Spear": 14.2
+     },
+     "trinket_shares": [
+      [
+       "Falcon Rush",
+       "Урон повторных атак",
+       71.7
+      ],
+      [
+       "Falcon Rush",
+       "Длительность",
+       71.6
+      ],
+      [
+       "Falcon Rush",
+       "Перезарядка",
+       61.7
+      ],
+      [
+       "Kazurai Katana",
+       "Урон в секунду",
+       53.4
+      ],
+      [
+       "Echo Slash",
+       "Урон от атаки",
+       39.3
+      ],
+      [
+       "Augment Amplifier",
+       "Сила остальных примочек предмета",
+       53.6
+      ],
+      [
+       "Item Base Stats",
+       "Характеристики и пассивные способности предмета",
+       52.6
+      ]
+     ]
+    },
+    {
+     "name": "Shodo Sai",
+     "share": 21,
+     "delta": -1.1,
+     "souvenir": "Resonant Uchigatana",
+     "trinkets": "критический урон, шанс крита, перезарядка",
+     "items": {
+      "Daedalus": 81,
+      "Satanic": 51,
+      "Trident": 35,
+      "Echo Sabre": 33,
+      "Watcher's Gaze": 29,
+      "Aghanim's Scepter": 18
+     },
+     "boots": {
+      "Treads of Ermacor": 31
+     },
+     "start": {
+      "Resonant Uchigatana": 12.6,
+      "Kraw's Old Faithful": 9.9
+     },
+     "souvenirs": {
+      "Yurnero's Katana": 16.9,
+      "Snowball from Cobalt": 15.2,
+      "Kraw's Old Faithful": 14.6
+     },
+     "trinket_shares": [
+      [
+       "Shodo Sai",
+       "Критический урон",
+       64.5
+      ],
+      [
+       "Shodo Sai",
+       "Шанс критической атаки",
+       61.6
+      ],
+      [
+       "Shodo Sai",
+       "Перезарядка",
+       51
+      ],
+      [
+       "Kazurai Katana",
+       "Урон в секунду",
+       54.8
+      ],
+      [
+       "Raven's Veil",
+       "Длит. невидимости",
+       36.9
+      ],
+      [
+       "Falcon Rush",
+       "Длительность",
+       36.8
+      ],
+      [
+       "Falcon Rush",
+       "Урон повторных атак",
+       35
+      ],
+      [
+       "Item Base Stats",
+       "Характеристики и пассивные способности предмета",
+       50.1
+      ],
+      [
+       "Augment Amplifier",
+       "Сила остальных примочек предмета",
+       47.9
+      ]
+     ]
+    },
+    {
+     "name": "Kazurai Katana",
+     "share": 15,
+     "delta": 7.8,
+     "souvenir": "Resonant Uchigatana",
+     "trinkets": "урон в секунду",
+     "items": {
+      "Daedalus": 86,
+      "Satanic": 56,
+      "Echo Sabre": 41,
+      "Trident": 39,
+      "Watcher's Gaze": 31,
+      "Apex": 19
+     },
+     "boots": {
+      "Treads of Ermacor": 34
+     },
+     "start": {
+      "Resonant Uchigatana": 11.7,
+      "Kraw's Old Faithful": 10.1
+     },
+     "souvenirs": {
+      "Yurnero's Katana": 17.6,
+      "Azwraith's Spear": 15,
+      "Snowball from Cobalt": 14.7
+     },
+     "trinket_shares": [
+      [
+       "Kazurai Katana",
+       "Урон в секунду",
+       100
+      ],
+      [
+       "Item Base Stats",
+       "Характеристики и пассивные способности предмета",
+       53
+      ],
+      [
+       "Augment Amplifier",
+       "Сила остальных примочек предмета",
+       49.2
+      ]
+     ]
+    },
+    {
+     "name": "Talon Toss",
+     "share": 11,
+     "delta": -4.6,
+     "souvenir": "Kraw's Old Faithful",
+     "trinkets": "перезарядка, число отскоков, урон",
+     "items": {
+      "Daedalus": 75,
+      "Satanic": 49,
+      "Trident": 35,
+      "Echo Sabre": 31,
+      "Watcher's Gaze": 29,
+      "Aghanim's Scepter": 17
+     },
+     "boots": {
+      "Treads of Ermacor": 31
+     },
+     "start": {
+      "Kraw's Old Faithful": 14.8,
+      "Resonant Uchigatana": 11.2
+     },
+     "souvenirs": {
+      "Yurnero's Katana": 16.6,
+      "Resonant Uchigatana": 15.4,
+      "Snowball from Cobalt": 14.9
+     },
+     "trinket_shares": [
+      [
+       "Talon Toss",
+       "Перезарядка",
+       64.1
+      ],
+      [
+       "Talon Toss",
+       "Число отскоков",
+       60
+      ],
+      [
+       "Talon Toss",
+       "Урон",
+       59.2
+      ],
+      [
+       "Kazurai Katana",
+       "Урон в секунду",
+       45.5
+      ],
+      [
+       "Raven's Veil",
+       "Длит. невидимости",
+       38.7
+      ],
+      [
+       "Grappling Claw",
+       "Дальность применения",
+       35.5
+      ],
+      [
+       "Item Base Stats",
+       "Характеристики и пассивные способности предмета",
+       50.1
+      ],
+      [
+       "Augment Amplifier",
+       "Сила остальных примочек предмета",
+       43.2
+      ]
+     ]
+    }
+   ],
+   "souvenirs": [
+    "Resonant Uchigatana",
+    "Yurnero's Katana",
+    "Old Pebble",
+    "Jaw of the Vile"
+   ],
+   "abilities": [
+    "Echo Slash",
+    "Falcon Rush",
+    "Grappling Claw",
+    "Kazurai Katana",
+    "Raptor Dance",
+    "Raven's Veil",
+    "Shodo Sai",
+    "Talon Toss"
+   ]
+  },
+  "Lina": {
+   "delta": -11.2,
+   "items": {
+    "Daedalus": 42.5,
+    "Hydra's Breath": 42.3,
+    "Aghanim's Scepter": 35.3,
+    "Satanic": 31.9,
+    "Mjollnir": 31.1,
+    "Yasha and Kaya": 30.5,
+    "Octarine Core": 28.1,
+    "Spell Prism": 11.2,
+    "Ballista": 9.2,
+    "Wand of the Brine": 8.7
+   },
+   "boots": {
+    "Power Treads": 30.5,
+    "Phase Boots": 14.5,
+    "Boots of Speed": 7.9,
+    "Treads of Ermacor": 12.0,
+    "Force Boots": 7.4
+   },
+   "builds": [
+    {
+     "name": "Fiery Soul",
+     "share": 35,
+     "delta": 4.8,
+     "souvenir": "Smoldering Soul",
+     "trinkets": "макс. эффектов, скорость атаки",
+     "items": {
+      "Daedalus": 68,
+      "Hydra's Breath": 47,
+      "Satanic": 37,
+      "Ballista": 26,
+      "Mjollnir": 24,
+      "Wind Waker": 15
+     },
+     "boots": {
+      "Power Treads": 29
+     },
+     "start": {
+      "Smoldering Soul": 28.9
+     },
+     "souvenirs": {
+      "Brightest Core": 16.7,
+      "Dragon Wings": 14.4,
+      "Olympian Gauntlets": 10.7
+     },
+     "trinket_shares": [
+      [
+       "Fiery Soul",
+       "Макс. эффектов",
+       90.2
+      ],
+      [
+       "Fiery Soul",
+       "Доп. скорость атаки",
+       85
+      ],
+      [
+       "Laguna Blade",
+       "Перезарядка",
+       39.5
+      ],
+      [
+       "Laguna Blade",
+       "Урон",
+       39
+      ],
+      [
+       "Augment Amplifier",
+       "Сила остальных примочек предмета",
+       47.1
+      ],
+      [
+       "Item Base Stats",
+       "Характеристики и пассивные способности предмета",
+       42
+      ]
+     ]
+    },
+    {
+     "name": "Light Strike Array",
+     "share": 18,
+     "delta": -2.6,
+     "souvenir": "Dragon Wings",
+     "trinkets": "урон, радиус, перезарядка",
+     "items": {
+      "Octarine Core": 33,
+      "Daedalus": 26,
+      "Aghanim's Scepter": 25,
+      "Wind Waker": 22,
+      "Yasha and Kaya": 19,
+      "Hydra's Breath": 18
+     },
+     "boots": {
+      "Power Treads": 21
+     },
+     "start": {
+      "Dragon Wings": 37.9
+     },
+     "souvenirs": {
+      "Brightest Core": 25.5,
+      "Smoldering Soul": 14.4,
+      "Splintered Bolt": 11.6
+     },
+     "trinket_shares": [
+      [
+       "Light Strike Array",
+       "Урон",
+       73.9
+      ],
+      [
+       "Light Strike Array",
+       "Радиус",
+       69.2
+      ],
+      [
+       "Light Strike Array",
+       "Перезарядка",
+       61.7
+      ],
+      [
+       "Dragon Slave",
+       "Перезарядка",
+       42.5
+      ],
+      [
+       "Fiery Soul",
+       "Макс. эффектов",
+       40.6
+      ],
+      [
+       "Fiery Soul",
+       "Доп. скорость атаки",
+       39.8
+      ],
+      [
+       "Laguna Blade",
+       "Урон",
+       39.6
+      ],
+      [
+       "Augment Amplifier",
+       "Сила остальных примочек предмета",
+       42.7
+      ],
+      [
+       "Dragon Wings",
+       "Доп. дальность применения",
+       35.4
+      ]
+     ]
+    },
+    {
+     "name": "Laguna Blade",
+     "share": 26,
+     "delta": -2.5,
+     "souvenir": "Splintered Bolt",
+     "trinkets": "перезарядка, урон",
+     "items": {
+      "Octarine Core": 39,
+      "Aghanim's Scepter": 36,
+      "Wind Waker": 23,
+      "Yasha and Kaya": 22,
+      "Spell Prism": 21,
+      "Daedalus": 20
+     },
+     "boots": {
+      "Power Treads": 19
+     },
+     "start": {
+      "Splintered Bolt": 50.1
+     },
+     "souvenirs": {
+      "Dragon Wings": 16,
+      "Brightest Core": 13.2,
+      "Smoldering Soul": 11.3
+     },
+     "trinket_shares": [
+      [
+       "Laguna Blade",
+       "Перезарядка",
+       89.7
+      ],
+      [
+       "Laguna Blade",
+       "Урон",
+       89.6
+      ],
+      [
+       "Fiery Soul",
+       "Макс. эффектов",
+       38.7
+      ],
+      [
+       "Fiery Soul",
+       "Доп. скорость атаки",
+       36.6
+      ],
+      [
+       "Splintered Bolt",
+       "Доп. молний",
+       47.7
+      ],
+      [
+       "Augment Amplifier",
+       "Сила остальных примочек предмета",
+       44.6
+      ]
+     ]
+    },
+    {
+     "name": "Dragon Slave",
+     "share": 21,
+     "delta": -3.1,
+     "souvenir": "Dragon Wings",
+     "trinkets": "перезарядка, урон, ширина",
+     "items": {
+      "Octarine Core": 33,
+      "Daedalus": 27,
+      "Aghanim's Scepter": 25,
+      "Wind Waker": 22,
+      "Yasha and Kaya": 21,
+      "Hydra's Breath": 18
+     },
+     "boots": {
+      "Power Treads": 23
+     },
+     "start": {
+      "Dragon Wings": 39.4
+     },
+     "souvenirs": {
+      "Brightest Core": 18.9,
+      "Splintered Bolt": 15.1,
+      "Smoldering Soul": 14.3
+     },
+     "trinket_shares": [
+      [
+       "Dragon Slave",
+       "Перезарядка",
+       75.7
+      ],
+      [
+       "Dragon Slave",
+       "Урон",
+       71.3
+      ],
+      [
+       "Dragon Slave",
+       "Ширина",
+       62.4
+      ],
+      [
+       "Laguna Blade",
+       "Перезарядка",
+       40.7
+      ],
+      [
+       "Laguna Blade",
+       "Урон",
+       40.5
+      ],
+      [
+       "Fiery Soul",
+       "Доп. скорость атаки",
+       39.2
+      ],
+      [
+       "Fiery Soul",
+       "Макс. эффектов",
+       38.8
+      ],
+      [
+       "Augment Amplifier",
+       "Сила остальных примочек предмета",
+       40.2
+      ],
+      [
+       "Dragon Wings",
+       "Доп. дальность применения",
+       37.2
+      ]
+     ]
+    }
+   ],
+   "souvenirs": [
+    "Staff of the Scion",
+    "Smoldering Soul",
+    "Brightest Core",
+    "Splintered Bolt"
+   ],
+   "abilities": [
+    "Dragon Slave",
+    "Fiery Soul",
+    "Flame Cloak",
+    "Laguna Blade",
+    "Light Strike Array",
+    "Slow Burn"
+   ]
+  },
+  "Marci": {
+   "delta": 7.8,
+   "items": {
+    "Aghanim's Scepter": 70.6,
+    "Daedalus": 66.8,
+    "Satanic": 39.8,
+    "Sange and Yasha": 27.8,
+    "Ristul's Devotion": 26.1,
+    "Octarine Core": 19.2,
+    "Butterfly": 13.5,
+    "Penta-Edged Sword": 11.4,
+    "Spell Prism": 10.2,
+    "Giant's Ring": 10.1,
+    "Paladin Sword": 9.5
+   },
+   "boots": {
+    "Sabatons of Mordiggian": 49.2,
+    "Power Treads": 15.3,
+    "Phase Boots": 8.2,
+    "Treads of Ermacor": 13.7
+   },
+   "builds": [
+    {
+     "name": "Unleash",
+     "share": 51,
+     "delta": 0.5,
+     "souvenir": "Tempest Wraps",
+     "trinkets": "длительность, перезарядка, радиус пульсации",
+     "items": {
+      "Daedalus": 84,
+      "Aghanim's Scepter": 57,
+      "Satanic": 48,
+      "Echo Sabre": 19,
+      "Apex": 18,
+      "Sange and Yasha": 18
+     },
+     "boots": {
+      "Sabatons of Mordiggian": 49
+     },
+     "start": {
+      "Tempest Wraps": 24.1,
+      "Springstep Boots": 17.5
+     },
+     "souvenirs": {
+      "Royal Escort Sash": 25.3,
+      "Springstep Boots": 23.4,
+      "Snowball from Cobalt": 13.1
+     },
+     "trinket_shares": [
+      [
+       "Unleash",
+       "Длительность",
+       92.7
+      ],
+      [
+       "Unleash",
+       "Перезарядка",
+       84.6
+      ],
+      [
+       "Unleash",
+       "Радиус пульсации",
+       56.4
+      ],
+      [
+       "Bodyguard",
+       "Доп. урон атак от базового",
+       46.4
+      ],
+      [
+       "Bodyguard",
+       "Вампиризм",
+       40.1
+      ],
+      [
+       "Augment Amplifier",
+       "Сила остальных примочек предмета",
+       58.9
+      ],
+      [
+       "Item Base Stats",
+       "Характеристики и пассивные способности предмета",
+       51.1
+      ]
+     ]
+    },
+    {
+     "name": "Bodyguard",
+     "share": 25,
+     "delta": -0.5,
+     "souvenir": "Royal Escort Sash",
+     "trinkets": "урон атак от базового, вампиризм, общий барьер",
+     "items": {
+      "Daedalus": 77,
+      "Aghanim's Scepter": 47,
+      "Satanic": 39,
+      "Echo Sabre": 27,
+      "Ristul's Devotion": 24,
+      "Apex": 20
+     },
+     "boots": {
+      "Sabatons of Mordiggian": 44
+     },
+     "start": {
+      "Royal Escort Sash": 25.1,
+      "Tempest Wraps": 19.7
+     },
+     "souvenirs": {
+      "Tempest Wraps": 30.8,
+      "Springstep Boots": 20.7,
+      "Snowball from Cobalt": 12.1
+     },
+     "trinket_shares": [
+      [
+       "Bodyguard",
+       "Доп. урон атак от базового",
+       82.6
+      ],
+      [
+       "Bodyguard",
+       "Вампиризм",
+       74.4
+      ],
+      [
+       "Bodyguard",
+       "Здоровье общего барьера",
+       73.9
+      ],
+      [
+       "Unleash",
+       "Длительность",
+       59.7
+      ],
+      [
+       "Unleash",
+       "Перезарядка",
+       48.4
+      ],
+      [
+       "Augment Amplifier",
+       "Сила остальных примочек предмета",
+       51.7
+      ],
+      [
+       "Item Base Stats",
+       "Характеристики и пассивные способности предмета",
+       47.5
+      ]
+     ]
+    },
+    {
+     "name": "Bodyguard + Unleash",
+     "share": 13,
+     "delta": 4.9,
+     "souvenir": "Tempest Wraps",
+     "trinkets": "длительность, урон атак от базового, перезарядка",
+     "items": {
+      "Daedalus": 89,
+      "Aghanim's Scepter": 62,
+      "Satanic": 46,
+      "Ristul's Devotion": 23,
+      "Apex": 22,
+      "Echo Sabre": 21
+     },
+     "boots": {
+      "Sabatons of Mordiggian": 52
+     },
+     "start": {
+      "Tempest Wraps": 22.9,
+      "Royal Escort Sash": 20.4
+     },
+     "souvenirs": {
+      "Royal Escort Sash": 31.5,
+      "Springstep Boots": 22.7,
+      "Snowball from Cobalt": 14.4
+     },
+     "trinket_shares": [
+      [
+       "Unleash",
+       "Длительность",
+       90.4
+      ],
+      [
+       "Bodyguard",
+       "Доп. урон атак от базового",
+       83.4
+      ],
+      [
+       "Unleash",
+       "Перезарядка",
+       81.6
+      ],
+      [
+       "Bodyguard",
+       "Вампиризм",
+       74.7
+      ],
+      [
+       "Augment Amplifier",
+       "Сила остальных примочек предмета",
+       63.1
+      ],
+      [
+       "Item Base Stats",
+       "Характеристики и пассивные способности предмета",
+       51.2
+      ]
+     ]
+    }
+   ],
+   "souvenirs": [
+    "Tempest Wraps",
+    "Springstep Boots",
+    "Aziyog Scythe",
+    "Flightless Tachi"
+   ],
+   "abilities": [
+    "Bodyguard",
+    "Dispose",
+    "Rebound",
+    "Special Delivery",
+    "Unleash"
+   ]
+  },
+  "Muerta": {
+   "delta": -5.6,
+   "items": {
+    "Daedalus": 77.9,
+    "Hydra's Breath": 66.5,
+    "Mjollnir": 65.8,
+    "Parasma": 38.4,
+    "Yasha and Kaya": 17.4,
+    "Vampire Fangs": 15.1,
+    "Swift Blink": 12.4,
+    "Ballista": 29.0,
+    "Paladin Sword": 8.8,
+    "Enchanted Quiver": 6.2
+   },
+   "boots": {
+    "Power Treads": 45.0,
+    "Phase Boots": 7.0,
+    "Boots of Speed": 3.2,
+    "Treads of Ermacor": 19.1,
+    "Slippers of the Abyss": 18.4
+   },
+   "builds": [
+    {
+     "name": "Gunslinger",
+     "share": 41,
+     "delta": 1.0,
+     "souvenir": "Deadeye Flintlocks",
+     "trinkets": "шанс, дополнительный урон",
+     "items": {
+      "Daedalus": 73,
+      "Hydra's Breath": 41,
+      "Mjollnir": 40,
+      "Ballista": 37,
+      "Parasma": 26,
+      "Mask of Madness": 18
+     },
+     "boots": {
+      "Treads of Ermacor": 29
+     },
+     "start": {
+      "Deadeye Flintlocks": 17.5,
+      "Veilwalker's Shroud": 17.1
+     },
+     "souvenirs": {
+      "Veilwalker's Shroud": 25.8,
+      "Gatling Core": 16.6,
+      "Olympian Gauntlets": 11.4
+     },
+     "trinket_shares": [
+      [
+       "Gunslinger",
+       "Шанс",
+       88.9
+      ],
+      [
+       "Gunslinger",
+       "Дополнительный урон",
+       78.7
+      ],
+      [
+       "Pierce the Veil",
+       "Доп. базовый урон",
+       44.7
+      ],
+      [
+       "Pierce the Veil",
+       "Перезарядка",
+       41.3
+      ],
+      [
+       "Pierce the Veil",
+       "Длительность эффекта",
+       38.1
+      ],
+      [
+       "Augment Amplifier",
+       "Сила остальных примочек предмета",
+       45.5
+      ],
+      [
+       "Item Base Stats",
+       "Характеристики и пассивные способности предмета",
+       40.7
+      ]
+     ]
+    },
+    {
+     "name": "Pierce the Veil",
+     "share": 35,
+     "delta": 0.2,
+     "souvenir": "Veilwalker's Shroud",
+     "trinkets": "базовый урон, перезарядка, длительность",
+     "items": {
+      "Daedalus": 75,
+      "Hydra's Breath": 45,
+      "Mjollnir": 41,
+      "Ballista": 37,
+      "Parasma": 26,
+      "Mask of Madness": 19
+     },
+     "boots": {
+      "Treads of Ermacor": 30
+     },
+     "start": {
+      "Veilwalker's Shroud": 22,
+      "Deadeye Flintlocks": 15.1
+     },
+     "souvenirs": {
+      "Deadeye Flintlocks": 20.7,
+      "Gatling Core": 15.3,
+      "Restless Round": 10.6
+     },
+     "trinket_shares": [
+      [
+       "Pierce the Veil",
+       "Доп. базовый урон",
+       76.8
+      ],
+      [
+       "Pierce the Veil",
+       "Перезарядка",
+       74.9
+      ],
+      [
+       "Pierce the Veil",
+       "Длительность эффекта",
+       71.3
+      ],
+      [
+       "Gunslinger",
+       "Шанс",
+       59.8
+      ],
+      [
+       "Gunslinger",
+       "Дополнительный урон",
+       49
+      ],
+      [
+       "Augment Amplifier",
+       "Сила остальных примочек предмета",
+       45.5
+      ],
+      [
+       "Item Base Stats",
+       "Характеристики и пассивные способности предмета",
+       41.4
+      ]
+     ]
+    },
+    {
+     "name": "Dead Shot",
+     "share": 13,
+     "delta": -3.0,
+     "souvenir": "Deadeye Flintlocks",
+     "trinkets": "урон, перезарядка, радиус",
+     "items": {
+      "Daedalus": 66,
+      "Hydra's Breath": 38,
+      "Mjollnir": 38,
+      "Ballista": 32,
+      "Parasma": 25,
+      "Mask of Madness": 18
+     },
+     "boots": {
+      "Power Treads": 30
+     },
+     "start": {
+      "Deadeye Flintlocks": 21.9,
+      "Veilwalker's Shroud": 16
+     },
+     "souvenirs": {
+      "Veilwalker's Shroud": 23.1,
+      "Restless Round": 15.4,
+      "Gatling Core": 13.2
+     },
+     "trinket_shares": [
+      [
+       "Dead Shot",
+       "Урон",
+       68.4
+      ],
+      [
+       "Dead Shot",
+       "Радиус",
+       62.2
+      ],
+      [
+       "Dead Shot",
+       "Перезарядка",
+       62.1
+      ],
+      [
+       "Gunslinger",
+       "Шанс",
+       50.8
+      ],
+      [
+       "Gunslinger",
+       "Дополнительный урон",
+       43.8
+      ],
+      [
+       "Pierce the Veil",
+       "Длительность эффекта",
+       35
+      ],
+      [
+       "Augment Amplifier",
+       "Сила остальных примочек предмета",
+       36.9
+      ],
+      [
+       "Item Base Stats",
+       "Характеристики и пассивные способности предмета",
+       36.4
+      ]
+     ]
+    },
+    {
+     "name": "The Calling",
+     "share": 12,
+     "delta": -0.9,
+     "souvenir": "Revenant Charm",
+     "trinkets": "перезарядка, урон, радиус",
+     "items": {
+      "Daedalus": 60,
+      "Hydra's Breath": 39,
+      "Mjollnir": 33,
+      "Ballista": 28,
+      "Parasma": 22,
+      "Mask of Madness": 19
+     },
+     "boots": {
+      "Treads of Ermacor": 27
+     },
+     "start": {
+      "Revenant Charm": 16.4,
+      "Veilwalker's Shroud": 14.6
+     },
+     "souvenirs": {
+      "Veilwalker's Shroud": 22,
+      "Deadeye Flintlocks": 17.4,
+      "Restless Round": 15.8
+     },
+     "trinket_shares": [
+      [
+       "The Calling",
+       "Перезарядка",
+       63.7
+      ],
+      [
+       "The Calling",
+       "Урон",
+       62.8
+      ],
+      [
+       "The Calling",
+       "Радиус",
+       57.6
+      ],
+      [
+       "Gunslinger",
+       "Шанс",
+       46.7
+      ],
+      [
+       "Gunslinger",
+       "Дополнительный урон",
+       40.7
+      ],
+      [
+       "Augment Amplifier",
+       "Сила остальных примочек предмета",
+       40.4
+      ],
+      [
+       "Item Base Stats",
+       "Характеристики и пассивные способности предмета",
+       40
+      ]
+     ]
+    }
+   ],
+   "souvenirs": [
+    "Staff of the Scion",
+    "Veilwalker's Shroud",
+    "Deadeye Flintlocks",
+    "Side Gunner"
+   ],
+   "abilities": [
+    "Dead Shot",
+    "Gunslinger",
+    "Pierce the Veil",
+    "Spectral Blast",
+    "Supernatural",
+    "The Calling"
+   ]
+  },
+  "Timbersaw": {
+   "delta": -4.1,
+   "items": {
+    "Kaya and Sange": 65.5,
+    "Aghanim's Scepter": 56.1,
+    "Shiva's Guard": 43.8,
+    "Octarine Core": 41.4,
+    "Bloodstone": 38.2,
+    "Wind Waker": 18.7,
+    "Consecrated Wraps": 18.1,
+    "Giant's Ring": 17.6,
+    "Spell Prism": 16.6,
+    "Timeless Relic": 12.4,
+    "Havoc Hammer": 11.2,
+    "Quickening Charm": 6.5
+   },
+   "boots": {
+    "Guardian Greaves": 45.2,
+    "Arcane Boots": 20.5,
+    "Boots of Speed": 11.7
+   },
+   "builds": [
+    {
+     "name": "Chakram",
+     "share": 52,
+     "delta": 3.8,
+     "souvenir": "Warped Saw",
+     "trinkets": "моментальный урон, радиус",
+     "items": {
+      "Kaya and Sange": 52,
+      "Wind Waker": 45,
+      "Octarine Core": 36,
+      "Arcanist's Armor": 29,
+      "Bloodstone": 25,
+      "Aghanim's Scepter": 23
+     },
+     "boots": {
+      "Guardian Greaves": 39
+     },
+     "start": {
+      "Warped Saw": 21,
+      "Barbed Plate": 16.9
+     },
+     "souvenirs": {
+      "Barbed Plate": 23,
+      "Nishai Totem": 14.9,
+      "Voodoo Staff": 13.8
+     },
+     "trinket_shares": [
+      [
+       "Chakram",
+       "Моментальный урон",
+       97.5
+      ],
+      [
+       "Chakram",
+       "Радиус",
+       76.4
+      ],
+      [
+       "Augment Amplifier",
+       "Сила остальных примочек предмета",
+       50.7
+      ],
+      [
+       "Item Base Stats",
+       "Характеристики и пассивные способности предмета",
+       38.4
+      ]
+     ]
+    },
+    {
+     "name": "Whirling Death",
+     "share": 24,
+     "delta": -2.3,
+     "souvenir": "Whirlwind Rig",
+     "trinkets": "перезарядка, урон, радиус",
+     "items": {
+      "Octarine Core": 48,
+      "Kaya and Sange": 46,
+      "Wind Waker": 32,
+      "Spell Prism": 27,
+      "Arcanist's Armor": 26,
+      "Aghanim's Scepter": 21
+     },
+     "boots": {
+      "Guardian Greaves": 37
+     },
+     "start": {
+      "Whirlwind Rig": 15.6,
+      "Warped Saw": 12.3
+     },
+     "souvenirs": {
+      "Warped Saw": 17.7,
+      "Nishai Totem": 17.4,
+      "Barbed Plate": 16.1
+     },
+     "trinket_shares": [
+      [
+       "Whirling Death",
+       "Перезарядка",
+       79.4
+      ],
+      [
+       "Whirling Death",
+       "Урон",
+       76.5
+      ],
+      [
+       "Whirling Death",
+       "Радиус",
+       70
+      ],
+      [
+       "Chakram",
+       "Моментальный урон",
+       58.1
+      ],
+      [
+       "Chakram",
+       "Радиус",
+       39.2
+      ],
+      [
+       "Augment Amplifier",
+       "Сила остальных примочек предмета",
+       52.2
+      ],
+      [
+       "Item Base Stats",
+       "Характеристики и пассивные способности предмета",
+       37.6
+      ]
+     ]
+    },
+    {
+     "name": "Timber Chain",
+     "share": 10,
+     "delta": -3.5,
+     "souvenir": "Lifeline Chain",
+     "trinkets": "перезарядка, дальность, радиус",
+     "items": {
+      "Octarine Core": 35,
+      "Kaya and Sange": 34,
+      "Wind Waker": 30,
+      "Arcanist's Armor": 27,
+      "Aghanim's Scepter": 23,
+      "Spell Prism": 18
+     },
+     "boots": {
+      "Guardian Greaves": 35
+     },
+     "start": {
+      "Lifeline Chain": 23.2,
+      "Whirlwind Rig": 15.7
+     },
+     "souvenirs": {
+      "Whirlwind Rig": 21.1,
+      "Warped Saw": 17.5,
+      "Barbed Plate": 15.4
+     },
+     "trinket_shares": [
+      [
+       "Timber Chain",
+       "Перезарядка",
+       70.2
+      ],
+      [
+       "Timber Chain",
+       "Дальность применения",
+       67.8
+      ],
+      [
+       "Timber Chain",
+       "Радиус",
+       67.5
+      ],
+      [
+       "Chakram",
+       "Моментальный урон",
+       54.6
+      ],
+      [
+       "Chakram",
+       "Радиус",
+       38.2
+      ],
+      [
+       "Augment Amplifier",
+       "Сила остальных примочек предмета",
+       40.1
+      ],
+      [
+       "Item Base Stats",
+       "Характеристики и пассивные способности предмета",
+       30
+      ]
+     ]
+    },
+    {
+     "name": "Reactive Armor",
+     "share": 15,
+     "delta": -7.3,
+     "souvenir": "Barbed Plate",
+     "trinkets": "максимум эффектов, броня, длительность",
+     "items": {
+      "Aghanim's Scepter": 36,
+      "Kaya and Sange": 35,
+      "Arcanist's Armor": 31,
+      "Wind Waker": 30,
+      "Octarine Core": 26,
+      "Bloodstone": 19
+     },
+     "boots": {
+      "Guardian Greaves": 37
+     },
+     "start": {
+      "Barbed Plate": 28.4
+     },
+     "souvenirs": {
+      "Warped Saw": 20.5,
+      "Nishai Totem": 13.7,
+      "Whirlwind Rig": 12.6
+     },
+     "trinket_shares": [
+      [
+       "Reactive Armor",
+       "Максимум эффектов",
+       77.3
+      ],
+      [
+       "Reactive Armor",
+       "Доп. броня",
+       68.3
+      ],
+      [
+       "Reactive Armor",
+       "Длительность эффекта",
+       67.1
+      ],
+      [
+       "Chakram",
+       "Моментальный урон",
+       64.5
+      ],
+      [
+       "Chakram",
+       "Радиус",
+       44.6
+      ],
+      [
+       "Augment Amplifier",
+       "Сила остальных примочек предмета",
+       41.4
+      ],
+      [
+       "Item Base Stats",
+       "Характеристики и пассивные способности предмета",
+       30.2
+      ]
+     ]
+    }
+   ],
+   "souvenirs": [
+    "Whirlwind Rig",
+    "Barbed Plate",
+    "Nishai Totem",
+    "Keen Beacon"
+   ],
+   "abilities": [
+    "Chakram",
+    "Exposure Therapy",
+    "Flamethrower",
+    "Reactive Armor",
+    "Timber Chain",
+    "Whirling Death"
+   ]
+  },
+  "Axe": {
+   "delta": -6.7,
+   "items": {
+    "Aghanim's Scepter": 70.1,
+    "Shiva's Guard": 38.9,
+    "Ristul's Devotion": 36.0,
+    "Crimson Guard": 29.6,
+    "Assault Cuirass": 27.9,
+    "Sange and Yasha": 23.6,
+    "Consecrated Wraps": 23.4,
+    "Giant's Ring": 28.2,
+    "Havoc Hammer": 18.1,
+    "Paladin Sword": 12.4,
+    "Minotaur Horn": 12.3
+   },
+   "boots": {
+    "Sabatons of Mordiggian": 44.9,
+    "Phase Boots": 20.6,
+    "Power Treads": 13.1,
+    "Treads of Ermacor": 10.5
+   },
+   "builds": [
+    {
+     "name": "Counter Helix",
+     "share": 58,
+     "delta": 4.3,
+     "souvenir": "Raging Rotor",
+     "trinkets": "урон, радиус",
+     "items": {
+      "Aghanim's Scepter": 53,
+      "Ristul's Devotion": 38,
+      "Arcanist's Armor": 30,
+      "Wind Waker": 23,
+      "Assault Cuirass": 18,
+      "Vermillion Robe": 18
+     },
+     "boots": {
+      "Sabatons of Mordiggian": 34
+     },
+     "start": {
+      "Raging Rotor": 29.6
+     },
+     "souvenirs": {
+      "Bloody Banner": 17.3,
+      "Nothl Spear": 11.6,
+      "Bloody Stew": 11.4
+     },
+     "trinket_shares": [
+      [
+       "Counter Helix",
+       "Урон",
+       94.4
+      ],
+      [
+       "Counter Helix",
+       "Радиус",
+       81.3
+      ],
+      [
+       "Augment Amplifier",
+       "Сила остальных примочек предмета",
+       43.9
+      ],
+      [
+       "Item Base Stats",
+       "Характеристики и пассивные способности предмета",
+       35.5
+      ]
+     ]
+    },
+    {
+     "name": "Battle Hunger",
+     "share": 16,
+     "delta": -5.4,
+     "souvenir": "Raging Rotor",
+     "trinkets": "вампиризм, длительность, перезарядка",
+     "items": {
+      "Aghanim's Scepter": 42,
+      "Ristul's Devotion": 42,
+      "Arcanist's Armor": 33,
+      "Vermillion Robe": 21,
+      "Wind Waker": 21,
+      "Assault Cuirass": 18
+     },
+     "boots": {
+      "Sabatons of Mordiggian": 30
+     },
+     "start": {
+      "Raging Rotor": 16.5,
+      "Bloody Stew": 15.8
+     },
+     "souvenirs": {
+      "Bloody Stew": 21.7,
+      "Bloody Banner": 16.9,
+      "Executioner's Whetstone": 15.3
+     },
+     "trinket_shares": [
+      [
+       "Battle Hunger",
+       "Вампиризм",
+       77
+      ],
+      [
+       "Battle Hunger",
+       "Длительность",
+       73.5
+      ],
+      [
+       "Battle Hunger",
+       "Перезарядка",
+       69.1
+      ],
+      [
+       "Counter Helix",
+       "Урон",
+       58.9
+      ],
+      [
+       "Counter Helix",
+       "Радиус",
+       50.8
+      ],
+      [
+       "Augment Amplifier",
+       "Сила остальных примочек предмета",
+       38.6
+      ],
+      [
+       "Item Base Stats",
+       "Характеристики и пассивные способности предмета",
+       32.9
+      ]
+     ]
+    },
+    {
+     "name": "Berserker's Call",
+     "share": 13,
+     "delta": -6.4,
+     "souvenir": "Bloody Banner",
+     "trinkets": "броня, перезарядка, радиус",
+     "items": {
+      "Aghanim's Scepter": 47,
+      "Ristul's Devotion": 41,
+      "Arcanist's Armor": 33,
+      "Assault Cuirass": 22,
+      "Vermillion Robe": 21,
+      "Wind Waker": 19
+     },
+     "boots": {
+      "Sabatons of Mordiggian": 31
+     },
+     "start": {
+      "Bloody Banner": 25
+     },
+     "souvenirs": {
+      "Raging Rotor": 24.9,
+      "Executioner's Whetstone": 14.5,
+      "Bloody Stew": 13.4
+     },
+     "trinket_shares": [
+      [
+       "Berserker's Call",
+       "Доп. броня",
+       73.2
+      ],
+      [
+       "Berserker's Call",
+       "Перезарядка",
+       68.8
+      ],
+      [
+       "Berserker's Call",
+       "Радиус",
+       68
+      ],
+      [
+       "Counter Helix",
+       "Урон",
+       59.7
+      ],
+      [
+       "Counter Helix",
+       "Радиус",
+       50.7
+      ],
+      [
+       "Augment Amplifier",
+       "Сила остальных примочек предмета",
+       38.2
+      ],
+      [
+       "Item Base Stats",
+       "Характеристики и пассивные способности предмета",
+       33.6
+      ]
+     ]
+    },
+    {
+     "name": "Culling Blade",
+     "share": 13,
+     "delta": -5.4,
+     "souvenir": "Executioner's Whetstone",
+     "trinkets": "урон, дальность прыжка, скорость",
+     "items": {
+      "Ristul's Devotion": 42,
+      "Aghanim's Scepter": 40,
+      "Arcanist's Armor": 31,
+      "Wind Waker": 20,
+      "Assault Cuirass": 20,
+      "Vermillion Robe": 19
+     },
+     "boots": {
+      "Sabatons of Mordiggian": 30
+     },
+     "start": {
+      "Executioner's Whetstone": 22.9,
+      "Raging Rotor": 14.4
+     },
+     "souvenirs": {
+      "Raging Rotor": 23.4,
+      "Bloody Banner": 16.8,
+      "Bloody Stew": 12.2
+     },
+     "trinket_shares": [
+      [
+       "Culling Blade",
+       "Урон",
+       74.5
+      ],
+      [
+       "Culling Blade",
+       "Дальность прыжка",
+       72.1
+      ],
+      [
+       "Culling Blade",
+       "Доп. скорость",
+       67.1
+      ],
+      [
+       "Counter Helix",
+       "Урон",
+       58.9
+      ],
+      [
+       "Counter Helix",
+       "Радиус",
+       50.1
+      ],
+      [
+       "Augment Amplifier",
+       "Сила остальных примочек предмета",
+       37
+      ],
+      [
+       "Item Base Stats",
+       "Характеристики и пассивные способности предмета",
+       32.5
+      ]
+     ]
+    }
+   ],
+   "souvenirs": [
+    "Bloody Banner",
+    "Raging Rotor",
+    "Rigwarl's Backplate",
+    "Veil of Avernus"
+   ],
+   "abilities": [
+    "Battle Hunger",
+    "Berserker's Call",
+    "Counter Helix",
+    "Culling Blade",
+    "One Man Army"
+   ]
+  },
+  "Gyrocopter": {
+   "delta": -9.3,
+   "items": {
+    "Daedalus": 60.8,
+    "Aghanim's Scepter": 54.3,
+    "Satanic": 53.3,
+    "Hydra's Breath": 52.6,
+    "Butterfly": 36.2,
+    "Mjollnir": 28.5,
+    "Desolator": 16.0,
+    "Ballista": 12.9,
+    "Spell Prism": 7.3,
+    "Paladin Sword": 5.3
+   },
+   "boots": {
+    "Power Treads": 34.1,
+    "Sabatons of Mordiggian": 14.4,
+    "Phase Boots": 12.4,
+    "Treads of Ermacor": 16.1,
+    "Slippers of the Abyss": 7.9
+   },
+   "builds": [
+    {
+     "name": "Flak Cannon",
+     "share": 40,
+     "delta": 1.2,
+     "souvenir": "Napalm Array",
+     "trinkets": "доп. цели, число залпов, перезарядка",
+     "items": {
+      "Daedalus": 70,
+      "Satanic": 39,
+      "Hydra's Breath": 36,
+      "Aghanim's Scepter": 35,
+      "Ballista": 28,
+      "Mjollnir": 18
+     },
+     "boots": {
+      "Treads of Ermacor": 33
+     },
+     "start": {
+      "Napalm Array": 25.5
+     },
+     "souvenirs": {
+      "Wingman's Badge": 12.3,
+      "Slyrak's Heart": 11.6,
+      "Aviator's Radio": 11.3
+     },
+     "trinket_shares": [
+      [
+       "Flak Cannon",
+       "Число залпов",
+       77.6
+      ],
+      [
+       "Flak Cannon",
+       "Число доп. целей",
+       77.3
+      ],
+      [
+       "Flak Cannon",
+       "Перезарядка",
+       72.3
+      ],
+      [
+       "Augment Amplifier",
+       "Сила остальных примочек предмета",
+       47.3
+      ],
+      [
+       "Item Base Stats",
+       "Характеристики и пассивные способности предмета",
+       41
+      ]
+     ]
+    },
+    {
+     "name": "Call Down",
+     "share": 25,
+     "delta": -2.9,
+     "souvenir": "Wingman's Badge",
+     "trinkets": "число ударов, перезарядка, радиус",
+     "items": {
+      "Daedalus": 36,
+      "Octarine Core": 36,
+      "Spell Prism": 23,
+      "Hydra's Breath": 20,
+      "Satanic": 20,
+      "Aghanim's Scepter": 20
+     },
+     "boots": {
+      "Power Treads": 27
+     },
+     "start": {
+      "Wingman's Badge": 40.4
+     },
+     "souvenirs": {
+      "Aviator's Radio": 22,
+      "Napalm Array": 13.8,
+      "Rocket Rig": 11.1
+     },
+     "trinket_shares": [
+      [
+       "Call Down",
+       "Число ударов",
+       79.5
+      ],
+      [
+       "Call Down",
+       "Перезарядка",
+       77
+      ],
+      [
+       "Call Down",
+       "Радиус",
+       61
+      ],
+      [
+       "Rocket Barrage",
+       "Ракет в секунду",
+       43.3
+      ],
+      [
+       "Augment Amplifier",
+       "Сила остальных примочек предмета",
+       45.4
+      ],
+      [
+       "Wingman's Badge",
+       "Ведомых",
+       40
+      ]
+     ]
+    },
+    {
+     "name": "Rocket Barrage",
+     "share": 24,
+     "delta": 0.6,
+     "souvenir": "Rocket Rig",
+     "trinkets": "ракет в секунду, перезарядка, радиус",
+     "items": {
+      "Daedalus": 36,
+      "Octarine Core": 33,
+      "Spell Prism": 23,
+      "Wind Waker": 21,
+      "Satanic": 20,
+      "Aghanim's Scepter": 19
+     },
+     "boots": {
+      "Power Treads": 27
+     },
+     "start": {
+      "Rocket Rig": 28.4,
+      "Wingman's Badge": 22.8
+     },
+     "souvenirs": {
+      "Wingman's Badge": 29.6,
+      "Aviator's Radio": 14.1,
+      "Napalm Array": 13.9
+     },
+     "trinket_shares": [
+      [
+       "Rocket Barrage",
+       "Ракет в секунду",
+       80
+      ],
+      [
+       "Rocket Barrage",
+       "Перезарядка",
+       65.6
+      ],
+      [
+       "Rocket Barrage",
+       "Радиус",
+       62.3
+      ],
+      [
+       "Call Down",
+       "Число ударов",
+       39.6
+      ],
+      [
+       "Call Down",
+       "Перезарядка",
+       36.1
+      ],
+      [
+       "Augment Amplifier",
+       "Сила остальных примочек предмета",
+       46.1
+      ],
+      [
+       "Item Base Stats",
+       "Характеристики и пассивные способности предмета",
+       36.3
+      ]
+     ]
+    },
+    {
+     "name": "Homing Missile",
+     "share": 12,
+     "delta": 0.7,
+     "souvenir": "Aviator's Radio",
+     "trinkets": "восстановление заряда, увеличение урона, урон",
+     "items": {
+      "Daedalus": 55,
+      "Satanic": 28,
+      "Aghanim's Scepter": 28,
+      "Hydra's Breath": 25,
+      "Ballista": 21,
+      "Octarine Core": 16
+     },
+     "boots": {
+      "Treads of Ermacor": 27
+     },
+     "start": {
+      "Aviator's Radio": 28.5
+     },
+     "souvenirs": {
+      "Napalm Array": 19.1,
+      "Wingman's Badge": 16.3,
+      "Rocket Rig": 14.5
+     },
+     "trinket_shares": [
+      [
+       "Homing Missile",
+       "Увеличение урона",
+       67.7
+      ],
+      [
+       "Homing Missile",
+       "Время восстановления заряда",
+       67.1
+      ],
+      [
+       "Homing Missile",
+       "Урон",
+       61.5
+      ],
+      [
+       "Call Down",
+       "Число ударов",
+       37.2
+      ],
+      [
+       "Flak Cannon",
+       "Число доп. целей",
+       36.1
+      ],
+      [
+       "Augment Amplifier",
+       "Сила остальных примочек предмета",
+       43.4
+      ],
+      [
+       "Item Base Stats",
+       "Характеристики и пассивные способности предмета",
+       34
+      ]
+     ]
+    }
+   ],
+   "souvenirs": [
+    "Napalm Array",
+    "Old Pebble",
+    "Nightsilver Glaive",
+    "Jaw of the Vile"
+   ],
+   "abilities": [
+    "Afterburner",
+    "Call Down",
+    "Flak Cannon",
+    "Homing Missile",
+    "Rocket Barrage",
+    "Side Gunner"
+   ]
+  },
+  "Hoodwink": {
+   "delta": -6.3,
+   "items": {
+    "Daedalus": 67.5,
+    "Hydra's Breath": 58.0,
+    "Mjollnir": 50.1,
+    "Butterfly": 30.8,
+    "Octarine Core": 21.3,
+    "Yasha and Kaya": 17.8,
+    "Desolator": 17.4,
+    "Watcher's Gaze": 29.0,
+    "Ballista": 14.5,
+    "Spell Prism": 9.2
+   },
+   "boots": {
+    "Power Treads": 42.4,
+    "Guardian Greaves": 7.6,
+    "Boots of Speed": 7.4,
+    "Treads of Ermacor": 22.7,
+    "Force Boots": 5.5
+   },
+   "builds": [
+    {
+     "name": "Acorn Shot",
+     "share": 54,
+     "delta": 2.9,
+     "souvenir": "Seed Repeater",
+     "trinkets": "базовый урон, отскоки, перезарядка",
+     "items": {
+      "Daedalus": 79,
+      "Hydra's Breath": 52,
+      "Mjollnir": 38,
+      "Watcher's Gaze": 30,
+      "Ballista": 29,
+      "Butterfly": 20
+     },
+     "boots": {
+      "Treads of Ermacor": 50
+     },
+     "start": {
+      "Seed Repeater": 34.3,
+      "Conifer Caltrops": 21.7
+     },
+     "souvenirs": {
+      "Conifer Caltrops": 29.8,
+      "Bandit's Net": 14.5,
+      "Gatling Core": 6.6
+     },
+     "trinket_shares": [
+      [
+       "Acorn Shot",
+       "Базовый урон",
+       85.2
+      ],
+      [
+       "Acorn Shot",
+       "Отскоков",
+       79.1
+      ],
+      [
+       "Acorn Shot",
+       "Перезарядка",
+       59
+      ],
+      [
+       "Scurry",
+       "Длительность",
+       49.7
+      ],
+      [
+       "Scurry",
+       "Доп. скорость передвижения",
+       43.9
+      ],
+      [
+       "Augment Amplifier",
+       "Сила остальных примочек предмета",
+       54.5
+      ],
+      [
+       "Item Base Stats",
+       "Характеристики и пассивные способности предмета",
+       45.2
+      ]
+     ]
+    },
+    {
+     "name": "Scurry",
+     "share": 21,
+     "delta": -2.3,
+     "souvenir": "Conifer Caltrops",
+     "trinkets": "длительность, скорость передвижения",
+     "items": {
+      "Daedalus": 75,
+      "Hydra's Breath": 44,
+      "Mjollnir": 37,
+      "Watcher's Gaze": 28,
+      "Ballista": 25,
+      "Butterfly": 18
+     },
+     "boots": {
+      "Treads of Ermacor": 45
+     },
+     "start": {
+      "Conifer Caltrops": 43
+     },
+     "souvenirs": {
+      "Seed Repeater": 25.2,
+      "Bandit's Net": 16.4,
+      "Squirrel Scope": 6.6
+     },
+     "trinket_shares": [
+      [
+       "Scurry",
+       "Длительность",
+       86.4
+      ],
+      [
+       "Scurry",
+       "Доп. скорость передвижения",
+       82.1
+      ],
+      [
+       "Acorn Shot",
+       "Базовый урон",
+       52.3
+      ],
+      [
+       "Acorn Shot",
+       "Отскоков",
+       48.5
+      ],
+      [
+       "Augment Amplifier",
+       "Сила остальных примочек предмета",
+       51.7
+      ],
+      [
+       "Item Base Stats",
+       "Характеристики и пассивные способности предмета",
+       43.3
+      ]
+     ]
+    },
+    {
+     "name": "Bushwhack",
+     "share": 14,
+     "delta": -3.0,
+     "souvenir": "Bandit's Net",
+     "trinkets": "радиус, суммарный урон, перезарядка",
+     "items": {
+      "Daedalus": 59,
+      "Hydra's Breath": 42,
+      "Mjollnir": 30,
+      "Ballista": 23,
+      "Watcher's Gaze": 23,
+      "Wind Waker": 20
+     },
+     "boots": {
+      "Treads of Ermacor": 42
+     },
+     "start": {
+      "Bandit's Net": 44.1
+     },
+     "souvenirs": {
+      "Seed Repeater": 25.1,
+      "Conifer Caltrops": 20.1,
+      "Squirrel Scope": 8
+     },
+     "trinket_shares": [
+      [
+       "Bushwhack",
+       "Радиус",
+       73.5
+      ],
+      [
+       "Bushwhack",
+       "Суммарный урон",
+       72.2
+      ],
+      [
+       "Bushwhack",
+       "Перезарядка",
+       71
+      ],
+      [
+       "Scurry",
+       "Длительность",
+       44.7
+      ],
+      [
+       "Acorn Shot",
+       "Базовый урон",
+       42.7
+      ],
+      [
+       "Scurry",
+       "Доп. скорость передвижения",
+       39.9
+      ],
+      [
+       "Acorn Shot",
+       "Отскоков",
+       39.7
+      ],
+      [
+       "Augment Amplifier",
+       "Сила остальных примочек предмета",
+       45.6
+      ],
+      [
+       "Bandit's Net",
+       "Время жизни дерева",
+       38.4
+      ]
+     ]
+    },
+    {
+     "name": "Sharpshooter",
+     "share": 11,
+     "delta": -5.3,
+     "souvenir": "Squirrel Scope",
+     "trinkets": "макс. урон, перезарядка",
+     "items": {
+      "Daedalus": 52,
+      "Hydra's Breath": 38,
+      "Mjollnir": 29,
+      "Wind Waker": 21,
+      "Ballista": 20,
+      "Watcher's Gaze": 20
+     },
+     "boots": {
+      "Treads of Ermacor": 33
+     },
+     "start": {
+      "Squirrel Scope": 35.7
+     },
+     "souvenirs": {
+      "Seed Repeater": 23.2,
+      "Bandit's Net": 19.4,
+      "Conifer Caltrops": 14.8
+     },
+     "trinket_shares": [
+      [
+       "Sharpshooter",
+       "Макс. урон",
+       87.4
+      ],
+      [
+       "Sharpshooter",
+       "Перезарядка",
+       82.7
+      ],
+      [
+       "Acorn Shot",
+       "Отскоков",
+       36.6
+      ],
+      [
+       "Scurry",
+       "Доп. скорость передвижения",
+       36.6
+      ],
+      [
+       "Scurry",
+       "Длительность",
+       35.8
+      ],
+      [
+       "Augment Amplifier",
+       "Сила остальных примочек предмета",
+       47
+      ],
+      [
+       "Item Base Stats",
+       "Характеристики и пассивные способности предмета",
+       38.9
+      ]
+     ]
+    }
+   ],
+   "souvenirs": [
+    "Seed Repeater",
+    "Yurnero's Katana",
+    "Side Gunner",
+    "Squirrel Scope"
+   ],
+   "abilities": [
+    "Acorn Shot",
+    "Bushwhack",
+    "Decoy",
+    "Hunter's Boomerang",
+    "Mistwoods Wayfarer",
+    "Scurry",
+    "Sharpshooter"
+   ]
+  },
+  "Void Spirit": {
+   "delta": -4.8,
+   "items": {
+    "Aghanim's Scepter": 53.9,
+    "Octarine Core": 53.7,
+    "Daedalus": 30.0,
+    "Parasma": 21.6,
+    "Bloodstone": 19.0,
+    "Satanic": 14.3,
+    "Butterfly": 10.4,
+    "Trident": 50.4,
+    "Spell Prism": 22.1,
+    "Quickening Charm": 12.0,
+    "Timeless Relic": 9.2
+   },
+   "boots": {
+    "Power Treads": 32.2,
+    "Phase Boots": 17.7,
+    "Boots of Speed": 6.4,
+    "Treads of Ermacor": 21.7
+   },
+   "builds": [
+    {
+     "name": "Astral Step",
+     "share": 40,
+     "delta": 1.9,
+     "souvenir": "Dimensional Blade",
+     "trinkets": "восстановление заряда, урон метки, дальность",
+     "items": {
+      "Trident": 65,
+      "Daedalus": 59,
+      "Octarine Core": 28,
+      "Aghanim's Scepter": 27,
+      "Satanic": 26,
+      "Spell Prism": 18
+     },
+     "boots": {
+      "Treads of Ermacor": 41
+     },
+     "start": {
+      "Dimensional Blade": 30.3
+     },
+     "souvenirs": {
+      "Aether Echoes": 22.8,
+      "Reverberating Gloves": 18.3,
+      "Nishai Totem": 10.8
+     },
+     "trinket_shares": [
+      [
+       "Astral Step",
+       "Время восстановления заряда",
+       80.1
+      ],
+      [
+       "Astral Step",
+       "Урон от метки пустоты",
+       72.5
+      ],
+      [
+       "Astral Step",
+       "Дальность",
+       72.3
+      ],
+      [
+       "Dissimilate",
+       "Перезарядка",
+       41.2
+      ],
+      [
+       "Dissimilate",
+       "Урон",
+       37.1
+      ],
+      [
+       "Resonant Pulse",
+       "Перезарядка",
+       35.4
+      ],
+      [
+       "Augment Amplifier",
+       "Сила остальных примочек предмета",
+       62.5
+      ],
+      [
+       "Item Base Stats",
+       "Характеристики и пассивные способности предмета",
+       44.6
+      ]
+     ]
+    },
+    {
+     "name": "Resonant Pulse",
+     "share": 25,
+     "delta": -0.8,
+     "souvenir": "Reverberating Gloves",
+     "trinkets": "перезарядка, урон, барьер",
+     "items": {
+      "Trident": 61,
+      "Daedalus": 56,
+      "Aghanim's Scepter": 37,
+      "Satanic": 27,
+      "Octarine Core": 24,
+      "Spell Prism": 16
+     },
+     "boots": {
+      "Treads of Ermacor": 40
+     },
+     "start": {
+      "Reverberating Gloves": 26.7,
+      "Dimensional Blade": 17.4
+     },
+     "souvenirs": {
+      "Dimensional Blade": 26.6,
+      "Aether Echoes": 18.9,
+      "Nishai Totem": 11.9
+     },
+     "trinket_shares": [
+      [
+       "Resonant Pulse",
+       "Перезарядка",
+       71.5
+      ],
+      [
+       "Resonant Pulse",
+       "Базовое здоровье барьера",
+       68.5
+      ],
+      [
+       "Resonant Pulse",
+       "Урон",
+       68
+      ],
+      [
+       "Astral Step",
+       "Время восстановления заряда",
+       40.6
+      ],
+      [
+       "Dissimilate",
+       "Перезарядка",
+       39.5
+      ],
+      [
+       "Astral Step",
+       "Урон от метки пустоты",
+       37.8
+      ],
+      [
+       "Astral Step",
+       "Дальность",
+       37.7
+      ],
+      [
+       "Augment Amplifier",
+       "Сила остальных примочек предмета",
+       55.7
+      ],
+      [
+       "Item Base Stats",
+       "Характеристики и пассивные способности предмета",
+       41.5
+      ]
+     ]
+    },
+    {
+     "name": "Aether Remnant",
+     "share": 18,
+     "delta": -2.8,
+     "souvenir": "Aether Echoes",
+     "trinkets": "урон, перезарядка, длительность притягивания",
+     "items": {
+      "Trident": 62,
+      "Daedalus": 50,
+      "Octarine Core": 30,
+      "Aghanim's Scepter": 28,
+      "Satanic": 22,
+      "Spell Prism": 20
+     },
+     "boots": {
+      "Treads of Ermacor": 42
+     },
+     "start": {
+      "Aether Echoes": 29
+     },
+     "souvenirs": {
+      "Dimensional Blade": 24,
+      "Reverberating Gloves": 19.4,
+      "Nishai Totem": 10.8
+     },
+     "trinket_shares": [
+      [
+       "Aether Remnant",
+       "Урон",
+       74.1
+      ],
+      [
+       "Aether Remnant",
+       "Длительность притягивания",
+       66.2
+      ],
+      [
+       "Aether Remnant",
+       "Перезарядка",
+       66
+      ],
+      [
+       "Astral Step",
+       "Время восстановления заряда",
+       43.3
+      ],
+      [
+       "Dissimilate",
+       "Перезарядка",
+       42.5
+      ],
+      [
+       "Astral Step",
+       "Дальность",
+       39.2
+      ],
+      [
+       "Dissimilate",
+       "Урон",
+       38
+      ],
+      [
+       "Augment Amplifier",
+       "Сила остальных примочек предмета",
+       57.3
+      ],
+      [
+       "Item Base Stats",
+       "Характеристики и пассивные способности предмета",
+       43
+      ]
+     ]
+    },
+    {
+     "name": "Dissimilate",
+     "share": 17,
+     "delta": -0.3,
+     "souvenir": "Dimensional Blade",
+     "trinkets": "перезарядка, урон",
+     "items": {
+      "Trident": 63,
+      "Daedalus": 48,
+      "Octarine Core": 33,
+      "Aghanim's Scepter": 27,
+      "Satanic": 24,
+      "Spell Prism": 21
+     },
+     "boots": {
+      "Treads of Ermacor": 38
+     },
+     "start": {
+      "Aether Echoes": 17.9,
+      "Dimensional Blade": 17.8
+     },
+     "souvenirs": {
+      "Dimensional Blade": 27.4,
+      "Rift Aid Kit": 20.7,
+      "Reverberating Gloves": 18.2
+     },
+     "trinket_shares": [
+      [
+       "Dissimilate",
+       "Перезарядка",
+       84.8
+      ],
+      [
+       "Dissimilate",
+       "Урон",
+       78.8
+      ],
+      [
+       "Astral Step",
+       "Время восстановления заряда",
+       43.4
+      ],
+      [
+       "Augment Amplifier",
+       "Сила остальных примочек предмета",
+       57.4
+      ],
+      [
+       "Item Base Stats",
+       "Характеристики и пассивные способности предмета",
+       44.6
+      ]
+     ]
+    }
+   ],
+   "souvenirs": [
+    "Aether Echoes",
+    "Dimensional Blade",
+    "Nishai Totem",
+    "Frostburn Skull"
+   ],
+   "abilities": [
+    "Aether Remnant",
+    "Astral Step",
+    "Dissimilate",
+    "Intrinsic Edge",
+    "Resonant Pulse"
+   ]
+  },
+  "Dawnbreaker": {
+   "delta": -5.2,
+   "items": {
+    "Daedalus": 57.0,
+    "Echo Sabre": 42.0,
+    "Satanic": 33.0,
+    "Ristul's Devotion": 26.0,
+    "Assault Cuirass": 23.0,
+    "Watcher's Gaze": 24.0
+   },
+   "boots": {
+    "Sabatons of Mordiggian": 44.0
+   },
+   "builds": [
+    {
+     "name": "Luminosity",
+     "share": 44,
+     "delta": 2.9,
+     "souvenir": "Solar Battery",
+     "trinkets": "критический урон, лечение от капитанов",
+     "items": {
+      "Daedalus": 57,
+      "Echo Sabre": 42,
+      "Satanic": 33,
+      "Ristul's Devotion": 26,
+      "Watcher's Gaze": 24,
+      "Assault Cuirass": 23
+     },
+     "boots": {
+      "Sabatons of Mordiggian": 44
+     },
+     "start": {
+      "Solar Battery": 30.6,
+      "Sunward Armor": 25.1
+     },
+     "souvenirs": {
+      "Sunward Armor": 34.2,
+      "Pulsar Explosion": 12.8,
+      "Gleaming Hammer": 12.4
+     },
+     "trinket_shares": [
+      [
+       "Luminosity",
+       "Критический урон",
+       92.7
+      ],
+      [
+       "Luminosity",
+       "Лечение от капитанов",
+       77.7
+      ],
+      [
+       "Break Of Dawn",
+       "Урон за эффект",
+       47.8
+      ],
+      [
+       "Starbreaker",
+       "Урон от удара",
+       36
+      ],
+      [
+       "Item Base Stats",
+       "Характеристики и пассивные способности предмета",
+       43.2
+      ],
+      [
+       "Item Extra Charge",
+       "Доп. заряды активной способности",
+       41.4
+      ]
+     ]
+    },
+    {
+     "name": "Starbreaker",
+     "share": 20,
+     "delta": -0.7,
+     "souvenir": "Sunward Armor",
+     "trinkets": "урон от удара, перезарядка, радиус",
+     "items": {
+      "Daedalus": 50,
+      "Echo Sabre": 34,
+      "Ristul's Devotion": 30,
+      "Satanic": 25,
+      "Watcher's Gaze": 23,
+      "Assault Cuirass": 21
+     },
+     "boots": {
+      "Sabatons of Mordiggian": 40
+     },
+     "start": {
+      "Sunward Armor": 30.5,
+      "Solar Battery": 18.4
+     },
+     "souvenirs": {
+      "Solar Battery": 28.1,
+      "Pulsar Explosion": 15.9,
+      "Gleaming Hammer": 15.6
+     },
+     "trinket_shares": [
+      [
+       "Starbreaker",
+       "Урон от удара",
+       70.5
+      ],
+      [
+       "Starbreaker",
+       "Перезарядка",
+       70.5
+      ],
+      [
+       "Starbreaker",
+       "Радиус удара",
+       66.5
+      ],
+      [
+       "Luminosity",
+       "Критический урон",
+       63.3
+      ],
+      [
+       "Break Of Dawn",
+       "Урон за эффект",
+       48.2
+      ],
+      [
+       "Luminosity",
+       "Лечение от капитанов",
+       48.1
+      ],
+      [
+       "Item Base Stats",
+       "Характеристики и пассивные способности предмета",
+       40
+      ],
+      [
+       "Augment Amplifier",
+       "Сила остальных примочек предмета",
+       37.1
+      ]
+     ]
+    },
+    {
+     "name": "Celestial Hammer",
+     "share": 14,
+     "delta": -4.7,
+     "souvenir": "Pulsar Explosion",
+     "trinkets": "урон огненного следа, радиус следа, перезарядка",
+     "items": {
+      "Ristul's Devotion": 35,
+      "Daedalus": 34,
+      "Aghanim's Scepter": 30,
+      "Echo Sabre": 24,
+      "Assault Cuirass": 20,
+      "Arcanist's Armor": 17
+     },
+     "boots": {
+      "Sabatons of Mordiggian": 30
+     },
+     "start": {
+      "Pulsar Explosion": 29.5,
+      "Gleaming Hammer": 21.4
+     },
+     "souvenirs": {
+      "Gleaming Hammer": 27.1,
+      "Solar Battery": 22.1,
+      "Sunward Armor": 20.1
+     },
+     "trinket_shares": [
+      [
+       "Celestial Hammer",
+       "Урон в секунду от огненного следа",
+       73.4
+      ],
+      [
+       "Celestial Hammer",
+       "Радиус огненного следа",
+       70.7
+      ],
+      [
+       "Celestial Hammer",
+       "Перезарядка",
+       66.2
+      ],
+      [
+       "Luminosity",
+       "Критический урон",
+       50.2
+      ],
+      [
+       "Luminosity",
+       "Лечение от капитанов",
+       44.4
+      ],
+      [
+       "Break Of Dawn",
+       "Урон за эффект",
+       41.7
+      ],
+      [
+       "Solar Guardian",
+       "Перезарядка",
+       40.1
+      ],
+      [
+       "Augment Amplifier",
+       "Сила остальных примочек предмета",
+       39.4
+      ],
+      [
+       "Item Base Stats",
+       "Характеристики и пассивные способности предмета",
+       38.7
+      ]
+     ]
+    },
+    {
+     "name": "Solar Guardian",
+     "share": 17,
+     "delta": -4.4,
+     "souvenir": "Pulsar Explosion",
+     "trinkets": "урон за пульсацию, перезарядка, урон от приземления",
+     "items": {
+      "Ristul's Devotion": 41,
+      "Aghanim's Scepter": 35,
+      "Daedalus": 30,
+      "Echo Sabre": 24,
+      "Arcanist's Armor": 21,
+      "Assault Cuirass": 17
+     },
+     "boots": {
+      "Sabatons of Mordiggian": 32
+     },
+     "start": {
+      "Pulsar Explosion": 30.8,
+      "Gleaming Hammer": 25.8
+     },
+     "souvenirs": {
+      "Gleaming Hammer": 32,
+      "Sunward Armor": 22.7,
+      "Solar Battery": 17.7
+     },
+     "trinket_shares": [
+      [
+       "Solar Guardian",
+       "Урон за пульсацию",
+       77.3
+      ],
+      [
+       "Solar Guardian",
+       "Перезарядка",
+       75.6
+      ],
+      [
+       "Solar Guardian",
+       "Урон от приземления",
+       68.6
+      ],
+      [
+       "Luminosity",
+       "Критический урон",
+       45.4
+      ],
+      [
+       "Break Of Dawn",
+       "Урон за эффект",
+       43.5
+      ],
+      [
+       "Luminosity",
+       "Лечение от капитанов",
+       41.2
+      ],
+      [
+       "Celestial Hammer",
+       "Урон в секунду от огненного следа",
+       37.1
+      ],
+      [
+       "Augment Amplifier",
+       "Сила остальных примочек предмета",
+       41.1
+      ],
+      [
+       "Item Base Stats",
+       "Характеристики и пассивные способности предмета",
+       36.8
+      ]
+     ]
+    }
+   ],
+   "souvenirs": [],
+   "abilities": [
+    "Break Of Dawn",
+    "Celestial Hammer",
+    "Luminosity",
+    "Solar Guardian",
+    "Starbreaker"
+   ]
+  },
+  "Dazzle": {
+   "delta": 2.3,
+   "items": {
+    "Octarine Core": 67.0,
+    "Aghanim's Scepter": 35.0,
+    "Wind Waker": 31.0,
+    "Eul's Scepter of Divinity": 18.0,
+    "Spell Prism": 46.0,
+    "Trickster Cloak": 17.0
+   },
+   "boots": {
+    "Guardian Greaves": 24.0
+   },
+   "builds": [
+    {
+     "name": "Shallow Grave",
+     "share": 57,
+     "delta": 2.2,
+     "souvenir": "Dezun Charm",
+     "trinkets": "перезарядка, длительность",
+     "items": {
+      "Octarine Core": 67,
+      "Spell Prism": 46,
+      "Aghanim's Scepter": 35,
+      "Wind Waker": 31,
+      "Eul's Scepter of Divinity": 18,
+      "Trickster Cloak": 17
+     },
+     "boots": {
+      "Guardian Greaves": 24
+     },
+     "start": {
+      "Dezun Charm": 14.6,
+      "Hexbloom Orchid": 13.5
+     },
+     "souvenirs": {
+      "Gravedigger's Cloak": 18.1,
+      "Hexbloom Orchid": 17.8,
+      "Frogling Bell": 12.6
+     },
+     "trinket_shares": [
+      [
+       "Shallow Grave",
+       "Перезарядка",
+       91
+      ],
+      [
+       "Shallow Grave",
+       "Длительность",
+       89
+      ],
+      [
+       "Augment Amplifier",
+       "Сила остальных примочек предмета",
+       57.1
+      ],
+      [
+       "Item Base Stats",
+       "Характеристики и пассивные способности предмета",
+       41.1
+      ]
+     ]
+    },
+    {
+     "name": "Shadow Wave",
+     "share": 24,
+     "delta": -1.1,
+     "souvenir": "Dezun Charm",
+     "trinkets": "перезарядка, макс. целей, урон",
+     "items": {
+      "Aghanim's Scepter": 61,
+      "Octarine Core": 55,
+      "Spell Prism": 33,
+      "Wind Waker": 30,
+      "Trident": 17,
+      "Trickster Cloak": 16
+     },
+     "boots": {
+      "Guardian Greaves": 25
+     },
+     "start": {
+      "Dezun Charm": 19.8,
+      "Hexbloom Orchid": 14.2
+     },
+     "souvenirs": {
+      "Hexbloom Orchid": 19.7,
+      "Gravedigger's Cloak": 15.8,
+      "Nothl Sigil": 14.1
+     },
+     "trinket_shares": [
+      [
+       "Shadow Wave",
+       "Перезарядка",
+       78.1
+      ],
+      [
+       "Shadow Wave",
+       "Макс. целей",
+       75.3
+      ],
+      [
+       "Shadow Wave",
+       "Урон",
+       69.2
+      ],
+      [
+       "Shallow Grave",
+       "Перезарядка",
+       47.6
+      ],
+      [
+       "Shallow Grave",
+       "Длительность",
+       45.7
+      ],
+      [
+       "Augment Amplifier",
+       "Сила остальных примочек предмета",
+       46
+      ],
+      [
+       "Item Base Stats",
+       "Характеристики и пассивные способности предмета",
+       35.5
+      ]
+     ]
+    },
+    {
+     "name": "Poison Touch",
+     "share": 11,
+     "delta": -4.2,
+     "souvenir": "Hexbloom Orchid",
+     "trinkets": "перезарядка, урон в секунду, число целей",
+     "items": {
+      "Aghanim's Scepter": 44,
+      "Octarine Core": 40,
+      "Wind Waker": 27,
+      "Spell Prism": 26,
+      "Trident": 20,
+      "Daedalus": 18
+     },
+     "boots": {
+      "Guardian Greaves": 19
+     },
+     "start": {
+      "Hexbloom Orchid": 26.3
+     },
+     "souvenirs": {
+      "Nothl Sigil": 16.2,
+      "Dezun Charm": 16.1,
+      "Gravedigger's Cloak": 15.2
+     },
+     "trinket_shares": [
+      [
+       "Poison Touch",
+       "Перезарядка",
+       67.2
+      ],
+      [
+       "Poison Touch",
+       "Урон в секунду",
+       67
+      ],
+      [
+       "Poison Touch",
+       "Целей",
+       65.6
+      ],
+      [
+       "Shallow Grave",
+       "Перезарядка",
+       39.7
+      ],
+      [
+       "Shadow Wave",
+       "Перезарядка",
+       39.3
+      ],
+      [
+       "Shallow Grave",
+       "Длительность",
+       38.7
+      ],
+      [
+       "Augment Amplifier",
+       "Сила остальных примочек предмета",
+       40.2
+      ],
+      [
+       "Item Base Stats",
+       "Характеристики и пассивные способности предмета",
+       32.5
+      ]
+     ]
+    },
+    {
+     "name": "Nothl Projection",
+     "share": 8,
+     "delta": -4.9,
+     "souvenir": "Nothl Sigil",
+     "trinkets": "перезарядка, макс. длительность, дальность",
+     "items": {
+      "Octarine Core": 48,
+      "Aghanim's Scepter": 47,
+      "Spell Prism": 36,
+      "Wind Waker": 29,
+      "Trident": 20,
+      "Daedalus": 17
+     },
+     "boots": {
+      "Guardian Greaves": 19
+     },
+     "start": {
+      "Nothl Sigil": 19.5,
+      "Dezun Charm": 17.7
+     },
+     "souvenirs": {
+      "Dezun Charm": 22.8,
+      "Hexbloom Orchid": 22.8,
+      "Gravedigger's Cloak": 14.8
+     },
+     "trinket_shares": [
+      [
+       "Nothl Projection",
+       "Перезарядка",
+       75.2
+      ],
+      [
+       "Nothl Projection",
+       "Макс. длительность",
+       73.2
+      ],
+      [
+       "Nothl Projection",
+       "Дальность применения",
+       61.7
+      ],
+      [
+       "Shallow Grave",
+       "Перезарядка",
+       45.3
+      ],
+      [
+       "Shallow Grave",
+       "Длительность",
+       42.9
+      ],
+      [
+       "Shadow Wave",
+       "Перезарядка",
+       40
+      ],
+      [
+       "Shadow Wave",
+       "Макс. целей",
+       37.4
+      ],
+      [
+       "Augment Amplifier",
+       "Сила остальных примочек предмета",
+       42.7
+      ],
+      [
+       "Item Base Stats",
+       "Характеристики и пассивные способности предмета",
+       35
+      ]
+     ]
+    }
+   ],
+   "souvenirs": [],
+   "abilities": [
+    "Nothl Projection",
+    "Poison Touch",
+    "Shadow Wave",
+    "Shallow Grave",
+    "Weave"
+   ]
+  },
+  "Venomancer": {
+   "delta": -7.0,
+   "items": {
+    "Octarine Core": 59.4,
+    "Aghanim's Scepter": 58.2,
+    "Bloodstone": 27.6,
+    "Wind Waker": 19.7,
+    "Shiva's Guard": 18.0,
+    "Hydra's Breath": 12.8,
+    "Aether Lens": 11.9,
+    "Trident": 20.9,
+    "Spell Prism": 20.4,
+    "Quickening Charm": 10.7,
+    "Wand of the Brine": 9.7,
+    "Timeless Relic": 8.7
+   },
+   "boots": {
+    "Boots of Bearing": 31.0,
+    "Guardian Greaves": 24.5,
+    "Phase Boots": 8.8
+   },
+   "builds": [
+    {
+     "name": "Snakekiss",
+     "share": 29,
+     "delta": 3.6,
+     "souvenir": "Serpent Locket",
+     "trinkets": "длительность, скорость передвижения, начальное лечение",
+     "items": {
+      "Octarine Core": 39,
+      "Wind Waker": 34,
+      "Trident": 29,
+      "Aghanim's Scepter": 27,
+      "Trickster Cloak": 23,
+      "Spell Prism": 20
+     },
+     "boots": {
+      "Boots of Bearing": 26
+     },
+     "start": {
+      "Serpent Locket": 25.9,
+      "Spiteblood Gland": 16.1
+     },
+     "souvenirs": {
+      "Spiteblood Gland": 23.8,
+      "Miasma Fang": 19.2,
+      "Ultimyr Hellchains": 10.9
+     },
+     "trinket_shares": [
+      [
+       "Snakekiss",
+       "Длительность",
+       81.6
+      ],
+      [
+       "Snakekiss",
+       "Доп. скорость передвижения",
+       76.5
+      ],
+      [
+       "Snakekiss",
+       "Начальное лечение",
+       72.7
+      ],
+      [
+       "Noxious Plague",
+       "Начальный урон",
+       49.3
+      ],
+      [
+       "Noxious Plague",
+       "Перезарядка",
+       46.8
+      ],
+      [
+       "Plague Ward",
+       "Урон тотема",
+       44.5
+      ],
+      [
+       "Plague Ward",
+       "Перезарядка",
+       42.1
+      ],
+      [
+       "Augment Amplifier",
+       "Сила остальных примочек предмета",
+       45
+      ],
+      [
+       "Item Base Stats",
+       "Характеристики и пассивные способности предмета",
+       39.2
+      ]
+     ]
+    },
+    {
+     "name": "Plague Ward",
+     "share": 28,
+     "delta": -3.9,
+     "souvenir": "Nesting Urn",
+     "trinkets": "урон тотема, перезарядка",
+     "items": {
+      "Octarine Core": 48,
+      "Wind Waker": 32,
+      "Aghanim's Scepter": 29,
+      "Spell Prism": 26,
+      "Trident": 22,
+      "Quickening Charm": 17
+     },
+     "boots": {},
+     "start": {
+      "Nesting Urn": 29.9
+     },
+     "souvenirs": {
+      "Spiteblood Gland": 19.2,
+      "Miasma Fang": 18.2,
+      "Keen Beacon": 16
+     },
+     "trinket_shares": [
+      [
+       "Plague Ward",
+       "Урон тотема",
+       89.4
+      ],
+      [
+       "Plague Ward",
+       "Перезарядка",
+       89.2
+      ],
+      [
+       "Noxious Plague",
+       "Начальный урон",
+       47
+      ],
+      [
+       "Noxious Plague",
+       "Перезарядка",
+       45.2
+      ],
+      [
+       "Snakekiss",
+       "Длительность",
+       35.6
+      ],
+      [
+       "Augment Amplifier",
+       "Сила остальных примочек предмета",
+       44.9
+      ],
+      [
+       "Item Base Stats",
+       "Характеристики и пассивные способности предмета",
+       32.8
+      ]
+     ]
+    },
+    {
+     "name": "Noxious Plague",
+     "share": 28,
+     "delta": 1.2,
+     "souvenir": "Spiteblood Gland",
+     "trinkets": "начальный урон, перезарядка",
+     "items": {
+      "Aghanim's Scepter": 53,
+      "Octarine Core": 45,
+      "Wind Waker": 33,
+      "Spell Prism": 25,
+      "Trident": 23,
+      "Bloodstone": 17
+     },
+     "boots": {},
+     "start": {
+      "Spiteblood Gland": 33.3
+     },
+     "souvenirs": {
+      "Miasma Fang": 21.9,
+      "Serpent Locket": 18.3,
+      "Nesting Urn": 13.5
+     },
+     "trinket_shares": [
+      [
+       "Noxious Plague",
+       "Начальный урон",
+       90.3
+      ],
+      [
+       "Noxious Plague",
+       "Перезарядка",
+       89.4
+      ],
+      [
+       "Plague Ward",
+       "Перезарядка",
+       46.8
+      ],
+      [
+       "Plague Ward",
+       "Урон тотема",
+       44.6
+      ],
+      [
+       "Snakekiss",
+       "Длительность",
+       39.7
+      ],
+      [
+       "Venomous Gale",
+       "Перезарядка",
+       38.8
+      ],
+      [
+       "Augment Amplifier",
+       "Сила остальных примочек предмета",
+       40.6
+      ],
+      [
+       "Item Base Stats",
+       "Характеристики и пассивные способности предмета",
+       35.1
+      ]
+     ]
+    },
+    {
+     "name": "Venomous Gale",
+     "share": 15,
+     "delta": -1.7,
+     "souvenir": "Miasma Fang",
+     "trinkets": "урон от попадания, перезарядка, дальность",
+     "items": {
+      "Octarine Core": 43,
+      "Aghanim's Scepter": 39,
+      "Wind Waker": 32,
+      "Trident": 26,
+      "Spell Prism": 23,
+      "Bloodstone": 15
+     },
+     "boots": {},
+     "start": {
+      "Miasma Fang": 32.9
+     },
+     "souvenirs": {
+      "Spiteblood Gland": 21.5,
+      "Serpent Locket": 16.8,
+      "Ultimyr Hellchains": 15.7
+     },
+     "trinket_shares": [
+      [
+       "Venomous Gale",
+       "Перезарядка",
+       75
+      ],
+      [
+       "Venomous Gale",
+       "Урон от попадания",
+       74.9
+      ],
+      [
+       "Venomous Gale",
+       "Дальность применения",
+       68.9
+      ],
+      [
+       "Noxious Plague",
+       "Начальный урон",
+       53.3
+      ],
+      [
+       "Noxious Plague",
+       "Перезарядка",
+       52.9
+      ],
+      [
+       "Plague Ward",
+       "Урон тотема",
+       49.8
+      ],
+      [
+       "Plague Ward",
+       "Перезарядка",
+       48.3
+      ],
+      [
+       "Augment Amplifier",
+       "Сила остальных примочек предмета",
+       39.2
+      ],
+      [
+       "Item Base Stats",
+       "Характеристики и пассивные способности предмета",
+       35.3
+      ]
+     ]
+    }
+   ],
+   "souvenirs": [
+    "Miasma Fang",
+    "Ultimyr Hellchains",
+    "Frostburn Skull",
+    "Spiteblood Gland"
+   ],
+   "abilities": [
+    "Noxious Plague",
+    "Plague Ward",
+    "Poison Sting",
+    "Snakekiss",
+    "Venomous Gale"
+   ]
+  },
+  "Ursa": {
+   "delta": -6.0,
+   "items": {
+    "Daedalus": 66.0,
+    "Satanic": 45.0,
+    "Echo Sabre": 29.0,
+    "Battle Fury": 20.0,
+    "Aghanim's Scepter": 17.0,
+    "Watcher's Gaze": 20.0
+   },
+   "boots": {
+    "Treads of Ermacor": 25.0
+   },
+   "builds": [
+    {
+     "name": "Fury Swipes",
+     "share": 48,
+     "delta": 3.5,
+     "souvenir": "Bear Scout's Sash",
+     "trinkets": "макс. число эффектов, урон за атаку",
+     "items": {
+      "Daedalus": 66,
+      "Satanic": 45,
+      "Echo Sabre": 29,
+      "Battle Fury": 20,
+      "Watcher's Gaze": 20,
+      "Aghanim's Scepter": 17
+     },
+     "boots": {
+      "Treads of Ermacor": 25
+     },
+     "start": {
+      "Bear Scout's Sash": 21.7,
+      "Sharp Shredders": 17.1
+     },
+     "souvenirs": {
+      "Sharp Shredders": 22.7,
+      "Dirty Claws": 17.6,
+      "Rampage Paws": 15.9
+     },
+     "trinket_shares": [
+      [
+       "Fury Swipes",
+       "Макс. число эффектов",
+       92.8
+      ],
+      [
+       "Fury Swipes",
+       "Урон за атаку",
+       89.3
+      ],
+      [
+       "Overpower",
+       "Перезарядка",
+       41.1
+      ],
+      [
+       "Enrage",
+       "Перезарядка",
+       38.9
+      ],
+      [
+       "Overpower",
+       "Доп. скорость атаки",
+       37.8
+      ],
+      [
+       "Enrage",
+       "Длительность",
+       36.9
+      ],
+      [
+       "Augment Amplifier",
+       "Сила остальных примочек предмета",
+       43.8
+      ],
+      [
+       "Item Base Stats",
+       "Характеристики и пассивные способности предмета",
+       42.5
+      ]
+     ]
+    },
+    {
+     "name": "Enrage",
+     "share": 22,
+     "delta": -3.7,
+     "souvenir": "Rampage Paws",
+     "trinkets": "перезарядка, длительность, снижение урона",
+     "items": {
+      "Daedalus": 49,
+      "Satanic": 35,
+      "Aghanim's Scepter": 34,
+      "Echo Sabre": 23,
+      "Spell Prism": 18,
+      "Ristul's Devotion": 18
+     },
+     "boots": {
+      "Treads of Ermacor": 22
+     },
+     "start": {
+      "Rampage Paws": 27.7
+     },
+     "souvenirs": {
+      "Bear Scout's Sash": 18.4,
+      "Sharp Shredders": 18.3,
+      "Dirty Claws": 18.2
+     },
+     "trinket_shares": [
+      [
+       "Enrage",
+       "Перезарядка",
+       83.9
+      ],
+      [
+       "Enrage",
+       "Длительность",
+       78.3
+      ],
+      [
+       "Enrage",
+       "Снижение урона",
+       67.3
+      ],
+      [
+       "Fury Swipes",
+       "Макс. число эффектов",
+       56.4
+      ],
+      [
+       "Fury Swipes",
+       "Урон за атаку",
+       51.7
+      ],
+      [
+       "Overpower",
+       "Перезарядка",
+       38.6
+      ],
+      [
+       "Overpower",
+       "Доп. скорость атаки",
+       36.4
+      ],
+      [
+       "Augment Amplifier",
+       "Сила остальных примочек предмета",
+       42.2
+      ],
+      [
+       "Item Base Stats",
+       "Характеристики и пассивные способности предмета",
+       37.3
+      ]
+     ]
+    },
+    {
+     "name": "Overpower",
+     "share": 17,
+     "delta": -2.0,
+     "souvenir": "Sharp Shredders",
+     "trinkets": "скорость атаки, перезарядка, число атак",
+     "items": {
+      "Daedalus": 60,
+      "Satanic": 42,
+      "Battle Fury": 27,
+      "Watcher's Gaze": 21,
+      "Aghanim's Scepter": 19,
+      "Echo Sabre": 19
+     },
+     "boots": {
+      "Sabatons of Mordiggian": 21
+     },
+     "start": {
+      "Sharp Shredders": 18.3,
+      "Bear Scout's Sash": 15
+     },
+     "souvenirs": {
+      "Bear Scout's Sash": 21.4,
+      "Rampage Paws": 19.6,
+      "Dirty Claws": 17.4
+     },
+     "trinket_shares": [
+      [
+       "Overpower",
+       "Перезарядка",
+       80.3
+      ],
+      [
+       "Overpower",
+       "Доп. скорость атаки",
+       80.2
+      ],
+      [
+       "Overpower",
+       "Атак",
+       55.9
+      ],
+      [
+       "Fury Swipes",
+       "Макс. число эффектов",
+       57.5
+      ],
+      [
+       "Fury Swipes",
+       "Урон за атаку",
+       56.7
+      ],
+      [
+       "Enrage",
+       "Перезарядка",
+       39
+      ],
+      [
+       "Augment Amplifier",
+       "Сила остальных примочек предмета",
+       38.6
+      ],
+      [
+       "Item Base Stats",
+       "Характеристики и пассивные способности предмета",
+       37.6
+      ]
+     ]
+    },
+    {
+     "name": "Earthshock",
+     "share": 13,
+     "delta": -3.5,
+     "souvenir": "Dirty Claws",
+     "trinkets": "урон, перезарядка, радиус",
+     "items": {
+      "Daedalus": 41,
+      "Satanic": 29,
+      "Aghanim's Scepter": 26,
+      "Echo Sabre": 19,
+      "Ristul's Devotion": 16,
+      "Battle Fury": 16
+     },
+     "boots": {
+      "Treads of Ermacor": 21
+     },
+     "start": {
+      "Dirty Claws": 25.1,
+      "Rampage Paws": 21.5
+     },
+     "souvenirs": {
+      "Rampage Paws": 28.8,
+      "Bear Scout's Sash": 19.4,
+      "Sharp Shredders": 15.9
+     },
+     "trinket_shares": [
+      [
+       "Earthshock",
+       "Урон",
+       73.4
+      ],
+      [
+       "Earthshock",
+       "Перезарядка",
+       70
+      ],
+      [
+       "Earthshock",
+       "Радиус",
+       66.8
+      ],
+      [
+       "Fury Swipes",
+       "Урон за атаку",
+       49.6
+      ],
+      [
+       "Fury Swipes",
+       "Макс. число эффектов",
+       49
+      ],
+      [
+       "Enrage",
+       "Длительность",
+       37.5
+      ],
+      [
+       "Enrage",
+       "Перезарядка",
+       36
+      ],
+      [
+       "Augment Amplifier",
+       "Сила остальных примочек предмета",
+       36.3
+      ],
+      [
+       "Item Base Stats",
+       "Характеристики и пассивные способности предмета",
+       33.8
+      ]
+     ]
+    }
+   ],
+   "souvenirs": [],
+   "abilities": [
+    "Earthshock",
+    "Enrage",
+    "Fury Swipes",
+    "Maul",
+    "Overpower"
+   ]
+  },
+  "Spirit Breaker": {
+   "delta": -15.8,
+   "items": {
+    "Aghanim's Scepter": 55.0,
+    "Octarine Core": 41.0,
+    "Wind Waker": 27.0,
+    "Ristul's Devotion": 24.0,
+    "Trident": 41.0,
+    "Spell Prism": 18.0
+   },
+   "boots": {
+    "Phase Boots": 36.0
+   },
+   "builds": [
+    {
+     "name": "Charge of Darkness",
+     "share": 43,
+     "delta": 0.0,
+     "souvenir": "Frenzied Whistle",
+     "trinkets": "перезарядка, скорость разбега",
+     "items": {
+      "Aghanim's Scepter": 55,
+      "Trident": 41,
+      "Octarine Core": 41,
+      "Wind Waker": 27,
+      "Ristul's Devotion": 24,
+      "Spell Prism": 18
+     },
+     "boots": {
+      "Phase Boots": 36
+     },
+     "start": {
+      "Frenzied Whistle": 30.4
+     },
+     "souvenirs": {
+      "Heavy Dice": 25.5,
+      "Imperator's Regalia": 25.1,
+      "Planeshifting Gauntlets": 15.4
+     },
+     "trinket_shares": [
+      [
+       "Charge of Darkness",
+       "Перезарядка",
+       88.3
+      ],
+      [
+       "Charge of Darkness",
+       "Доп. скорость разбега",
+       84.8
+      ],
+      [
+       "Greater Bash",
+       "Урон от скорости передвижения",
+       44.9
+      ],
+      [
+       "Bulldoze",
+       "Длительность",
+       37
+      ],
+      [
+       "Greater Bash",
+       "Доп. урон по невосприимчивым к эффектам",
+       35.8
+      ],
+      [
+       "Bulldoze",
+       "Перезарядка",
+       35.4
+      ],
+      [
+       "Augment Amplifier",
+       "Сила остальных примочек предмета",
+       45.7
+      ],
+      [
+       "Item Base Stats",
+       "Характеристики и пассивные способности предмета",
+       32.8
+      ]
+     ]
+    },
+    {
+     "name": "Greater Bash",
+     "share": 26,
+     "delta": -1.2,
+     "souvenir": "Frenzied Whistle",
+     "trinkets": "урон от скорости, шанс оглушения, урон по невосприимчивым",
+     "items": {
+      "Aghanim's Scepter": 51,
+      "Trident": 40,
+      "Octarine Core": 34,
+      "Ristul's Devotion": 26,
+      "Wind Waker": 23,
+      "Eul's Scepter of Divinity": 15
+     },
+     "boots": {},
+     "start": {
+      "Heavy Dice": 23.5,
+      "Frenzied Whistle": 22.7
+     },
+     "souvenirs": {
+      "Frenzied Whistle": 33.2,
+      "Imperator's Regalia": 26.3,
+      "Planeshifting Gauntlets": 19.3
+     },
+     "trinket_shares": [
+      [
+       "Greater Bash",
+       "Урон от скорости передвижения",
+       74.8
+      ],
+      [
+       "Greater Bash",
+       "Доп. урон по невосприимчивым к эффектам",
+       65.5
+      ],
+      [
+       "Greater Bash",
+       "Шанс оглушающего удара",
+       65.5
+      ],
+      [
+       "Charge of Darkness",
+       "Перезарядка",
+       55.9
+      ],
+      [
+       "Charge of Darkness",
+       "Доп. скорость разбега",
+       47.7
+      ],
+      [
+       "Augment Amplifier",
+       "Сила остальных примочек предмета",
+       42.4
+      ],
+      [
+       "Item Base Stats",
+       "Характеристики и пассивные способности предмета",
+       32.7
+      ]
+     ]
+    },
+    {
+     "name": "Bulldoze",
+     "share": 19,
+     "delta": 0.8,
+     "souvenir": "Imperator's Regalia",
+     "trinkets": "длительность, перезарядка, скорость передвижения",
+     "items": {
+      "Aghanim's Scepter": 54,
+      "Trident": 42,
+      "Octarine Core": 40,
+      "Wind Waker": 29,
+      "Ristul's Devotion": 26,
+      "Spell Prism": 16
+     },
+     "boots": {
+      "Sabatons of Mordiggian": 37
+     },
+     "start": {
+      "Imperator's Regalia": 36.3
+     },
+     "souvenirs": {
+      "Frenzied Whistle": 32.6,
+      "Heavy Dice": 23.8,
+      "Explosive Boots": 14.8
+     },
+     "trinket_shares": [
+      [
+       "Bulldoze",
+       "Длительность",
+       74.9
+      ],
+      [
+       "Bulldoze",
+       "Перезарядка",
+       72.6
+      ],
+      [
+       "Bulldoze",
+       "Скорость передвижения",
+       69.7
+      ],
+      [
+       "Charge of Darkness",
+       "Перезарядка",
+       59.3
+      ],
+      [
+       "Charge of Darkness",
+       "Доп. скорость разбега",
+       53.4
+      ],
+      [
+       "Greater Bash",
+       "Урон от скорости передвижения",
+       40.5
+      ],
+      [
+       "Augment Amplifier",
+       "Сила остальных примочек предмета",
+       46.6
+      ],
+      [
+       "Item Base Stats",
+       "Характеристики и пассивные способности предмета",
+       32.5
+      ]
+     ]
+    },
+    {
+     "name": "Nether Strike",
+     "share": 12,
+     "delta": 1.3,
+     "souvenir": "Planeshifting Gauntlets",
+     "trinkets": "перезарядка, урон, дальность",
+     "items": {
+      "Aghanim's Scepter": 49,
+      "Octarine Core": 38,
+      "Trident": 35,
+      "Ristul's Devotion": 31,
+      "Wind Waker": 25,
+      "Spell Prism": 16
+     },
+     "boots": {
+      "Phase Boots": 38
+     },
+     "start": {
+      "Planeshifting Gauntlets": 22.8,
+      "Frenzied Whistle": 19.3
+     },
+     "souvenirs": {
+      "Frenzied Whistle": 28.5,
+      "Heavy Dice": 25.9,
+      "Imperator's Regalia": 17.5
+     },
+     "trinket_shares": [
+      [
+       "Nether Strike",
+       "Перезарядка",
+       75.2
+      ],
+      [
+       "Nether Strike",
+       "Дополнительный урон",
+       71.4
+      ],
+      [
+       "Nether Strike",
+       "Дальность применения",
+       66.5
+      ],
+      [
+       "Charge of Darkness",
+       "Перезарядка",
+       54.4
+      ],
+      [
+       "Charge of Darkness",
+       "Доп. скорость разбега",
+       50.9
+      ],
+      [
+       "Greater Bash",
+       "Урон от скорости передвижения",
+       36.6
+      ],
+      [
+       "Greater Bash",
+       "Доп. урон по невосприимчивым к эффектам",
+       35.7
+      ],
+      [
+       "Augment Amplifier",
+       "Сила остальных примочек предмета",
+       37.6
+      ],
+      [
+       "Item Base Stats",
+       "Характеристики и пассивные способности предмета",
+       30.8
+      ]
+     ]
+    }
+   ],
+   "souvenirs": [],
+   "abilities": [
+    "Bulldoze",
+    "Charge of Darkness",
+    "Empowering Haste",
+    "Greater Bash",
+    "Nether Strike"
+   ]
+  },
+  "Mirana": {
+   "delta": -0.6,
+   "items": {
+    "Aghanim's Scepter": 43.0,
+    "Hydra's Breath": 41.8,
+    "Daedalus": 38.1,
+    "Octarine Core": 36.7,
+    "Mjollnir": 29.7,
+    "Satanic": 27.4,
+    "Butterfly": 26.1,
+    "Trident": 24.9,
+    "Spell Prism": 15.7,
+    "Ballista": 11.7,
+    "Timeless Relic": 7.6
+   },
+   "boots": {
+    "Power Treads": 31.5,
+    "Guardian Greaves": 12.2,
+    "Phase Boots": 9.8,
+    "Treads of Ermacor": 18.2
+   },
+   "builds": [
+    {
+     "name": "Solar Flare",
+     "share": 51,
+     "delta": 3.6,
+     "souvenir": "Sunburst Quiver",
+     "trinkets": "скорость атаки, длительность, перезарядка",
+     "items": {
+      "Daedalus": 61,
+      "Hydra's Breath": 35,
+      "Satanic": 30,
+      "Ballista": 25,
+      "Mjollnir": 21,
+      "Octarine Core": 20
+     },
+     "boots": {
+      "Treads of Ermacor": 36
+     },
+     "start": {
+      "Sunburst Quiver": 27.7
+     },
+     "souvenirs": {
+      "Moonstrider Saddle": 19.7,
+      "Starcaller's Sight": 13.3,
+      "Moonlit Fletching": 10.1
+     },
+     "trinket_shares": [
+      [
+       "Solar Flare",
+       "Макс. скорость атаки",
+       83.7
+      ],
+      [
+       "Solar Flare",
+       "Длительность",
+       83.1
+      ],
+      [
+       "Solar Flare",
+       "Перезарядка",
+       82.1
+      ],
+      [
+       "Leap",
+       "Доп. скорость",
+       60.2
+      ],
+      [
+       "Augment Amplifier",
+       "Сила остальных примочек предмета",
+       52.7
+      ],
+      [
+       "Item Base Stats",
+       "Характеристики и пассивные способности предмета",
+       41.1
+      ]
+     ]
+    },
+    {
+     "name": "Leap",
+     "share": 17,
+     "delta": 2.6,
+     "souvenir": "Moonstrider Saddle",
+     "trinkets": "скорость",
+     "items": {
+      "Daedalus": 65,
+      "Hydra's Breath": 41,
+      "Satanic": 34,
+      "Ballista": 29,
+      "Mjollnir": 24,
+      "Trident": 17
+     },
+     "boots": {
+      "Treads of Ermacor": 38
+     },
+     "start": {
+      "Moonstrider Saddle": 19.7,
+      "Sunburst Quiver": 18.4
+     },
+     "souvenirs": {
+      "Sunburst Quiver": 26.1,
+      "Starcaller's Sight": 11.7,
+      "Nightsilver Glaive": 11
+     },
+     "trinket_shares": [
+      [
+       "Leap",
+       "Доп. скорость",
+       95.5
+      ],
+      [
+       "Solar Flare",
+       "Макс. скорость атаки",
+       47.7
+      ],
+      [
+       "Solar Flare",
+       "Длительность",
+       43.8
+      ],
+      [
+       "Solar Flare",
+       "Перезарядка",
+       40.4
+      ],
+      [
+       "Sacred Arrow",
+       "Макс. дополнительный урон",
+       37.4
+      ],
+      [
+       "Augment Amplifier",
+       "Сила остальных примочек предмета",
+       45.3
+      ],
+      [
+       "Item Base Stats",
+       "Характеристики и пассивные способности предмета",
+       38.1
+      ]
+     ]
+    },
+    {
+     "name": "Sacred Arrow",
+     "share": 13,
+     "delta": -8.1,
+     "souvenir": "Moonlit Fletching",
+     "trinkets": "перезарядка, макс. урон",
+     "items": {
+      "Daedalus": 38,
+      "Aghanim's Scepter": 26,
+      "Hydra's Breath": 24,
+      "Octarine Core": 21,
+      "Satanic": 21,
+      "Trident": 20
+     },
+     "boots": {
+      "Treads of Ermacor": 26
+     },
+     "start": {
+      "Moonlit Fletching": 33.4
+     },
+     "souvenirs": {
+      "Sunburst Quiver": 19.7,
+      "Starcaller's Sight": 14.7,
+      "Moonstrider Saddle": 14.3
+     },
+     "trinket_shares": [
+      [
+       "Sacred Arrow",
+       "Перезарядка",
+       82.9
+      ],
+      [
+       "Sacred Arrow",
+       "Макс. дополнительный урон",
+       80.7
+      ],
+      [
+       "Leap",
+       "Доп. скорость",
+       52.3
+      ],
+      [
+       "Starstorm",
+       "Урон",
+       37
+      ],
+      [
+       "Augment Amplifier",
+       "Сила остальных примочек предмета",
+       38.6
+      ],
+      [
+       "Item Base Stats",
+       "Характеристики и пассивные способности предмета",
+       35.6
+      ]
+     ]
+    },
+    {
+     "name": "Starstorm",
+     "share": 19,
+     "delta": -6.2,
+     "souvenir": "Starcaller's Sight",
+     "trinkets": "урон, перезарядка, радиус",
+     "items": {
+      "Daedalus": 35,
+      "Aghanim's Scepter": 27,
+      "Trident": 25,
+      "Octarine Core": 25,
+      "Hydra's Breath": 21,
+      "Wind Waker": 17
+     },
+     "boots": {
+      "Treads of Ermacor": 26
+     },
+     "start": {
+      "Starcaller's Sight": 37
+     },
+     "souvenirs": {
+      "Sunburst Quiver": 20.5,
+      "Moonstrider Saddle": 15.3,
+      "Moonlit Fletching": 12.6
+     },
+     "trinket_shares": [
+      [
+       "Starstorm",
+       "Урон",
+       77.9
+      ],
+      [
+       "Starstorm",
+       "Перезарядка",
+       70.8
+      ],
+      [
+       "Starstorm",
+       "Радиус",
+       65.2
+      ],
+      [
+       "Leap",
+       "Доп. скорость",
+       55
+      ],
+      [
+       "Sacred Arrow",
+       "Перезарядка",
+       39.4
+      ],
+      [
+       "Solar Flare",
+       "Длительность",
+       38.6
+      ],
+      [
+       "Solar Flare",
+       "Макс. скорость атаки",
+       37.5
+      ],
+      [
+       "Augment Amplifier",
+       "Сила остальных примочек предмета",
+       43.1
+      ],
+      [
+       "Item Base Stats",
+       "Характеристики и пассивные способности предмета",
+       33.3
+      ]
+     ]
+    }
+   ],
+   "souvenirs": [
+    "Starcaller's Sight",
+    "Nightsilver Glaive",
+    "Side Gunner",
+    "Paragon's Hammer"
+   ],
+   "abilities": [
+    "Celestial Quiver",
+    "Leap",
+    "Sacred Arrow",
+    "Solar Flare",
+    "Starstorm"
+   ]
+  },
+  "Crystal Maiden": {
+   "delta": -13.4,
+   "items": {
+    "Aghanim's Scepter": 74.8,
+    "Octarine Core": 52.1,
+    "Kaya and Sange": 26.5,
+    "Bloodstone": 24.7,
+    "Shiva's Guard": 24.4,
+    "Wind Waker": 19.9,
+    "Aether Lens": 12.5,
+    "Wand of the Brine": 21.9,
+    "Spell Prism": 21.9,
+    "Timeless Relic": 14.7,
+    "Telescope": 9.4
+   },
+   "boots": {
+    "Boots of Bearing": 35.7,
+    "Guardian Greaves": 18.6,
+    "Tranquil Boots": 12.0,
+    "Force Boots": 11.7
+   },
+   "builds": [
+    {
+     "name": "Freezing Field",
+     "share": 43,
+     "delta": -0.1,
+     "souvenir": "Arctic Coat",
+     "trinkets": "урон от взрыва, перезарядка, радиус",
+     "items": {
+      "Aghanim's Scepter": 59,
+      "Octarine Core": 46,
+      "Wind Waker": 33,
+      "Spell Prism": 30,
+      "Wand of the Brine": 16,
+      "Timeless Relic": 15
+     },
+     "boots": {
+      "Boots of Bearing": 30
+     },
+     "start": {
+      "Arctic Coat": 26.8
+     },
+     "souvenirs": {
+      "Chilling Cane": 18.6,
+      "Frosty Locket": 15.1,
+      "Miniature Igloo": 13.9
+     },
+     "trinket_shares": [
+      [
+       "Freezing Field",
+       "Урон от взрыва",
+       85.9
+      ],
+      [
+       "Freezing Field",
+       "Перезарядка",
+       82.3
+      ],
+      [
+       "Freezing Field",
+       "Радиус",
+       69.2
+      ],
+      [
+       "Arcane Aura",
+       "Доп. восстановление маны",
+       41.3
+      ],
+      [
+       "Arcane Aura",
+       "Перезарядка",
+       40.1
+      ],
+      [
+       "Crystal Nova",
+       "Урон",
+       35
+      ],
+      [
+       "Augment Amplifier",
+       "Сила остальных примочек предмета",
+       43.5
+      ],
+      [
+       "Item Base Stats",
+       "Характеристики и пассивные способности предмета",
+       32.5
+      ]
+     ]
+    },
+    {
+     "name": "Crystal Nova",
+     "share": 23,
+     "delta": -2.3,
+     "souvenir": "Frosty Locket",
+     "trinkets": "урон, перезарядка, радиус",
+     "items": {
+      "Aghanim's Scepter": 46,
+      "Octarine Core": 39,
+      "Wind Waker": 34,
+      "Spell Prism": 25,
+      "Wand of the Brine": 15,
+      "Trickster Cloak": 15
+     },
+     "boots": {
+      "Boots of Bearing": 28
+     },
+     "start": {
+      "Frosty Locket": 22.3
+     },
+     "souvenirs": {
+      "Arctic Coat": 17.3,
+      "Chilling Cane": 16.1,
+      "Miniature Igloo": 15.4
+     },
+     "trinket_shares": [
+      [
+       "Crystal Nova",
+       "Урон",
+       77
+      ],
+      [
+       "Crystal Nova",
+       "Перезарядка",
+       70.7
+      ],
+      [
+       "Crystal Nova",
+       "Радиус",
+       62.8
+      ],
+      [
+       "Arcane Aura",
+       "Доп. восстановление маны",
+       43
+      ],
+      [
+       "Freezing Field",
+       "Урон от взрыва",
+       40.5
+      ],
+      [
+       "Arcane Aura",
+       "Перезарядка",
+       39
+      ],
+      [
+       "Freezing Field",
+       "Перезарядка",
+       38.9
+      ],
+      [
+       "Augment Amplifier",
+       "Сила остальных примочек предмета",
+       34.1
+      ]
+     ]
+    },
+    {
+     "name": "Frostbite",
+     "share": 21,
+     "delta": 2.8,
+     "souvenir": "Miniature Igloo",
+     "trinkets": "длительность, урон в секунду, перезарядка",
+     "items": {
+      "Octarine Core": 42,
+      "Aghanim's Scepter": 42,
+      "Wind Waker": 40,
+      "Spell Prism": 29,
+      "Trickster Cloak": 19,
+      "Wand of the Brine": 18
+     },
+     "boots": {
+      "Boots of Bearing": 31
+     },
+     "start": {
+      "Miniature Igloo": 29.6
+     },
+     "souvenirs": {
+      "Frosty Locket": 17.5,
+      "Arctic Coat": 15.6,
+      "Chilling Cane": 13.4
+     },
+     "trinket_shares": [
+      [
+       "Frostbite",
+       "Длительность",
+       74.7
+      ],
+      [
+       "Frostbite",
+       "Урон в секунду",
+       73.2
+      ],
+      [
+       "Frostbite",
+       "Перезарядка",
+       71.1
+      ],
+      [
+       "Arcane Aura",
+       "Перезарядка",
+       41.8
+      ],
+      [
+       "Arcane Aura",
+       "Доп. восстановление маны",
+       41
+      ],
+      [
+       "Freezing Field",
+       "Урон от взрыва",
+       40.2
+      ],
+      [
+       "Freezing Field",
+       "Перезарядка",
+       39.9
+      ],
+      [
+       "Augment Amplifier",
+       "Сила остальных примочек предмета",
+       35.3
+      ],
+      [
+       "Item Base Stats",
+       "Характеристики и пассивные способности предмета",
+       30.8
+      ]
+     ]
+    },
+    {
+     "name": "Arcane Aura",
+     "share": 13,
+     "delta": -0.5,
+     "souvenir": "Arctic Coat",
+     "trinkets": "восстановление маны, перезарядка",
+     "items": {
+      "Octarine Core": 42,
+      "Aghanim's Scepter": 39,
+      "Wind Waker": 36,
+      "Spell Prism": 29,
+      "Trickster Cloak": 16,
+      "Wand of the Brine": 16
+     },
+     "boots": {
+      "Boots of Bearing": 31
+     },
+     "start": {
+      "Arctic Coat": 15.9,
+      "Miniature Igloo": 12.9
+     },
+     "souvenirs": {
+      "Miniature Igloo": 18.1,
+      "Frosty Locket": 16,
+      "Gorgon's Gem": 15.7
+     },
+     "trinket_shares": [
+      [
+       "Arcane Aura",
+       "Доп. восстановление маны",
+       80.7
+      ],
+      [
+       "Arcane Aura",
+       "Перезарядка",
+       78.8
+      ],
+      [
+       "Freezing Field",
+       "Урон от взрыва",
+       40.5
+      ],
+      [
+       "Freezing Field",
+       "Перезарядка",
+       39.5
+      ],
+      [
+       "Frostbite",
+       "Длительность",
+       37.4
+      ],
+      [
+       "Crystal Nova",
+       "Перезарядка",
+       36.2
+      ],
+      [
+       "Augment Amplifier",
+       "Сила остальных примочек предмета",
+       33.6
+      ]
+     ]
+    }
+   ],
+   "souvenirs": [
+    "Arctic Coat",
+    "Chilling Cane",
+    "Staff of the Scion",
+    "Frostburn Skull"
+   ],
+   "abilities": [
+    "Arcane Aura",
+    "Crystal Nova",
+    "Freezing Field",
+    "Frostbite",
+    "Glacial Guard"
+   ]
+  },
+  "Oracle": {
+   "delta": 5.2,
+   "items": {
+    "Octarine Core": 63.0,
+    "Wind Waker": 42.0,
+    "Aghanim's Scepter": 26.0,
+    "Spell Prism": 44.0,
+    "Trickster Cloak": 23.0,
+    "Arcanist's Armor": 19.0
+   },
+   "boots": {
+    "Guardian Greaves": 28.0
+   },
+   "builds": [
+    {
+     "name": "False Promise",
+     "share": 41,
+     "delta": 4.3,
+     "souvenir": "False Prophet's Manuscripts",
+     "trinkets": "перезарядка, длительность, усиление лечения",
+     "items": {
+      "Octarine Core": 63,
+      "Spell Prism": 44,
+      "Wind Waker": 42,
+      "Aghanim's Scepter": 26,
+      "Trickster Cloak": 23,
+      "Arcanist's Armor": 19
+     },
+     "boots": {
+      "Guardian Greaves": 28
+     },
+     "start": {
+      "False Prophet's Manuscripts": 27.5,
+      "Flameweaver's Spark": 16.7
+     },
+     "souvenirs": {
+      "Flameweaver's Spark": 23.6,
+      "Fatespinner's Threads": 20.6,
+      "Wheel of Fortune": 14.9
+     },
+     "trinket_shares": [
+      [
+       "False Promise",
+       "Перезарядка",
+       85.1
+      ],
+      [
+       "False Promise",
+       "Длительность",
+       76.7
+      ],
+      [
+       "False Promise",
+       "Усиление отсроченного лечения",
+       52.7
+      ],
+      [
+       "Augment Amplifier",
+       "Сила остальных примочек предмета",
+       50.1
+      ],
+      [
+       "Item Base Stats",
+       "Характеристики и пассивные способности предмета",
+       39.3
+      ]
+     ]
+    },
+    {
+     "name": "Purifying Flames",
+     "share": 22,
+     "delta": -2.3,
+     "souvenir": "Flameweaver's Spark",
+     "trinkets": "лечение в секунду, перезарядка, урон",
+     "items": {
+      "Octarine Core": 48,
+      "Wind Waker": 36,
+      "Spell Prism": 31,
+      "Aghanim's Scepter": 31,
+      "Trickster Cloak": 22,
+      "Arcanist's Armor": 20
+     },
+     "boots": {
+      "Guardian Greaves": 30
+     },
+     "start": {
+      "Flameweaver's Spark": 23.4,
+      "Fatespinner's Threads": 15.1
+     },
+     "souvenirs": {
+      "False Prophet's Manuscripts": 23.8,
+      "Fatespinner's Threads": 22.2,
+      "Wheel of Fortune": 15.7
+     },
+     "trinket_shares": [
+      [
+       "Purifying Flames",
+       "Лечение в секунду",
+       70.5
+      ],
+      [
+       "Purifying Flames",
+       "Перезарядка",
+       66.1
+      ],
+      [
+       "Purifying Flames",
+       "Урон",
+       55.2
+      ],
+      [
+       "False Promise",
+       "Перезарядка",
+       37.9
+      ],
+      [
+       "Augment Amplifier",
+       "Сила остальных примочек предмета",
+       40.9
+      ],
+      [
+       "Item Base Stats",
+       "Характеристики и пассивные способности предмета",
+       33.9
+      ]
+     ]
+    },
+    {
+     "name": "Fortune's End",
+     "share": 20,
+     "delta": -3.5,
+     "souvenir": "Wheel of Fortune",
+     "trinkets": "перезарядка, урон, обездвиживание",
+     "items": {
+      "Octarine Core": 51,
+      "Spell Prism": 34,
+      "Wind Waker": 33,
+      "Aghanim's Scepter": 30,
+      "Trickster Cloak": 22,
+      "Trident": 20
+     },
+     "boots": {
+      "Guardian Greaves": 25
+     },
+     "start": {
+      "Wheel of Fortune": 33.5
+     },
+     "souvenirs": {
+      "False Prophet's Manuscripts": 21.3,
+      "Flameweaver's Spark": 19,
+      "Fatespinner's Threads": 15
+     },
+     "trinket_shares": [
+      [
+       "Fortune's End",
+       "Перезарядка",
+       75.6
+      ],
+      [
+       "Fortune's End",
+       "Урон",
+       66.8
+      ],
+      [
+       "Fortune's End",
+       "Мин. длительность обездвиживания",
+       59.7
+      ],
+      [
+       "False Promise",
+       "Перезарядка",
+       37.1
+      ],
+      [
+       "Augment Amplifier",
+       "Сила остальных примочек предмета",
+       45.2
+      ],
+      [
+       "Item Base Stats",
+       "Характеристики и пассивные способности предмета",
+       39.3
+      ]
+     ]
+    },
+    {
+     "name": "Fate's Edict",
+     "share": 17,
+     "delta": -2.3,
+     "souvenir": "Fatespinner's Threads",
+     "trinkets": "длительность, восстановление заряда, снижение урона",
+     "items": {
+      "Octarine Core": 56,
+      "Wind Waker": 34,
+      "Spell Prism": 33,
+      "Aghanim's Scepter": 30,
+      "Trickster Cloak": 29,
+      "Arcanist's Armor": 21
+     },
+     "boots": {
+      "Guardian Greaves": 29
+     },
+     "start": {
+      "Fatespinner's Threads": 32.4
+     },
+     "souvenirs": {
+      "Flameweaver's Spark": 24.5,
+      "False Prophet's Manuscripts": 22.6,
+      "Wheel of Fortune": 13.5
+     },
+     "trinket_shares": [
+      [
+       "Fate's Edict",
+       "Длительность",
+       67.7
+      ],
+      [
+       "Fate's Edict",
+       "Время восстановления заряда",
+       58.9
+      ],
+      [
+       "Fate's Edict",
+       "Снижение урона",
+       56.3
+      ],
+      [
+       "Fate's Edict",
+       "Дальность применения",
+       53.8
+      ],
+      [
+       "Purifying Flames",
+       "Лечение в секунду",
+       40
+      ],
+      [
+       "False Promise",
+       "Перезарядка",
+       38.5
+      ],
+      [
+       "False Promise",
+       "Длительность",
+       38.5
+      ],
+      [
+       "Augment Amplifier",
+       "Сила остальных примочек предмета",
+       39.7
+      ],
+      [
+       "Item Base Stats",
+       "Характеристики и пассивные способности предмета",
+       33.6
+      ]
+     ]
+    }
+   ],
+   "souvenirs": [],
+   "abilities": [
+    "Diviner's Deck",
+    "False Promise",
+    "Fate's Edict",
+    "Fortune's End",
+    "Purifying Flames",
+    "Rain of Destiny"
+   ]
+  },
+  "Dark Seer": {
+   "delta": -8.9,
+   "items": {
+    "Aghanim's Scepter": 60.6,
+    "Octarine Core": 46.7,
+    "Shiva's Guard": 44.5,
+    "Ristul's Devotion": 37.8,
+    "Bloodstone": 30.0,
+    "Kaya and Sange": 27.8,
+    "Wind Waker": 15.5,
+    "Spell Prism": 18.6,
+    "Giant's Ring": 14.1,
+    "Wand of the Brine": 12.3,
+    "Havoc Hammer": 9.2,
+    "Timeless Relic": 8.6
+   },
+   "boots": {
+    "Guardian Greaves": 31.1,
+    "Boots of Bearing": 28.0,
+    "Tranquil Boots": 7.3
+   },
+   "builds": [
+    {
+     "name": "Ion Shell",
+     "share": 38,
+     "delta": -1.2,
+     "souvenir": "Ishkafel's Kaleidoscope",
+     "trinkets": "урон в секунду, перезарядка, радиус",
+     "items": {
+      "Aghanim's Scepter": 38,
+      "Ristul's Devotion": 37,
+      "Octarine Core": 34,
+      "Wind Waker": 32,
+      "Arcanist's Armor": 25,
+      "Spell Prism": 23
+     },
+     "boots": {
+      "Guardian Greaves": 19
+     },
+     "start": {
+      "Ishkafel's Kaleidoscope": 20.2,
+      "Pocket Mirror": 17.1
+     },
+     "souvenirs": {
+      "Pocket Mirror": 23.9,
+      "Quantum Knuckles": 11.9,
+      "Damathryx' Belt": 11
+     },
+     "trinket_shares": [
+      [
+       "Ion Shell",
+       "Урон в секунду",
+       83.5
+      ],
+      [
+       "Ion Shell",
+       "Перезарядка",
+       71.7
+      ],
+      [
+       "Ion Shell",
+       "Радиус",
+       69.6
+      ],
+      [
+       "Wall of Replica",
+       "Урон копий",
+       36.1
+      ],
+      [
+       "Wall of Replica",
+       "Перезарядка",
+       35.6
+      ],
+      [
+       "Augment Amplifier",
+       "Сила остальных примочек предмета",
+       45.4
+      ],
+      [
+       "Item Base Stats",
+       "Характеристики и пассивные способности предмета",
+       34.5
+      ]
+     ]
+    },
+    {
+     "name": "Surge",
+     "share": 23,
+     "delta": 1.3,
+     "souvenir": "Pocket Mirror",
+     "trinkets": "длительность, скорость передвижения, перезарядка",
+     "items": {
+      "Ristul's Devotion": 42,
+      "Aghanim's Scepter": 39,
+      "Wind Waker": 39,
+      "Octarine Core": 36,
+      "Arcanist's Armor": 29,
+      "Spell Prism": 20
+     },
+     "boots": {
+      "Boots of Bearing": 20
+     },
+     "start": {
+      "Pocket Mirror": 14.4,
+      "Damathryx' Belt": 13.4
+     },
+     "souvenirs": {
+      "Explosive Boots": 20.8,
+      "Damathryx' Belt": 18.9,
+      "Ishkafel's Kaleidoscope": 13.2
+     },
+     "trinket_shares": [
+      [
+       "Surge",
+       "Длительность",
+       72.8
+      ],
+      [
+       "Surge",
+       "Доп. скорость передвижения",
+       72
+      ],
+      [
+       "Surge",
+       "Перезарядка",
+       68.9
+      ],
+      [
+       "Ion Shell",
+       "Урон в секунду",
+       38.2
+      ],
+      [
+       "Wall of Replica",
+       "Урон копий",
+       35.3
+      ],
+      [
+       "Augment Amplifier",
+       "Сила остальных примочек предмета",
+       43.5
+      ],
+      [
+       "Item Base Stats",
+       "Характеристики и пассивные способности предмета",
+       39.5
+      ]
+     ]
+    },
+    {
+     "name": "Wall of Replica",
+     "share": 22,
+     "delta": 0.6,
+     "souvenir": "Pocket Mirror",
+     "trinkets": "урон копий, перезарядка, урон",
+     "items": {
+      "Aghanim's Scepter": 52,
+      "Ristul's Devotion": 40,
+      "Octarine Core": 37,
+      "Wind Waker": 35,
+      "Arcanist's Armor": 29,
+      "Spell Prism": 26
+     },
+     "boots": {
+      "Boots of Bearing": 19
+     },
+     "start": {
+      "Pocket Mirror": 28.9
+     },
+     "souvenirs": {
+      "Quantum Knuckles": 15.5,
+      "Ishkafel's Kaleidoscope": 15.4,
+      "Damathryx' Belt": 10.4
+     },
+     "trinket_shares": [
+      [
+       "Wall of Replica",
+       "Урон копий",
+       81.7
+      ],
+      [
+       "Wall of Replica",
+       "Перезарядка",
+       76.3
+      ],
+      [
+       "Wall of Replica",
+       "Урон",
+       64.2
+      ],
+      [
+       "Ion Shell",
+       "Урон в секунду",
+       42.3
+      ],
+      [
+       "Ion Shell",
+       "Перезарядка",
+       36.6
+      ],
+      [
+       "Ion Shell",
+       "Радиус",
+       35.1
+      ],
+      [
+       "Augment Amplifier",
+       "Сила остальных примочек предмета",
+       44.5
+      ],
+      [
+       "Item Base Stats",
+       "Характеристики и пассивные способности предмета",
+       34.3
+      ]
+     ]
+    },
+    {
+     "name": "Vacuum",
+     "share": 17,
+     "delta": -0.2,
+     "souvenir": "Quantum Knuckles",
+     "trinkets": "перезарядка, урон, радиус",
+     "items": {
+      "Aghanim's Scepter": 44,
+      "Ristul's Devotion": 41,
+      "Octarine Core": 36,
+      "Wind Waker": 31,
+      "Arcanist's Armor": 28,
+      "Spell Prism": 24
+     },
+     "boots": {
+      "Guardian Greaves": 22
+     },
+     "start": {
+      "Quantum Knuckles": 22.6,
+      "Pocket Mirror": 17.5
+     },
+     "souvenirs": {
+      "Pocket Mirror": 25.2,
+      "Ishkafel's Kaleidoscope": 15.6,
+      "Explosive Boots": 12.3
+     },
+     "trinket_shares": [
+      [
+       "Vacuum",
+       "Перезарядка",
+       72.6
+      ],
+      [
+       "Vacuum",
+       "Радиус",
+       67.8
+      ],
+      [
+       "Vacuum",
+       "Урон",
+       67.2
+      ],
+      [
+       "Ion Shell",
+       "Урон в секунду",
+       42.3
+      ],
+      [
+       "Ion Shell",
+       "Перезарядка",
+       38
+      ],
+      [
+       "Augment Amplifier",
+       "Сила остальных примочек предмета",
+       43.5
+      ],
+      [
+       "Item Base Stats",
+       "Характеристики и пассивные способности предмета",
+       37.5
+      ]
+     ]
+    }
+   ],
+   "souvenirs": [
+    "Ishkafel's Kaleidoscope",
+    "Quantum Knuckles",
+    "Veil of Avernus",
+    "Staff of the Scion"
+   ],
+   "abilities": [
+    "Ion Shell",
+    "Normal Punch",
+    "Quick Wit",
+    "Surge",
+    "Vacuum",
+    "Wall of Replica"
+   ]
+  },
+  "Invoker": {
+   "delta": -10.4,
+   "items": {
+    "Octarine Core": 48.0,
+    "Wind Waker": 40.0,
+    "Aghanim's Scepter": 32.0,
+    "Bloodthorn": 17.0,
+    "Trident": 27.0,
+    "Spell Prism": 26.0
+   },
+   "boots": {
+    "Treads of Ermacor": 22.0
+   },
+   "builds": [
+    {
+     "name": "Alacrity",
+     "share": 18,
+     "delta": 8.0,
+     "souvenir": "Gaster's Focusing Lens",
+     "trinkets": "скорость атаки (Wex), перезарядка",
+     "items": {
+      "Octarine Core": 48,
+      "Wind Waker": 40,
+      "Aghanim's Scepter": 32,
+      "Trident": 27,
+      "Spell Prism": 26,
+      "Bloodthorn": 17
+     },
+     "boots": {
+      "Treads of Ermacor": 22
+     },
+     "start": {
+      "Gaster's Focusing Lens": 34.8
+     },
+     "souvenirs": {
+      "Buluphont's Aureal Halo": 19.5,
+      "Tarak's Triune Orb": 16.4,
+      "Sol Apex Mirror": 13.8
+     },
+     "trinket_shares": [
+      [
+       "Alacrity",
+       "Доп. скорость атаки (Wex)",
+       90.3
+      ],
+      [
+       "Alacrity",
+       "Перезарядка",
+       76.8
+      ],
+      [
+       "Augment Amplifier",
+       "Сила остальных примочек предмета",
+       45.3
+      ],
+      [
+       "Item Base Stats",
+       "Характеристики и пассивные способности предмета",
+       38.1
+      ]
+     ]
+    },
+    {
+     "name": "Chaos Meteor",
+     "share": 14,
+     "delta": -4.8,
+     "souvenir": "Tarak's Triune Orb",
+     "trinkets": "урон от горения (Exort), перезарядка",
+     "items": {
+      "Octarine Core": 50,
+      "Aghanim's Scepter": 38,
+      "Spell Prism": 34,
+      "Trident": 32,
+      "Wind Waker": 28,
+      "Eul's Scepter of Divinity": 18
+     },
+     "boots": {
+      "Power Treads": 24
+     },
+     "start": {
+      "Tarak's Triune Orb": 27.2
+     },
+     "souvenirs": {
+      "Sol Apex Mirror": 21,
+      "Buluphont's Aureal Halo": 19.8,
+      "Gaster's Focusing Lens": 19.6
+     },
+     "trinket_shares": [
+      [
+       "Chaos Meteor",
+       "Урон от горения в секунду (Exort)",
+       84.4
+      ],
+      [
+       "Chaos Meteor",
+       "Перезарядка",
+       81.8
+      ],
+      [
+       "Augment Amplifier",
+       "Сила остальных примочек предмета",
+       43.2
+      ],
+      [
+       "Item Base Stats",
+       "Характеристики и пассивные способности предмета",
+       37.6
+      ]
+     ]
+    },
+    {
+     "name": "Sun Strike",
+     "share": 13,
+     "delta": 0.7,
+     "souvenir": "Sol Apex Mirror",
+     "trinkets": "радиус, перезарядка",
+     "items": {
+      "Octarine Core": 53,
+      "Aghanim's Scepter": 44,
+      "Spell Prism": 37,
+      "Trident": 32,
+      "Wind Waker": 29,
+      "Eul's Scepter of Divinity": 16
+     },
+     "boots": {
+      "Power Treads": 21
+     },
+     "start": {
+      "Sol Apex Mirror": 33.1
+     },
+     "souvenirs": {
+      "Tarak's Triune Orb": 21.5,
+      "Gaster's Focusing Lens": 18.8,
+      "Buluphont's Aureal Halo": 17.6
+     },
+     "trinket_shares": [
+      [
+       "Sun Strike",
+       "Радиус",
+       83.4
+      ],
+      [
+       "Sun Strike",
+       "Перезарядка",
+       82.2
+      ],
+      [
+       "Augment Amplifier",
+       "Сила остальных примочек предмета",
+       44.3
+      ],
+      [
+       "Item Base Stats",
+       "Характеристики и пассивные способности предмета",
+       37.1
+      ]
+     ]
+    }
+   ],
+   "souvenirs": [],
+   "abilities": [
+    "Alacrity",
+    "Chaos Meteor",
+    "Cold Snap",
+    "Deafening Blast",
+    "E.M.P.",
+    "Exort",
+    "Forge Spirit",
+    "Ghost Walk",
+    "Ice Wall",
+    "Quas",
+    "Sun Strike",
+    "Tornado",
+    "Wex"
+   ]
+  },
+  "Bex & Bogg": {
+   "delta": -8.2,
+   "items": {
+    "Octarine Core": 44.0,
+    "Aghanim's Scepter": 34.0,
+    "Wind Waker": 33.0,
+    "Ristul's Devotion": 27.0,
+    "Spell Prism": 27.0,
+    "Arcanist's Armor": 20.0
+   },
+   "boots": {
+    "Boots of Bearing": 19.0
+   },
+   "builds": [
+    {
+     "name": "Cosmic Horrors",
+     "share": 36,
+     "delta": -0.4,
+     "souvenir": "Bloated Bilesac",
+     "trinkets": "здоровье ужаса, урон от попадания, перезарядка",
+     "items": {
+      "Octarine Core": 44,
+      "Aghanim's Scepter": 34,
+      "Wind Waker": 33,
+      "Ristul's Devotion": 27,
+      "Spell Prism": 27,
+      "Arcanist's Armor": 20
+     },
+     "boots": {
+      "Boots of Bearing": 19
+     },
+     "start": {
+      "Bloated Bilesac": 32.1
+     },
+     "souvenirs": {
+      "Fertile Wraps": 22.8,
+      "Curse Whistle": 19.8,
+      "Engorger's Orb": 16.7
+     },
+     "trinket_shares": [
+      [
+       "Cosmic Horrors",
+       "Здоровье ужаса",
+       79.4
+      ],
+      [
+       "Cosmic Horrors",
+       "Урон от попадания",
+       74
+      ],
+      [
+       "Cosmic Horrors",
+       "Перезарядка",
+       72.2
+      ],
+      [
+       "Madness",
+       "Моментальный урон",
+       40.4
+      ],
+      [
+       "Howling Mass",
+       "Урон в секунду",
+       35.4
+      ],
+      [
+       "Augment Amplifier",
+       "Сила остальных примочек предмета",
+       42.9
+      ],
+      [
+       "Item Base Stats",
+       "Характеристики и пассивные способности предмета",
+       33.5
+      ]
+     ]
+    },
+    {
+     "name": "Shriek of Shuggoth",
+     "share": 30,
+     "delta": 2.0,
+     "souvenir": "Curse Whistle",
+     "trinkets": "урон за срабатывание, перезарядка, радиус",
+     "items": {
+      "Octarine Core": 41,
+      "Wind Waker": 32,
+      "Aghanim's Scepter": 31,
+      "Spell Prism": 25,
+      "Ristul's Devotion": 25,
+      "Trident": 22
+     },
+     "boots": {
+      "Boots of Bearing": 18
+     },
+     "start": {
+      "Curse Whistle": 25.4,
+      "Bloated Bilesac": 15.9
+     },
+     "souvenirs": {
+      "Bloated Bilesac": 25.6,
+      "Engorger's Orb": 20.3,
+      "Fertile Wraps": 13.6
+     },
+     "trinket_shares": [
+      [
+       "Shriek",
+       "Урон за срабатывание",
+       79.2
+      ],
+      [
+       "Shriek",
+       "Перезарядка",
+       73.2
+      ],
+      [
+       "Shriek",
+       "Радиус",
+       68.5
+      ],
+      [
+       "Madness",
+       "Моментальный урон",
+       40.2
+      ],
+      [
+       "Howling Mass",
+       "Длительность",
+       37.7
+      ],
+      [
+       "Cosmic Horrors",
+       "Здоровье ужаса",
+       35.7
+      ],
+      [
+       "Howling Mass",
+       "Перезарядка",
+       35.2
+      ],
+      [
+       "Augment Amplifier",
+       "Сила остальных примочек предмета",
+       42.4
+      ],
+      [
+       "Item Base Stats",
+       "Характеристики и пассивные способности предмета",
+       34.4
+      ]
+     ]
+    },
+    {
+     "name": "Eldritch Grasp",
+     "share": 12,
+     "delta": null,
+     "souvenir": "Fertile Wraps",
+     "trinkets": "урон в секунду, длина захвата, перезарядка",
+     "items": {
+      "Aghanim's Scepter": 37,
+      "Octarine Core": 36,
+      "Wind Waker": 32,
+      "Ristul's Devotion": 26,
+      "Spell Prism": 20,
+      "Arcanist's Armor": 17
+     },
+     "boots": {
+      "Boots of Bearing": 20
+     },
+     "start": {
+      "Fertile Wraps": 22.3,
+      "Bloated Bilesac": 16.1
+     },
+     "souvenirs": {
+      "Bloated Bilesac": 24.1,
+      "Curse Whistle": 20,
+      "Engorger's Orb": 16.1
+     },
+     "trinket_shares": [
+      [
+       "Eldritch Grasp",
+       "Урон в секунду",
+       66
+      ],
+      [
+       "Eldritch Grasp",
+       "Перезарядка",
+       63.7
+      ],
+      [
+       "Eldritch Grasp",
+       "Длина захвата",
+       63.7
+      ],
+      [
+       "Cosmic Horrors",
+       "Здоровье ужаса",
+       39.1
+      ],
+      [
+       "Madness",
+       "Моментальный урон",
+       37.7
+      ],
+      [
+       "Howling Mass",
+       "Длительность",
+       36.3
+      ],
+      [
+       "Cosmic Horrors",
+       "Перезарядка",
+       35.2
+      ],
+      [
+       "Augment Amplifier",
+       "Сила остальных примочек предмета",
+       33.6
+      ]
+     ]
+    },
+    {
+     "name": "Engorge",
+     "share": 12,
+     "delta": null,
+     "souvenir": "Engorger's Orb",
+     "trinkets": "перезарядка, урон в секунду",
+     "items": {
+      "Octarine Core": 38,
+      "Aghanim's Scepter": 32,
+      "Wind Waker": 31,
+      "Ristul's Devotion": 29,
+      "Spell Prism": 22,
+      "Consecrated Wraps": 16
+     },
+     "boots": {
+      "Boots of Bearing": 21
+     },
+     "start": {
+      "Engorger's Orb": 28.1
+     },
+     "souvenirs": {
+      "Bloated Bilesac": 21,
+      "Curse Whistle": 20.8,
+      "Fertile Wraps": 18.1
+     },
+     "trinket_shares": [
+      [
+       "Howling Mass",
+       "Перезарядка",
+       85.8
+      ],
+      [
+       "Howling Mass",
+       "Урон в секунду",
+       80.9
+      ],
+      [
+       "Howling Mass",
+       "Длительность",
+       53.3
+      ],
+      [
+       "Madness",
+       "Моментальный урон",
+       40.1
+      ],
+      [
+       "Shriek",
+       "Урон за срабатывание",
+       36.4
+      ],
+      [
+       "Augment Amplifier",
+       "Сила остальных примочек предмета",
+       39.6
+      ],
+      [
+       "Item Base Stats",
+       "Характеристики и пассивные способности предмета",
+       31.1
+      ]
+     ]
+    }
+   ],
+   "souvenirs": [],
+   "abilities": [
+    "Cosmic Horrors",
+    "Eldritch Grasp",
+    "Engorge",
+    "Howling Mass",
+    "Madness",
+    "Shriek",
+    "Tendril"
+   ]
+  },
+  "Keeper of the Light": {
+   "delta": -6.4,
+   "items": {
+    "Octarine Core": 53.0,
+    "Wind Waker": 39.0,
+    "Aghanim's Scepter": 30.0,
+    "Ristul's Devotion": 23.0,
+    "Spell Prism": 30.0,
+    "Trident": 20.0
+   },
+   "boots": {
+    "Boots of Bearing": 26.0
+   },
+   "builds": [
+    {
+     "name": "Chakra Magic",
+     "share": 39,
+     "delta": -0.5,
+     "souvenir": "Wizard's Staff",
+     "trinkets": "перезарядка, уменьшение перезарядок, восстановление маны",
+     "items": {
+      "Octarine Core": 53,
+      "Wind Waker": 39,
+      "Spell Prism": 30,
+      "Aghanim's Scepter": 30,
+      "Ristul's Devotion": 23,
+      "Trident": 20
+     },
+     "boots": {
+      "Boots of Bearing": 26
+     },
+     "start": {
+      "Wizard's Staff": 22.3,
+      "Prayer Beads": 21.4
+     },
+     "souvenirs": {
+      "Prayer Beads": 31.2,
+      "Celestial Saddle": 18.2,
+      "Sanctified Shroud": 14.1
+     },
+     "trinket_shares": [
+      [
+       "Chakra Magic",
+       "Перезарядка",
+       82.2
+      ],
+      [
+       "Chakra Magic",
+       "Уменьшение перезарядок",
+       79.4
+      ],
+      [
+       "Chakra Magic",
+       "Восстановление маны",
+       52.7
+      ],
+      [
+       "Illuminate",
+       "Макс. урон",
+       41.6
+      ],
+      [
+       "Spirit Form",
+       "Длительность",
+       39.4
+      ],
+      [
+       "Spirit Form",
+       "Перезарядка",
+       38.5
+      ],
+      [
+       "Spirit Form",
+       "Лечение от Illuminate",
+       36.1
+      ],
+      [
+       "Augment Amplifier",
+       "Сила остальных примочек предмета",
+       45.4
+      ],
+      [
+       "Item Base Stats",
+       "Характеристики и пассивные способности предмета",
+       38.1
+      ]
+     ]
+    },
+    {
+     "name": "Spirit Form",
+     "share": 25,
+     "delta": -1.6,
+     "souvenir": "Wizard's Staff",
+     "trinkets": "длительность, перезарядка, лечение от Illuminate",
+     "items": {
+      "Octarine Core": 48,
+      "Wind Waker": 40,
+      "Aghanim's Scepter": 32,
+      "Spell Prism": 27,
+      "Ristul's Devotion": 27,
+      "Trickster Cloak": 18
+     },
+     "boots": {
+      "Boots of Bearing": 27
+     },
+     "start": {
+      "Wizard's Staff": 26.4
+     },
+     "souvenirs": {
+      "Prayer Beads": 22.9,
+      "Celestial Saddle": 20.6,
+      "Sanctified Shroud": 18
+     },
+     "trinket_shares": [
+      [
+       "Spirit Form",
+       "Длительность",
+       73.6
+      ],
+      [
+       "Spirit Form",
+       "Перезарядка",
+       72.7
+      ],
+      [
+       "Spirit Form",
+       "Лечение от Illuminate",
+       71.6
+      ],
+      [
+       "Chakra Magic",
+       "Перезарядка",
+       46.6
+      ],
+      [
+       "Illuminate",
+       "Макс. урон",
+       45.2
+      ],
+      [
+       "Chakra Magic",
+       "Уменьшение перезарядок",
+       43.4
+      ],
+      [
+       "Illuminate",
+       "Перезарядка",
+       39.7
+      ],
+      [
+       "Augment Amplifier",
+       "Сила остальных примочек предмета",
+       33.8
+      ],
+      [
+       "Item Base Stats",
+       "Характеристики и пассивные способности предмета",
+       32
+      ]
+     ]
+    },
+    {
+     "name": "Illuminate",
+     "share": 24,
+     "delta": 1.5,
+     "souvenir": "Celestial Saddle",
+     "trinkets": "макс. урон, перезарядка, расстояние",
+     "items": {
+      "Octarine Core": 46,
+      "Wind Waker": 40,
+      "Aghanim's Scepter": 31,
+      "Spell Prism": 25,
+      "Ristul's Devotion": 24,
+      "Trident": 19
+     },
+     "boots": {
+      "Boots of Bearing": 26
+     },
+     "start": {
+      "Celestial Saddle": 19.5,
+      "Wizard's Staff": 18.6
+     },
+     "souvenirs": {
+      "Wizard's Staff": 27.8,
+      "Prayer Beads": 23.8,
+      "Sanctified Shroud": 17.1
+     },
+     "trinket_shares": [
+      [
+       "Illuminate",
+       "Макс. урон",
+       83.8
+      ],
+      [
+       "Illuminate",
+       "Перезарядка",
+       71.5
+      ],
+      [
+       "Illuminate",
+       "Расстояние",
+       69.4
+      ],
+      [
+       "Chakra Magic",
+       "Перезарядка",
+       44.4
+      ],
+      [
+       "Spirit Form",
+       "Лечение от Illuminate",
+       42.4
+      ],
+      [
+       "Chakra Magic",
+       "Уменьшение перезарядок",
+       42.3
+      ],
+      [
+       "Spirit Form",
+       "Длительность",
+       42.2
+      ],
+      [
+       "Augment Amplifier",
+       "Сила остальных примочек предмета",
+       36.2
+      ],
+      [
+       "Item Base Stats",
+       "Характеристики и пассивные способности предмета",
+       32
+      ]
+     ]
+    },
+    {
+     "name": "Blinding Light",
+     "share": 13,
+     "delta": null,
+     "souvenir": "Sanctified Shroud",
+     "trinkets": "урон, перезарядка, длительность",
+     "items": {
+      "Octarine Core": 48,
+      "Wind Waker": 40,
+      "Aghanim's Scepter": 31,
+      "Spell Prism": 24,
+      "Ristul's Devotion": 23,
+      "Trickster Cloak": 20
+     },
+     "boots": {
+      "Boots of Bearing": 26
+     },
+     "start": {
+      "Sanctified Shroud": 25.3,
+      "Wizard's Staff": 18.3
+     },
+     "souvenirs": {
+      "Wizard's Staff": 29.8,
+      "Prayer Beads": 21.3,
+      "Celestial Saddle": 17.7
+     },
+     "trinket_shares": [
+      [
+       "Blinding Light",
+       "Урон",
+       71.6
+      ],
+      [
+       "Blinding Light",
+       "Перезарядка",
+       67.6
+      ],
+      [
+       "Blinding Light",
+       "Длительность",
+       64.4
+      ],
+      [
+       "Chakra Magic",
+       "Перезарядка",
+       43.2
+      ],
+      [
+       "Illuminate",
+       "Макс. урон",
+       42.3
+      ],
+      [
+       "Chakra Magic",
+       "Уменьшение перезарядок",
+       40
+      ],
+      [
+       "Spirit Form",
+       "Перезарядка",
+       35.3
+      ],
+      [
+       "Augment Amplifier",
+       "Сила остальных примочек предмета",
+       35.3
+      ],
+      [
+       "Item Base Stats",
+       "Характеристики и пассивные способности предмета",
+       34
+      ]
+     ]
+    }
+   ],
+   "souvenirs": [],
+   "abilities": [
+    "Blinding Light",
+    "Bright Speed",
+    "Chakra Magic",
+    "Illuminate",
+    "Spirit Form",
+    "Will-O-Wisp"
+   ]
+  },
+  "Arc Warden": {
+   "delta": -2.9,
+   "items": {
+    "Daedalus": 69.0,
+    "Satanic": 41.0,
+    "Hydra's Breath": 38.0,
+    "Mjollnir": 34.0,
+    "Ballista": 32.0,
+    "Trident": 28.0
+   },
+   "boots": {
+    "Power Treads": 62.0
+   },
+   "builds": [
+    {
+     "name": "Magnetic Field",
+     "share": 32,
+     "delta": 1.3,
+     "souvenir": "Double Bubble",
+     "trinkets": "скорость атаки, радиус, перезарядка",
+     "items": {
+      "Daedalus": 69,
+      "Satanic": 41,
+      "Hydra's Breath": 38,
+      "Mjollnir": 34,
+      "Ballista": 32,
+      "Trident": 28
+     },
+     "boots": {
+      "Power Treads": 62
+     },
+     "start": {
+      "Double Bubble": 28.9,
+      "Blastfire Wraith": 18.6
+     },
+     "souvenirs": {
+      "Blastfire Wraith": 27.8,
+      "Attunement Core": 23.3,
+      "Flux Capacitor": 14.4
+     },
+     "trinket_shares": [
+      [
+       "Magnetic Field",
+       "Бонус к скорости атаки",
+       74.1
+      ],
+      [
+       "Magnetic Field",
+       "Радиус",
+       69.8
+      ],
+      [
+       "Magnetic Field",
+       "Перезарядка",
+       63.9
+      ],
+      [
+       "Tempest Double",
+       "Перезарядка",
+       61.1
+      ],
+      [
+       "Augment Amplifier",
+       "Сила остальных примочек предмета",
+       50.4
+      ],
+      [
+       "Item Base Stats",
+       "Характеристики и пассивные способности предмета",
+       43.7
+      ]
+     ]
+    },
+    {
+     "name": "Spark Wraith",
+     "share": 25,
+     "delta": -0.2,
+     "souvenir": "Blastfire Wraith",
+     "trinkets": "урон, радиус попадания, перезарядка",
+     "items": {
+      "Daedalus": 55,
+      "Hydra's Breath": 36,
+      "Trident": 36,
+      "Aghanim's Scepter": 32,
+      "Mjollnir": 30,
+      "Satanic": 27
+     },
+     "boots": {
+      "Power Treads": 58
+     },
+     "start": {
+      "Blastfire Wraith": 33.9
+     },
+     "souvenirs": {
+      "Attunement Core": 26,
+      "Double Bubble": 22.6,
+      "Flux Capacitor": 12.7
+     },
+     "trinket_shares": [
+      [
+       "Spark Wraith",
+       "Урон",
+       80.6
+      ],
+      [
+       "Spark Wraith",
+       "Радиус попадания духа",
+       63.1
+      ],
+      [
+       "Spark Wraith",
+       "Перезарядка",
+       57.6
+      ],
+      [
+       "Tempest Double",
+       "Перезарядка",
+       58.9
+      ],
+      [
+       "Augment Amplifier",
+       "Сила остальных примочек предмета",
+       48.7
+      ],
+      [
+       "Item Base Stats",
+       "Характеристики и пассивные способности предмета",
+       42.8
+      ]
+     ]
+    },
+    {
+     "name": "Tempest Double",
+     "share": 25,
+     "delta": 1.3,
+     "souvenir": "Attunement Core",
+     "trinkets": "перезарядка, длительность",
+     "items": {
+      "Daedalus": 66,
+      "Satanic": 39,
+      "Hydra's Breath": 37,
+      "Trident": 31,
+      "Mjollnir": 30,
+      "Ballista": 29
+     },
+     "boots": {
+      "Power Treads": 65
+     },
+     "start": {
+      "Attunement Core": 23.5,
+      "Double Bubble": 20
+     },
+     "souvenirs": {
+      "Double Bubble": 29.4,
+      "Blastfire Wraith": 28.7,
+      "Flux Capacitor": 12.3
+     },
+     "trinket_shares": [
+      [
+       "Tempest Double",
+       "Перезарядка",
+       94.8
+      ],
+      [
+       "Tempest Double",
+       "Длительность",
+       67.3
+      ],
+      [
+       "Magnetic Field",
+       "Бонус к скорости атаки",
+       39.4
+      ],
+      [
+       "Spark Wraith",
+       "Урон",
+       36.1
+      ],
+      [
+       "Augment Amplifier",
+       "Сила остальных примочек предмета",
+       46
+      ],
+      [
+       "Item Base Stats",
+       "Характеристики и пассивные способности предмета",
+       43.8
+      ]
+     ]
+    },
+    {
+     "name": "Flux",
+     "share": 18,
+     "delta": -3.6,
+     "souvenir": "Flux Capacitor",
+     "trinkets": "урон в секунду, длительность, перезарядка",
+     "items": {
+      "Daedalus": 53,
+      "Trident": 34,
+      "Hydra's Breath": 30,
+      "Satanic": 28,
+      "Mjollnir": 25,
+      "Ballista": 23
+     },
+     "boots": {
+      "Power Treads": 58
+     },
+     "start": {
+      "Flux Capacitor": 29.7,
+      "Blastfire Wraith": 18
+     },
+     "souvenirs": {
+      "Blastfire Wraith": 25.7,
+      "Attunement Core": 23.8,
+      "Double Bubble": 20.2
+     },
+     "trinket_shares": [
+      [
+       "Flux",
+       "Урон/лечение в секунду",
+       73.2
+      ],
+      [
+       "Flux",
+       "Длительность",
+       68.3
+      ],
+      [
+       "Flux",
+       "Перезарядка",
+       65.3
+      ],
+      [
+       "Tempest Double",
+       "Перезарядка",
+       55.3
+      ],
+      [
+       "Augment Amplifier",
+       "Сила остальных примочек предмета",
+       50.8
+      ],
+      [
+       "Item Base Stats",
+       "Характеристики и пассивные способности предмета",
+       41
+      ]
+     ]
+    }
+   ],
+   "souvenirs": [],
+   "abilities": [
+    "Flux",
+    "Magnetic Field",
+    "Runic Infusion",
+    "Spark Wraith",
+    "Tempest Double"
+   ]
+  },
+  "Techies": {
+   "delta": -8.9,
+   "items": {
+    "Octarine Core": 65.0,
+    "Aghanim's Scepter": 49.4,
+    "Bloodstone": 30.0,
+    "Wind Waker": 21.1,
+    "Aether Lens": 19.3,
+    "Shiva's Guard": 16.8,
+    "Kaya and Sange": 11.6,
+    "Spell Prism": 28.2,
+    "Trident": 24.7,
+    "Wand of the Brine": 20.4,
+    "Timeless Relic": 14.3,
+    "Quickening Charm": 12.3
+   },
+   "boots": {
+    "Guardian Greaves": 24.4,
+    "Boots of Bearing": 19.6,
+    "Arcane Boots": 14.9
+   },
+   "builds": [
+    {
+     "name": "Proximity Mines",
+     "share": 34,
+     "delta": -0.1,
+     "souvenir": "Bombastic Ordnance",
+     "trinkets": "урон, радиус взрыва",
+     "items": {
+      "Octarine Core": 51,
+      "Wind Waker": 37,
+      "Spell Prism": 31,
+      "Aghanim's Scepter": 27,
+      "Trident": 25,
+      "Quickening Charm": 16
+     },
+     "boots": {
+      "Guardian Greaves": 23
+     },
+     "start": {
+      "Bombastic Ordnance": 27.8
+     },
+     "souvenirs": {
+      "Spare Coil": 16.9,
+      "Cluster Charge": 16,
+      "Voodoo Staff": 13
+     },
+     "trinket_shares": [
+      [
+       "Proximity Mines",
+       "Урон",
+       90.5
+      ],
+      [
+       "Proximity Mines",
+       "Радиус взрыва",
+       78.8
+      ],
+      [
+       "Augment Amplifier",
+       "Сила остальных примочек предмета",
+       46
+      ],
+      [
+       "Item Base Stats",
+       "Характеристики и пассивные способности предмета",
+       34.3
+      ]
+     ]
+    },
+    {
+     "name": "Sticky Bomb",
+     "share": 29,
+     "delta": 0.4,
+     "souvenir": "Cluster Charge",
+     "trinkets": "урон, перезарядка, радиус приклеивания",
+     "items": {
+      "Octarine Core": 49,
+      "Wind Waker": 34,
+      "Trident": 30,
+      "Spell Prism": 28,
+      "Aghanim's Scepter": 17,
+      "Quickening Charm": 17
+     },
+     "boots": {
+      "Force Boots": 19
+     },
+     "start": {
+      "Cluster Charge": 45.1
+     },
+     "souvenirs": {
+      "Bombastic Ordnance": 13.4,
+      "Spare Coil": 12.5,
+      "Medic Spring": 10.2
+     },
+     "trinket_shares": [
+      [
+       "Sticky Bomb",
+       "Урон",
+       81.7
+      ],
+      [
+       "Sticky Bomb",
+       "Перезарядка",
+       76
+      ],
+      [
+       "Sticky Bomb",
+       "Радиус приклеивания",
+       62.5
+      ],
+      [
+       "Proximity Mines",
+       "Урон",
+       47.6
+      ],
+      [
+       "Proximity Mines",
+       "Радиус взрыва",
+       40
+      ],
+      [
+       "Augment Amplifier",
+       "Сила остальных примочек предмета",
+       46.5
+      ],
+      [
+       "Cluster Charge",
+       "Доп. бомб",
+       41.6
+      ]
+     ]
+    },
+    {
+     "name": "Reactive Tazer",
+     "share": 21,
+     "delta": 1.7,
+     "souvenir": "Spare Coil",
+     "trinkets": "урон, длительность заряда, скорость передвижения",
+     "items": {
+      "Octarine Core": 54,
+      "Wind Waker": 37,
+      "Spell Prism": 36,
+      "Trident": 28,
+      "Aghanim's Scepter": 22,
+      "Quickening Charm": 15
+     },
+     "boots": {
+      "Guardian Greaves": 21
+     },
+     "start": {
+      "Spare Coil": 47.2
+     },
+     "souvenirs": {
+      "Cluster Charge": 13.2,
+      "Bombastic Ordnance": 11.9,
+      "Voodoo Staff": 11.6
+     },
+     "trinket_shares": [
+      [
+       "Reactive Tazer",
+       "Урон",
+       80.8
+      ],
+      [
+       "Reactive Tazer",
+       "Длительность заряда",
+       79.8
+      ],
+      [
+       "Reactive Tazer",
+       "Доп. скорость передвижения",
+       58.3
+      ],
+      [
+       "Proximity Mines",
+       "Урон",
+       47.6
+      ],
+      [
+       "Proximity Mines",
+       "Радиус взрыва",
+       36.3
+      ],
+      [
+       "Augment Amplifier",
+       "Сила остальных примочек предмета",
+       47.9
+      ],
+      [
+       "Spare Coil",
+       "Интервал атак",
+       44
+      ]
+     ]
+    },
+    {
+     "name": "Blast Off!",
+     "share": 17,
+     "delta": -2.6,
+     "souvenir": "Medic Spring",
+     "trinkets": "урон, перезарядка, радиус",
+     "items": {
+      "Octarine Core": 45,
+      "Wind Waker": 34,
+      "Spell Prism": 25,
+      "Trident": 23,
+      "Aghanim's Scepter": 21,
+      "Quickening Charm": 17
+     },
+     "boots": {
+      "Boots of Bearing": 19
+     },
+     "start": {
+      "Medic Spring": 27.7
+     },
+     "souvenirs": {
+      "Bombastic Ordnance": 19.8,
+      "Cluster Charge": 18.2,
+      "Spare Coil": 14.2
+     },
+     "trinket_shares": [
+      [
+       "Blast Off!",
+       "Полный урон",
+       77.8
+      ],
+      [
+       "Blast Off!",
+       "Перезарядка",
+       67.7
+      ],
+      [
+       "Blast Off!",
+       "Радиус взрыва",
+       63.5
+      ],
+      [
+       "Proximity Mines",
+       "Урон",
+       56.5
+      ],
+      [
+       "Proximity Mines",
+       "Радиус взрыва",
+       40.1
+      ],
+      [
+       "Augment Amplifier",
+       "Сила остальных примочек предмета",
+       40.3
+      ]
+     ]
+    }
+   ],
+   "souvenirs": [
+    "Cluster Charge",
+    "Spare Coil",
+    "Keen Beacon",
+    "Staff of the Scion"
+   ],
+   "abilities": [
+    "Blast Off!",
+    "M.A.D.",
+    "Proximity Mines",
+    "Reactive Tazer",
+    "Sticky Bomb"
+   ]
+  },
+  "Largo": {
+   "delta": -5.2,
+   "items": {
+    "Aghanim's Scepter": 85.9,
+    "Kaya and Sange": 65.8,
+    "Ristul's Devotion": 40.6,
+    "Shiva's Guard": 35.2,
+    "Bloodstone": 32.5,
+    "Octarine Core": 28.4,
+    "Wind Waker": 14.1,
+    "Timeless Relic": 15.5,
+    "Wand of the Brine": 14.6,
+    "Giant's Ring": 13.8,
+    "Spell Prism": 8.1,
+    "Havoc Hammer": 7.5
+   },
+   "boots": {
+    "Guardian Greaves": 44.6,
+    "Boots of Bearing": 17.7,
+    "Arcane Boots": 13.9
+   },
+   "builds": [
+    {
+     "name": "Frogstomp",
+     "share": 21,
+     "delta": 0.1,
+     "souvenir": "Stomping Metronome",
+     "trinkets": "урон за притоп, перезарядка, радиус",
+     "items": {
+      "Aghanim's Scepter": 48,
+      "Ristul's Devotion": 43,
+      "Kaya and Sange": 31,
+      "Arcanist's Armor": 30,
+      "Wind Waker": 28,
+      "Octarine Core": 20
+     },
+     "boots": {
+      "Guardian Greaves": 31
+     },
+     "start": {
+      "Stomping Metronome": 22.9,
+      "Frogling Flippers": 21.9
+     },
+     "souvenirs": {
+      "Frogling Flippers": 30.3,
+      "Swan Song Score": 21.2,
+      "Bottomless Gullet": 15.8
+     },
+     "trinket_shares": [
+      [
+       "Frogstomp",
+       "Урон за притоп",
+       76
+      ],
+      [
+       "Frogstomp",
+       "Перезарядка",
+       69.9
+      ],
+      [
+       "Frogstomp",
+       "Радиус",
+       65.9
+      ],
+      [
+       "Bullbelly Blitz",
+       "Урон",
+       60.6
+      ],
+      [
+       "Island Elixir",
+       "Лечение",
+       60.6
+      ],
+      [
+       "Hotfeet Hustle",
+       "Доп. скорость передвижения",
+       57.4
+      ],
+      [
+       "Croak of Genius",
+       "Урон эха",
+       47.9
+      ],
+      [
+       "Augment Amplifier",
+       "Сила остальных примочек предмета",
+       38.9
+      ],
+      [
+       "Item Base Stats",
+       "Характеристики и пассивные способности предмета",
+       37.5
+      ]
+     ]
+    },
+    {
+     "name": "Croak of Genius",
+     "share": 19,
+     "delta": 0.8,
+     "souvenir": "Stomping Metronome",
+     "trinkets": "урон эха, расход маны",
+     "items": {
+      "Aghanim's Scepter": 59,
+      "Ristul's Devotion": 44,
+      "Kaya and Sange": 33,
+      "Wind Waker": 32,
+      "Arcanist's Armor": 30,
+      "Trickster Cloak": 21
+     },
+     "boots": {
+      "Guardian Greaves": 31
+     },
+     "start": {
+      "Stomping Metronome": 22.8,
+      "Swan Song Score": 18.9
+     },
+     "souvenirs": {
+      "Swan Song Score": 24.6,
+      "Frogling Flippers": 20.5,
+      "Bottomless Gullet": 14.8
+     },
+     "trinket_shares": [
+      [
+       "Croak of Genius",
+       "Урон эха",
+       84.8
+      ],
+      [
+       "Croak of Genius",
+       "Уменьшение расхода маны",
+       80.3
+      ],
+      [
+       "Bullbelly Blitz",
+       "Урон",
+       63.8
+      ],
+      [
+       "Island Elixir",
+       "Лечение",
+       61.8
+      ],
+      [
+       "Hotfeet Hustle",
+       "Доп. скорость передвижения",
+       58.3
+      ],
+      [
+       "Augment Amplifier",
+       "Сила остальных примочек предмета",
+       45.7
+      ],
+      [
+       "Item Base Stats",
+       "Характеристики и пассивные способности предмета",
+       36.2
+      ]
+     ]
+    },
+    {
+     "name": "Island Elixir",
+     "share": 17,
+     "delta": -0.8,
+     "souvenir": "Stomping Metronome",
+     "trinkets": "лечение",
+     "items": {
+      "Aghanim's Scepter": 61,
+      "Ristul's Devotion": 52,
+      "Kaya and Sange": 38,
+      "Arcanist's Armor": 36,
+      "Wind Waker": 33,
+      "Octarine Core": 17
+     },
+     "boots": {
+      "Guardian Greaves": 41
+     },
+     "start": {
+      "Stomping Metronome": 23.3
+     },
+     "souvenirs": {
+      "Swan Song Score": 17.5,
+      "Frogling Flippers": 16.9,
+      "Circlet of the Omniscience": 16.9
+     },
+     "trinket_shares": [
+      [
+       "Island Elixir",
+       "Лечение",
+       100
+      ],
+      [
+       "Bullbelly Blitz",
+       "Урон",
+       62.8
+      ],
+      [
+       "Hotfeet Hustle",
+       "Доп. скорость передвижения",
+       61.5
+      ],
+      [
+       "Croak of Genius",
+       "Уменьшение расхода маны",
+       47.6
+      ],
+      [
+       "Croak of Genius",
+       "Урон эха",
+       44.4
+      ],
+      [
+       "Augment Amplifier",
+       "Сила остальных примочек предмета",
+       43.6
+      ],
+      [
+       "Item Base Stats",
+       "Характеристики и пассивные способности предмета",
+       39.1
+      ]
+     ]
+    },
+    {
+     "name": "Bullbelly Blitz",
+     "share": 16,
+     "delta": -0.7,
+     "souvenir": "Stomping Metronome",
+     "trinkets": "урон",
+     "items": {
+      "Aghanim's Scepter": 64,
+      "Ristul's Devotion": 44,
+      "Kaya and Sange": 39,
+      "Wind Waker": 33,
+      "Arcanist's Armor": 28,
+      "Octarine Core": 15
+     },
+     "boots": {
+      "Guardian Greaves": 33
+     },
+     "start": {
+      "Stomping Metronome": 26.6
+     },
+     "souvenirs": {
+      "Swan Song Score": 20.7,
+      "Frogling Flippers": 19.5,
+      "Bottomless Gullet": 15.4
+     },
+     "trinket_shares": [
+      [
+       "Bullbelly Blitz",
+       "Урон",
+       100
+      ],
+      [
+       "Island Elixir",
+       "Лечение",
+       65.3
+      ],
+      [
+       "Hotfeet Hustle",
+       "Доп. скорость передвижения",
+       59.1
+      ],
+      [
+       "Croak of Genius",
+       "Урон эха",
+       48.9
+      ],
+      [
+       "Croak of Genius",
+       "Уменьшение расхода маны",
+       40.9
+      ],
+      [
+       "Augment Amplifier",
+       "Сила остальных примочек предмета",
+       48.7
+      ],
+      [
+       "Item Base Stats",
+       "Характеристики и пассивные способности предмета",
+       35.2
+      ]
+     ]
+    }
+   ],
+   "souvenirs": [
+    "Bottomless Gullet",
+    "Frogling Flippers",
+    "Slom Whistle",
+    "Circlet of the Omniscience"
+   ],
+   "abilities": [
+    "Amphibian Rhapsody",
+    "Bullbelly Blitz",
+    "Catchy Lick",
+    "Croak of Genius",
+    "Encore",
+    "Frogstomp",
+    "Hotfeet Hustle",
+    "Island Elixir"
+   ]
+  }
+ },
+ "parts": {
+  "Vambrace": [
+   "Bracer",
+   "Wraith Band",
+   "Null Talisman"
+  ],
+  "Bracer": [
+   "Circlet",
+   "Gauntlets of Strength"
+  ],
+  "Wraith Band": [
+   "Circlet",
+   "Slippers of Agility"
+  ],
+  "Null Talisman": [
+   "Circlet",
+   "Mantle of Intelligence"
+  ],
+  "Fairy's Trinket": [
+   "Fluffy Hat",
+   "Mantle of Intelligence"
+  ],
+  "Keen Optic": [
+   "Sage's Mask",
+   "Mantle of Intelligence"
+  ],
+  "Broom Handle": [
+   "Ring of Protection",
+   "Quelling Blade"
+  ],
+  "Treads of Ermacor": [
+   "Power Treads",
+   "Vambrace"
+  ],
+  "Apex": [
+   "Vambrace",
+   "Reaver"
+  ],
+  "Timeless Relic": [
+   "Fairy's Trinket",
+   "Mystic Staff"
+  ],
+  "Telescope": [
+   "Keen Optic",
+   "Aether Lens",
+   "Ultimate Orb"
+  ],
+  "Spell Prism": [
+   "Quickening Charm",
+   "Ultimate Orb"
+  ],
+  "Penta-Edged Sword": [
+   "Broom Handle",
+   "Broadsword",
+   "Sacred Relic"
+  ],
+  "Minotaur Horn": [
+   "Sange",
+   "Vanguard",
+   "Wind Lace"
+  ],
+  "Prince's Knife": [
+   "Falcon Blade",
+   "Mage Slayer"
+  ],
+  "Daedalus": [
+   "Crystalys",
+   "Demon Edge"
+  ],
+  "Aghanim's Scepter": [
+   "Point Booster",
+   "Staff of Wizardry",
+   "Ogre Axe",
+   "Blade of Alacrity"
+  ],
+  "Satanic": [
+   "Morbid Mask",
+   "Claymore",
+   "Reaver"
+  ],
+  "Octarine Core": [
+   "Soul Booster"
+  ],
+  "Bloodstone": [
+   "Soul Booster"
+  ],
+  "Mjollnir": [
+   "Maelstrom",
+   "Hyperstone"
+  ],
+  "Maelstrom": [
+   "Mithril Hammer",
+   "Javelin"
+  ],
+  "Butterfly": [
+   "Eaglesong",
+   "Talisman of Evasion",
+   "Claymore"
+  ],
+  "Assault Cuirass": [
+   "Platemail",
+   "Hyperstone",
+   "Buckler"
+  ],
+  "Shiva's Guard": [
+   "Platemail",
+   "Splintmail",
+   "Chasm Stone"
+  ],
+  "Radiance": [
+   "Sacred Relic"
+  ],
+  "Desolator": [
+   "Mithril Hammer",
+   "Mithril Hammer",
+   "Orb of Blight"
+  ],
+  "Battle Fury": [
+   "Broadsword",
+   "Quelling Blade"
+  ],
+  "Moon Shard": [
+   "Hyperstone"
+  ],
+  "Parasma": [
+   "Witch Blade",
+   "Mystic Staff"
+  ],
+  "Kaya and Sange": [
+   "Kaya",
+   "Sange"
+  ],
+  "Sange and Yasha": [
+   "Sange",
+   "Yasha"
+  ],
+  "Yasha and Kaya": [
+   "Yasha",
+   "Kaya"
+  ],
+  "Sange": [
+   "Ogre Axe",
+   "Belt of Strength"
+  ],
+  "Yasha": [
+   "Blade of Alacrity",
+   "Band of Elvenskin"
+  ],
+  "Kaya": [
+   "Staff of Wizardry",
+   "Robe of the Magi"
+  ],
+  "Wind Waker": [
+   "Eul's Scepter of Divinity"
+  ],
+  "Aether Lens": [
+   "Energy Booster",
+   "Void Stone"
+  ],
+  "Crimson Guard": [
+   "Vanguard"
+  ],
+  "Vanguard": [
+   "Ring of Health",
+   "Vitality Booster"
+  ],
+  "Bloodthorn": [
+   "Orchid Malevolence"
+  ],
+  "Swift Blink": [
+   "Blink Dagger"
+  ],
+  "Guardian Greaves": [
+   "Mekansm",
+   "Arcane Boots"
+  ],
+  "Boots of Bearing": [
+   "Tranquil Boots",
+   "Drum of Endurance"
+  ],
+  "Tranquil Boots": [
+   "Boots of Speed",
+   "Wind Lace",
+   "Ring of Regen"
+  ],
+  "Power Treads": [
+   "Boots of Speed",
+   "Gloves of Haste",
+   "Belt of Strength"
+  ],
+  "Phase Boots": [
+   "Boots of Speed",
+   "Chainmail",
+   "Blades of Attack"
+  ],
+  "Arcane Boots": [
+   "Boots of Speed",
+   "Energy Booster"
+  ],
+  "Slippers of the Abyss": [
+   "Phase Boots",
+   "Mask of Madness",
+   "Talisman of Evasion"
+  ],
+  "Watcher's Gaze": [
+   "Desolator",
+   "Helm of Iron Will"
+  ],
+  "Havoc Hammer": [
+   "Reaver",
+   "Chasm Stone",
+   "Mithril Hammer"
+  ],
+  "Elven Tunic": [
+   "Pelt of the Old Wolf",
+   "Hyperstone",
+   "Talisman of Evasion"
+  ],
+  "Paladin Sword": [
+   "Sange",
+   "Vampire Fangs"
+  ],
+  "Giant's Ring": [
+   "Ring of Health",
+   "Reaver",
+   "Ogre Axe"
+  ],
+  "Vermillion Robe": [
+   "Radiance",
+   "Crimson Guard"
+  ],
+  "Arcanist's Armor": [
+   "Consecrated Wraps",
+   "Pipe of Insight",
+   "Buckler"
+  ],
+  "Vindicator's Axe": [
+   "Mask of Madness",
+   "Demon Edge",
+   "Yasha"
+  ],
+  "Book of the Dead": [
+   "Necronomicon"
+  ],
+  "Trickster Cloak": [
+   "Solar Crest",
+   "Glimmer Cape"
+  ],
+  "Wand of the Brine": [
+   "Mystic Staff",
+   "Kaya"
+  ],
+  "Ballista": [
+   "Enchanted Quiver",
+   "Dragon Lance"
+  ],
+  "Force Boots": [
+   "Boots of Speed",
+   "Force Staff",
+   "Aether Lens"
+  ],
+  "Khanda": [
+   "Phylactery",
+   "Crystalys"
+  ],
+  "Trident": [
+   "Kaya",
+   "Sange",
+   "Yasha"
+  ],
+  "Devil's Will": [
+   "Dagon"
+  ],
+  "Eul's Scepter of Divinity": [
+   "Staff of Wizardry",
+   "Void Stone",
+   "Wind Lace"
+  ],
+  "Vladmir's Offering": [
+   "Buckler",
+   "Ring of Basilius",
+   "Morbid Mask",
+   "Blades of Attack"
+  ],
+  "Black King Bar": [
+   "Mithril Hammer",
+   "Ogre Axe"
+  ],
+  "Dragon Lance": [
+   "Blade of Alacrity",
+   "Belt of Strength"
+  ],
+  "Consecrated Wraps": [
+   "Vitality Booster",
+   "Shawl",
+   "Crown"
+  ],
+  "Eye of Skadi": [
+   "Ultimate Orb",
+   "Ultimate Orb",
+   "Orb of Frost"
+  ]
+ },
+ "prices": {
+  "Treads of Ermacor": 5400,
+  "Spell Prism": 5400,
+  "Watcher's Gaze": 5975,
+  "Ballista": 6500,
+  "Slippers of the Abyss": 5800,
+  "Arcanist's Armor": 8250,
+  "Apex": 7800,
+  "Trident": 7000,
+  "Paladin Sword": 4950,
+  "Force Boots": 4800,
+  "Timeless Relic": 4650,
+  "Trickster Cloak": 5925,
+  "Giant's Ring": 5700,
+  "Penta-Edged Sword": 6500,
+  "Wand of the Brine": 5500,
+  "Minotaur Horn": 3925,
+  "Havoc Hammer": 5300,
+  "Telescope": 5675,
+  "Vambrace": 2000,
+  "Quickening Charm": 2000,
+  "Battle Fury": 3900,
+  "Daedalus": 5200,
+  "Satanic": 5050,
+  "Radiance": 4700,
+  "Assault Cuirass": 5125,
+  "Sabatons of Mordiggian": 5950,
+  "Butterfly": 5000,
+  "Elven Tunic": 5500,
+  "Vermillion Robe": 9425,
+  "Vindicator's Axe": 6250,
+  "Book of the Dead": 6450,
+  "Khanda": 4600,
+  "Prince's Knife": 4700,
+  "Devil's Will": 8500
+ },
+ "souvenir_prices": {
+  "Adept's Talon": 4000,
+  "Admiral's Cutlass": 4400,
+  "Aether Echoes": 4000,
+  "Aggron's Lucky Tibia": 4400,
+  "Aiushtha's Pendant": 5200,
+  "Arctic Coat": 4000,
+  "Attunement Core": 4000,
+  "Autocannon": 4000,
+  "Aviator's Radio": 4000,
+  "Axe": 3600,
+  "Aziyog Scythe": 4400,
+  "Azwraith's Spear": 4000,
+  "Ball of Light": 4000,
+  "Bandit's Net": 4000,
+  "Barbed Plate": 4000,
+  "Bear Scout's Sash": 4000,
+  "Behemoth's Sinew": 4000,
+  "Berserker's Kit": 4000,
+  "Bladed Fletchettes": 4000,
+  "Blastfire Wraith": 4000,
+  "Bloated Bilesac": 4000,
+  "Bloody Banner": 4000,
+  "Bloody Stew": 4000,
+  "Bombastic Ordnance": 4000,
+  "Boomstick": 4000,
+  "Bottomless Gullet": 4000,
+  "Bright Feather": 3600,
+  "Brightest Core": 4000,
+  "Bronze Legion Emblem": 4000,
+  "Buluphont's Aureal Halo": 4000,
+  "Calming Mask": 3600,
+  "Captain's Wheel": 4000,
+  "Celestial Saddle": 4000,
+  "Chaotic Sacrifice": 3600,
+  "Chilling Cane": 4000,
+  "Circlet of the Omniscience": 3600,
+  "Claddish Cutlass": 4000,
+  "Claszureme Cloak": 3600,
+  "Cluster Charge": 4000,
+  "Colosseum": 4000,
+  "Commander's Warhorn": 4000,
+  "Conifer Caltrops": 4000,
+  "Curse Whistle": 4000,
+  "Damathryx' Belt": 4000,
+  "Deadeye Flintlocks": 4000,
+  "Dezun Charm": 4000,
+  "Dimensional Blade": 4000,
+  "Dirty Claws": 4000,
+  "Double Bubble": 4000,
+  "Dragon Shells": 4000,
+  "Dragon Wings": 4000,
+  "Drum Magazine": 4000,
+  "Engorger's Orb": 4000,
+  "Executioner's Whetstone": 4000,
+  "Explosive Boots": 3600,
+  "False Prophet's Manuscripts": 4000,
+  "Fatespinner's Threads": 4000,
+  "Fertile Wraps": 4000,
+  "Fishing Pole": 3600,
+  "Flak Bombs": 4000,
+  "Flameweaver's Spark": 4000,
+  "Flightless Tachi": 3600,
+  "Flux Capacitor": 4000,
+  "Frenzied Whistle": 4000,
+  "Frogling Bell": 3600,
+  "Frogling Flippers": 4000,
+  "Frostburn Skull": 3600,
+  "Frosty Locket": 4000,
+  "Fundamental Threads": 5200,
+  "Gaster's Focusing Lens": 4000,
+  "Gatling Core": 4400,
+  "Gleaming Hammer": 4000,
+  "Gorgon's Gem": 4400,
+  "Grand Magus Staff": 3600,
+  "Gravedigger's Cloak": 4000,
+  "Gummy Vitamin": 5200,
+  "Heavy Dice": 4000,
+  "Hexbloom Orchid": 4000,
+  "Hypnotic Salts": 4000,
+  "Imperator's Regalia": 4000,
+  "Ishkafel's Kaleidoscope": 4000,
+  "Jaw of the Vile": 3600,
+  "Keen Beacon": 3600,
+  "King's Pincer": 3600,
+  "Kraw's Old Faithful": 4000,
+  "Legion Standard": 4000,
+  "Lifeline Chain": 4000,
+  "Lightning General's Hat": 3600,
+  "Loomkeeper's Chausses": null,
+  "Medic Spring": 4000,
+  "Miasma Fang": 4000,
+  "Miniature Igloo": 4000,
+  "Moonlit Fletching": 4000,
+  "Moonstrider Saddle": 4000,
+  "Napalm Array": 4000,
+  "Nesting Urn": 4000,
+  "Nightsilver Glaive": 4400,
+  "Nishai Totem": 4400,
+  "Nothl Sigil": 4000,
+  "Nothl Spear": 3600,
+  "Old Pebble": 4400,
+  "Olympian Gauntlets": 3600,
+  "Oyo Malt Draught": 3600,
+  "Paragon's Hammer": 4400,
+  "Phoenix Ash": 5200,
+  "Planeshifting Gauntlets": 4000,
+  "Pocket Mirror": 4000,
+  "Porter's Gauntlets": 4000,
+  "Prayer Beads": 4000,
+  "Pulsar Explosion": 4000,
+  "Pyrebrand": 4000,
+  "Quantum Knuckles": 4000,
+  "Rage Band": 4000,
+  "Raging Rotor": 4000,
+  "Rampage Paws": 4000,
+  "Razzil's Midas Tonic": null,
+  "Resonant Uchigatana": 4000,
+  "Restless Round": 4000,
+  "Revenant Charm": 4000,
+  "Reverberating Gloves": 4000,
+  "Rift Aid Kit": 4000,
+  "Rigwarl's Backplate": 3600,
+  "Rizzrak's Saw": 3600,
+  "Rocket Rig": 4000,
+  "Royal Escort Sash": 4000,
+  "Rune Cache": null,
+  "Sadron's Fourfold Splinter": 4000,
+  "Sanctified Shroud": 4000,
+  "Sawed-off Barrel": 4000,
+  "Scattering Prism": 4000,
+  "Sea Legs": 4000,
+  "Seed Repeater": 4000,
+  "Serpent Locket": 4000,
+  "Shadow Priest's Chasuble": 3600,
+  "Shadowhawk's Charm": 4000,
+  "Sharp Shredders": 4000,
+  "Shodo Tanto": 3600,
+  "Shopkeeper's Favor": null,
+  "Side Gunner": 5200,
+  "Skeletal Grimoire": null,
+  "Slom Whistle": 3600,
+  "Slyrak's Heart": 4400,
+  "Smoldering Soul": 4000,
+  "Snowball from Cobalt": 3600,
+  "Sol Apex Mirror": 4000,
+  "Solar Battery": 4000,
+  "Spare Coil": 4000,
+  "Spectral Prowlers": null,
+  "Spiteblood Gland": 4000,
+  "Splintered Bolt": 4000,
+  "Spread Shooter": 4000,
+  "Springstep Boots": 4000,
+  "Squirrel Scope": 4000,
+  "Staff of the Scion": 3600,
+  "Starcaller's Sight": 4000,
+  "Stomping Metronome": 4000,
+  "Stonehall Gauntlet": 4000,
+  "Stormcrafter's Armor": 3600,
+  "Strygwyr's Tooth": 3600,
+  "Sugarsnaps": 4000,
+  "Sunbreeze Twine": 4000,
+  "Sunburst Quiver": 4000,
+  "Sunward Armor": 4000,
+  "Swan Song Score": 4000,
+  "Tarak's Triune Orb": 4000,
+  "Tempest Wraps": 4000,
+  "Tiny Boat": 4000,
+  "Total Rebuke": 4000,
+  "Training Scope": 4000,
+  "Trample Claws": 4400,
+  "Trick Hatchets": 4000,
+  "Ultimyr Hellchains": 3600,
+  "Unicycle": null,
+  "Veil of Avernus": 3600,
+  "Veilwalker's Shroud": 4000,
+  "Voodoo Staff": 4000,
+  "Warped Saw": 4000,
+  "Wheel of Fortune": 4000,
+  "Whirlwind Rig": 4000,
+  "Wingman's Badge": 4000,
+  "Wizard's Staff": 4000,
+  "Xin's Flame": 4000,
+  "Yurnero's Katana": 3600,
+  "Zaru'Kina Cape": 3600
+ },
+ "item_names": [
+  "Aether Lens",
+  "Aghanim's Scepter",
+  "Aghanim's Shard",
+  "Apex",
+  "Arcane Blink",
+  "Arcane Boots",
+  "Arcanist's Armor",
+  "Armlet of Mordiggian",
+  "Assault Cuirass",
+  "Ballista",
+  "Band of Elvenskin",
+  "Battle Fury",
+  "Belt of Strength",
+  "Black King Bar",
+  "Blade of Alacrity",
+  "Blades of Attack",
+  "Blink Dagger",
+  "Blitz Knuckles",
+  "Bloodstone",
+  "Bloodthorn",
+  "Book of the Dead",
+  "Boots of Bearing",
+  "Boots of Speed",
+  "Bracer",
+  "Broadsword",
+  "Broom Handle",
+  "Buckler",
+  "Butterfly",
+  "Caduceus",
+  "Chainmail",
+  "Chasm Stone",
+  "Circlet",
+  "Claymore",
+  "Cloak",
+  "Consecrated Wraps",
+  "Crella's Crozier",
+  "Crimson Guard",
+  "Crown",
+  "Crystalys",
+  "Daedalus",
+  "Dagon",
+  "Dagon 2",
+  "Dagon 3",
+  "Dagon 4",
+  "Dagon 5",
+  "Demon Edge",
+  "Desolator",
+  "Devil's Will",
+  "Diadem",
+  "Dragon Lance",
+  "Drum of Endurance",
+  "Eaglesong",
+  "Echo Sabre",
+  "Elven Tunic",
+  "Energy Booster",
+  "Ethereal Blade",
+  "Eul's Scepter of Divinity",
+  "Eye of Skadi",
+  "Falcon Blade",
+  "Fluffy Hat",
+  "Force Boots",
+  "Force Staff",
+  "Gauntlets of Strength",
+  "Ghost Scepter",
+  "Giant's Ring",
+  "Gleipnir",
+  "Glimmer Cape",
+  "Gloves of Haste",
+  "Guardian Greaves",
+  "Harpoon",
+  "Havoc Hammer",
+  "Headdress",
+  "Helm of Iron Will",
+  "Hurricane Pike",
+  "Hydra's Breath",
+  "Hyperstone",
+  "Kaya",
+  "Kaya and Sange",
+  "Khanda",
+  "Maelstrom",
+  "Mage Slayer",
+  "Manta Style",
+  "Mantle of Intelligence",
+  "Mask of Madness",
+  "Mekansm",
+  "Minotaur Horn",
+  "Mithril Hammer",
+  "Mjollnir",
+  "Monkey King Bar",
+  "Moon Shard",
+  "Morbid Mask",
+  "Mystic Staff",
+  "Necronomicon",
+  "Necronomicon 2",
+  "Necronomicon 3",
+  "Null Talisman",
+  "Oblivion Staff",
+  "Octarine Core",
+  "Ogre Axe",
+  "Orb of Blight",
+  "Orb of Frost",
+  "Orb of Venom",
+  "Orchid Malevolence",
+  "Overwhelming Blink",
+  "Paladin Sword",
+  "Parasma",
+  "Pavise",
+  "Penta-Edged Sword",
+  "Perseverance",
+  "Phase Boots",
+  "Phylactery",
+  "Pipe of Insight",
+  "Platemail",
+  "Point Booster",
+  "Power Treads",
+  "Prince's Knife",
+  "Quarterstaff",
+  "Quelling Blade",
+  "Radiance",
+  "Reaver",
+  "Refresher Orb",
+  "Ring of Basilius",
+  "Ring of Health",
+  "Ring of Protection",
+  "Ring of Regen",
+  "Ring of Tarrasque",
+  "Ristul's Devotion",
+  "Robe of the Magi",
+  "Rod of Atos",
+  "Sabatons of Mordiggian",
+  "Sacred Relic",
+  "Sage's Mask",
+  "Sange",
+  "Sange and Yasha",
+  "Satanic",
+  "Shadow Amulet",
+  "Shawl",
+  "Shiva's Guard",
+  "Slippers of Agility",
+  "Slippers of the Abyss",
+  "Solar Crest",
+  "Soul Booster",
+  "Specialist's Array",
+  "Spell Prism",
+  "Splintmail",
+  "Staff of Wizardry",
+  "Starforge",
+  "Swift Blink",
+  "Talisman of Evasion",
+  "Telescope",
+  "Tiara of Selemene",
+  "Timeless Relic",
+  "Tranquil Boots",
+  "Treads of Ermacor",
+  "Trickster Cloak",
+  "Trident",
+  "Ultimate Orb",
+  "Vampire Fangs",
+  "Vanguard",
+  "Veil of Discord",
+  "Vermillion Robe",
+  "Vindicator's Axe",
+  "Vitality Booster",
+  "Vladmir's Offering",
+  "Void Stone",
+  "Voodoo Mask",
+  "Wand of the Brine",
+  "Watcher's Gaze",
+  "Wind Lace",
+  "Wind Waker",
+  "Witch Blade",
+  "Wizard Hat",
+  "Wraith Band",
+  "Yasha",
+  "Yasha and Kaya"
+ ],
+ "costs": {
+  "Gloves of Haste": 450,
+  "Belt of Strength": 450,
+  "Band of Elvenskin": 450,
+  "Blade of Alacrity": 1000,
+  "Platemail": 1400,
+  "Chasm Stone": 900,
+  "Splintmail": 950,
+  "Point Booster": 1200,
+  "Staff of Wizardry": 1000,
+  "Ogre Axe": 1000,
+  "Reaver": 2800,
+  "Mithril Hammer": 1600,
+  "Claymore": 1350,
+  "Ring of Basilius": 425,
+  "Morbid Mask": 900,
+  "Blades of Attack": 450,
+  "Wind Lace": 225,
+  "Vitality Booster": 1000,
+  "Crown": 450,
+  "Void Stone": 700,
+  "Buckler": 425,
+  "Shawl": 450,
+  "Orb of Blight": 300,
+  "Ultimate Orb": 2800,
+  "Orb of Frost": 300,
+  "Cloak": 900
+ },
+ "recipe_costs": {
+  "Yasha": 550,
+  "Sange": 550,
+  "Dragon Lance": 550,
+  "Shiva's Guard": 1250,
+  "Aghanim's Scepter": 0,
+  "Satanic": 0,
+  "Black King Bar": 1450,
+  "Vladmir's Offering": 0,
+  "Eul's Scepter of Divinity": 675,
+  "Consecrated Wraps": 700,
+  "Havoc Hammer": 0,
+  "Desolator": 0,
+  "Eye of Skadi": 0,
+  "Sange and Yasha": 0
+ }
+}

@@ -1,0 +1,7 @@
+__pycache__/
+config.json
+*.jsonl
+.venv/
+tests/original/
+CLAUDE.md
+.claude/
