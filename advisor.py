@@ -719,35 +719,45 @@ def make_plan(knowledge, hero, build, gold, screen, owned, reroll_price, income)
             return True
         return knowledge.completes(offer.name, owned) or any(back < offer.price for back, _ in knowledge.spare(hero, build, owned))
 
+    def finishes(offer):
+        """Соберётся ли нужный предмет сразу: последняя деталь, и на рецепт золота тоже хватает."""
+        return any(target in wanted and target not in owned and offer.name in parts
+                   and all(part in owned for part in parts if part != offer.name)
+                   and gold >= offer.price + knowledge.recipe_costs.get(target, 0) for target, parts in knowledge.parts.items())
+
+    def carrier(offer):
+        """Деталь с сильной примочкой, которая и сама сборке очень нужна: примочка останется в готовом предмете."""
+        return (bool(offer.trinket) and knowledge.trinket_value(build, offer.trinket) >= LOOSE_VALUE
+                and knowledge.build_values(hero, build, owned).get(offer.name, (0, ""))[0] >= LOOSE_VALUE)
+
     def early(offer):
         """Дешёвая деталь раньше времени: кольца и шапки берём последними, иначе они забивают инвентарь."""
         if offer.name in final or (offer.full_price - (offer.markup or 0)) >= CHEAP_PART:
             return False
-        if offer.trinket and knowledge.trinket_value(build, offer.trinket) >= LOOSE_VALUE:
+        if carrier(offer) or finishes(offer):
             return False
-        for target, parts in knowledge.parts.items():
-            if target in wanted and target not in owned and offer.name in parts:
-                if (all(part in owned for part in parts if part != offer.name)
-                        and gold >= offer.price + knowledge.recipe_costs.get(target, 0)):
-                    return False  # предмет соберётся сразу
         rest = (screen.totals.get(offer.goal) or 0) - sum(o.price or 0 for o in screen.offers if o.goal == offer.goal and o not in offers)
         return not (offer.discount and offer.goal in wanted and 0 < rest <= gold + income)  # скидка, а остальное купим через раунд
 
     def scattered(value, offer):
         """Лишняя отдельная деталь: предмет из неё ещё не начат, а место она займёт."""
-        if offer.kind == "offer" and not offer.is_trinket and early(offer):
+        if offer.kind != "offer" or offer.is_trinket:
+            return False
+        if early(offer):
             return True
-        if offer.kind != "offer" or offer.is_trinket or offer.name in knowledge.parts or offer.name in final:
+        if offer.name in knowledge.parts or offer.name in final:
             return False
-        if offer.trinket and knowledge.trinket_value(build, offer.trinket) >= WEAK_TRINKET:
+        if carrier(offer) or finishes(offer):
             return False
-        if knowledge.completes(offer.name, owned):
-            return False
+        if offer.outside:
+            return True  # и с хорошей примочкой: вещь навсегда займёт место, а примочки продаются отдельно
         if offer.name in [item for _, item in knowledge.spare(hero, build, owned + [offer.name])]:
             return True  # сразу после покупки пришлось бы продавать
         for target, parts in knowledge.parts.items():
             if target in wanted and target not in owned and offer.name in parts and any(part in owned for part in parts):
                 return False
+        if offer.trinket:  # одна примочка ненужную деталь нужной не делает
+            value = min(value, knowledge.values(hero, build, owned).get(offer.name, (0, ""))[0])
         return value < LOOSE_VALUE or len(knowledge.loose(build, owned)) >= LOOSE_LIMIT
 
     final = {*build["items"], *build["boots"], *knowledge.boots}
