@@ -8,6 +8,7 @@
 """
 import argparse
 import difflib
+import itertools
 import json
 import queue
 import re
@@ -54,6 +55,10 @@ SHOP_WIDTH = 1.17         # ширина лавки в долях высоты �
 STANDARD_HEIGHT = 1440   # к такой высоте приводится снимок
 CRAFT_VALUE = 60         # все детали уже есть: остался рецепт, и предмет заработает
 STARTED_VALUE = 40       # оценка предмета вне сборки, если почти все детали уже куплены
+STARTED_SHARE = 0.5      # и такая доля цены уже должна быть вложена
+LOOSE_LIMIT = 2          # с таким числом отдельных деталей новый предмет не начинаем
+LOOSE_VALUE = 20         # деталь слабее этого покупаем, только если предмет уже начат
+CROWDED = 4              # с такого числа занятых ячеек советуем продавать ненужные детали
 INVENTORY_SIZE = 6
 TRINKET_WEIGHT = 0.4     # примочка ценится ниже предмета с той же долей забегов
 TRINKET_PRICES = {"обычная": 500, "необычная": 1000, "редкая": 1200, "легендарная": 2400}  # сколько стоит отдельная примочка
@@ -199,8 +204,8 @@ class Knowledge:
             result.setdefault(name, SPARE_SOUVENIR)
         return result
 
-    def values(self, hero_name, build, owned):
-        """Оценка каждого полезного предмета: (очки, во что собирается)."""
+    def targets(self, hero_name, build, owned):
+        """К чему идём: {предмет: доля забегов}."""
         hero = self.heroes[hero_name]
         targets = {item: share * GENERAL_WEIGHT for item, share in hero["items"].items()}
         targets.update(build["items"])
@@ -208,11 +213,20 @@ class Knowledge:
         all_boots = {**hero["boots"], **build["boots"]}
         if not any(item in all_boots for item in owned):
             targets.update(all_boots)  # ботинки от сборки почти не зависят
+        return targets
+
+    def build_values(self, hero_name, build, owned):
+        """Оценка того, что ещё нужно сборке, без начатого вне её."""
         result = {}
-        for target, share in targets.items():
+        for target, share in self.targets(hero_name, build, owned).items():
             if target not in owned:
                 self._add(result, target, share, target, owned)
-        for target, value in self.started(build, owned):
+        return result
+
+    def values(self, hero_name, build, owned):
+        """Оценка каждого полезного предмета: (очки, во что собирается)."""
+        targets, result = self.targets(hero_name, build, owned), self.build_values(hero_name, build, owned)
+        for target, value in self.started(hero_name, build, owned):
             if target not in targets:
                 self._add(result, target, value, target, owned)
         return result
@@ -231,9 +245,9 @@ class Knowledge:
         """Соберётся ли из этой детали предмет сразу, без новой занятой ячейки."""
         return any(item in parts and all(part in owned for part in parts if part != item) for parts in self.parts.values())
 
-    def started(self, build, owned):
+    def started(self, hero_name, build, owned):
         """Что можно достроить из купленного вне сборки: [(предмет, очки)]. Чем больше уже вложено, тем ценнее."""
-        extra, result = {item for _, item in self.spare(build, owned)}, []
+        extra, result = {item for _, item in self.spare(hero_name, build, owned)}, []
         for target, parts in self.parts.items():
             if target in owned or not extra.intersection(parts):
                 continue
@@ -241,7 +255,9 @@ class Knowledge:
             whole = [1] * len(parts) if None in costs else costs  # цену не знаем: считаем детали поровну
             recipe = 0 if None in costs else self.recipe_costs.get(target, 0)
             have = sum(cost for part, cost in zip(parts, whole) if part in owned)
-            result.append((target, STARTED_VALUE * have / (sum(whole) + recipe)))
+            share = have / (sum(whole) + recipe)
+            if share >= STARTED_SHARE:  # из-за одной дешёвой детали новый предмет не начинаем
+                result.append((target, STARTED_VALUE * share))
         return result
 
     def trinket_value(self, build, trinket):
@@ -274,13 +290,27 @@ class Knowledge:
             return None
         return sum(parts) + self.recipe_costs[item]
 
-    def spare(self, build, owned):
-        """Купленное, которое не нужно сборке: [(сколько вернут, предмет)], от дешёвых."""
-        needed = {*build["items"], *build["boots"], *self.boots, *self.souvenir_prices, "Fragile Egg"}
-        for item in list(needed):
-            needed.update(self.all_parts(item))
-        return sorted((round(self.cost(item) * SELL_SHARE), item) for item in owned
-                      if item not in needed and self.cost(item))
+    def spare(self, hero_name, build, owned):
+        """Купленное, которое сборке не нужно или уже не нужно: [(сколько вернут, предмет)], от дешёвых."""
+        kept = {*build["items"], *build["boots"], *self.boots, *self.souvenir_prices, "Fragile Egg"}
+        kept.update(item for item, share in self.heroes[hero_name]["items"].items() if share * GENERAL_WEIGHT >= MIN_VALUE)
+        result = []
+        for item in owned:
+            if item in kept or not self.cost(item):
+                continue
+            # Деталь нужна, пока не собрано то, куда она идёт: у готового Аганима деталей больше не просим.
+            rest = [other for other in owned if other != item]
+            values = self.build_values(hero_name, build, rest)
+            started = any(item in parts and values.get(target, (0, ""))[0] >= MIN_VALUE and any(part in rest for part in parts)
+                          for target, parts in self.parts.items())
+            if not started and values.get(item, (0, ""))[0] < MIN_VALUE:
+                result.append((round(self.cost(item) * SELL_SHARE), item))
+        return sorted(result)
+
+    def loose(self, build, owned):
+        """Детали, которые просто занимают место: сами по себе они почти ничего не дают."""
+        return [item for item in owned if item not in self.parts and item not in build["items"] and item not in self.boots
+                and item not in build["boots"] and item not in self.souvenir_prices and item != "Fragile Egg"]
 
     def learn_recipes(self, screen):
         """Колонка лавки показывает рецепт целиком: запоминаем те, которых нет в data.json."""
@@ -686,12 +716,30 @@ def make_plan(knowledge, hero, build, gold, screen, owned, reroll_price, income)
         items = [item for item in owned if item not in knowledge.souvenir_prices]
         if offer.kind != "offer" or offer.is_trinket or len(items) < INVENTORY_SIZE or value >= FULL_VALUE:
             return True
-        return knowledge.completes(offer.name, owned) or any(back < offer.price for back, _ in knowledge.spare(build, owned))
+        return knowledge.completes(offer.name, owned) or any(back < offer.price for back, _ in knowledge.spare(hero, build, owned))
 
+    def scattered(value, offer):
+        """Лишняя отдельная деталь: предмет из неё ещё не начат, а место она займёт."""
+        if offer.kind != "offer" or offer.is_trinket or offer.name in knowledge.parts or offer.name in final:
+            return False
+        if offer.trinket and knowledge.trinket_value(build, offer.trinket) >= WEAK_TRINKET:
+            return False
+        if knowledge.completes(offer.name, owned):
+            return False
+        if offer.name in [item for _, item in knowledge.spare(hero, build, owned + [offer.name])]:
+            return True  # сразу после покупки пришлось бы продавать
+        for target, parts in knowledge.parts.items():
+            if target in wanted and target not in owned and offer.name in parts and any(part in owned for part in parts):
+                return False
+        return value < LOOSE_VALUE or len(knowledge.loose(build, owned)) >= LOOSE_LIMIT
+
+    final = {*build["items"], *build["boots"], *knowledge.boots}
     while True:
         found = [c for c in candidates(knowledge, hero, build, screen, owned, offers)
                  if not (bought_life and c[1].kind == "life")]
-        found = [c for c in found if c[1].kind != "column" or c[1].name not in [o.name for o, _ in steps]]
+        taken = {o.name for o, _ in steps}
+        found = [c for c in found if c[1].kind != "column" or c[1].name not in taken
+                 and not (c[1].outside and taken.intersection(knowledge.parts.get(c[1].name, [])))]  # деталь куплена для другого
         # Ограниченное предложение закрепить нельзя, к следующей лавке оно пропадёт: копить на него незачем.
         dear = sorted((c for c in found if c[0] >= FREEZE_VALUE and c[1].price and c[1].price > gold
                        and (c[1].goal or c[1].is_trinket or c[1].kind in ("life", "craft")) and lasting(c[1])), key=lambda c: -c[0])
@@ -709,7 +757,7 @@ def make_plan(knowledge, hero, build, gold, screen, owned, reroll_price, income)
 
         weakest = WEAK_VALUE if gold >= reroll_price + AFTER_REROLL else MIN_VALUE
         ready = [c for c in found if c[1].price and c[1].price <= gold and c[0] >= weakest and allowed(c[0], c[1], c[1].price)
-                 and fits(c[0], c[1]) and not cheaper(c[1])]
+                 and fits(c[0], c[1]) and not cheaper(c[1]) and not scattered(c[0], c[1])]
         if not ready or len(steps) == MAX_STEPS:
             break
         _, best, note = min(ready, key=lambda c: (-c[0], c[1].price))  # при равной пользе дешевле
@@ -849,7 +897,7 @@ def advise(knowledge, hero, build, gold, screen, owned, reroll_price, income=Non
     wanted = [offer for offer, _ in plan.steps] + [offer for _, offer in plan.pins] + [c[1] for c in plan.dear[:1]]
     busy = {part for goal in [offer.goal or (offer.name if offer.kind == "craft" else "") for offer in wanted]
             for part in knowledge.all_parts(goal)}  # пригодится для того, что советуем
-    spare = [(back, item) for back, item in knowledge.spare(build, owned) if item not in busy]
+    spare = [(back, item) for back, item in knowledge.spare(hero, build, owned) if item not in busy]
     slots = [item for item in owned if item not in knowledge.souvenir_prices]
     bought = [offer.price for offer, _ in plan.steps if offer.kind == "offer" and not offer.is_trinket]
     if len(slots) >= INVENTORY_SIZE and bought and not all(knowledge.completes(offer.name, owned) for offer, _ in plan.steps
@@ -858,6 +906,12 @@ def advise(knowledge, hero, build, gold, screen, owned, reroll_price, income=Non
         room = f"продай {cheap}" if cheap else "положи деталь в рюкзак"
         lines.append("Инвентарь полон, " + room)
         steps.insert(0 if cheap else len(steps), Step(room[0].upper() + room[1:], "инвентарь полон"))
+    else:
+        after = owned + [offer.name for offer, _ in plan.steps]
+        useless = [item for _, item in spare if item in knowledge.loose(build, owned)]
+        if useless and len(slots) >= CROWDED and not any(knowledge.completes(item, after) for item in useless[:1]):
+            lines.append(f"Продай {useless[0]}: сборке больше не нужен")
+            steps.append(Step(f"Продай {useless[0]}", "сборке больше не нужен, место пригодится"))
     new = [(pin, offer) for pin, offer in plan.pins if pin not in screen.pinned]
     if new:
         lines.append("Закрепи " + " и ".join(pin_name(pin, offer) for pin, offer in new))
@@ -894,6 +948,44 @@ def advise(knowledge, hero, build, gold, screen, owned, reroll_price, income=Non
     if not steps:
         steps.append(Step("Пока ничего не покупай" if saving else lines[0]))
     return Advice(". ".join(lines), steps, rated, saving)
+
+
+def find_purchase(spent, shop, now):
+    """Что из прежней лавки куплено на такую сумму. Если вариантов несколько, только то, что есть во всех."""
+    if not spent:
+        return []
+    left = [name for name, _ in now.goals]
+    priced = {(o.name, o.goal, o.is_trinket) for o in now.offers if o.price and not o.owned}
+    goods = [o for o in shop.offers if o.price and not o.owned and (o.name, o.goal, o.is_trinket) not in priced]
+    for name, total in shop.totals.items():
+        if total and name not in left:
+            whole = Offer(name, None, total, name)
+            whole.kind = "column"
+            goods.append(whole)
+    if shop.life_price and shop.lives is not None and now.lives != shop.lives:
+        life = Offer("Жизнь", None, shop.life_price)
+        life.kind = "life"
+        goods.append(life)
+    rerolls = (0, shop.reroll) if shop.reroll and left != [name for name, _ in shop.goals] else (0,)
+    for count, extra in itertools.product(range(1, MAX_STEPS + 1), rerolls):
+        found = []
+        for goods_set in itertools.combinations(goods, count):
+            columns = {o.name for o in goods_set if o.kind == "column"}
+            if (sum(o.price for o in goods_set) + extra == spent
+                    and not any(o.kind != "column" and o.goal in columns for o in goods_set)):
+                found.append(goods_set)
+        found = [f for f in found if any(o.kind == "column" for o in f)] or found
+        if found:
+            names = set.intersection(*({(o.kind, o.name, o.is_trinket) for o in f} for f in found))
+            sure = [o for o in found[0] if (o.kind, o.name, o.is_trinket) in names]
+            if sure:
+                return sure
+            # Одна деталь закончила сразу две колонки: какой предмет собрался, неясно, но сама деталь известна.
+            details = [{o.name for o in shop.offers for c in f if o.goal and o.price and not o.owned
+                        and (o is c or c.kind == "column" and o.goal == c.name)} for f in found]
+            return [next(o for o in shop.offers if o.name == name and o.goal and o.price)
+                    for name in sorted(set.intersection(*details))]
+    return []
 
 
 class GoldCounter:
@@ -1227,6 +1319,7 @@ class App:
         self.screen = Screen()
         self.shop, self.last_view, self.places = Screen(), None, {}
         self.waiting, self.waits = None, 0
+        self.covered_gold = None  # золото на прошлом кадре, закрытом подсказкой
         self.income, self.shop_earned, self.fighting = None, 0, False
         self.act = 1
         self.trinkets, self.slot_gap = [], 0  # вставленные примочки; сколько кадров нет экрана вставки
@@ -1357,8 +1450,11 @@ class App:
     def accept(self, screen):
         """Принимает разобранный кадр; None значит, что игра не впереди."""
         if screen and screen.covered and not screen.slots:
-            if not self.screen.slots:
-                return  # подсказка закрыла часть лавки: оставляем прежние советы
+            if not self.screen.slots:  # подсказка закрыла часть лавки: оставляем прежние советы
+                if self.overlay and screen.gold is not None and screen.gold == self.covered_gold != self.counter.gold:
+                    self.overlay.hide()  # уже что-то купили, а новой лавки не видно
+                self.covered_gold = screen.gold
+                return
             screen.offers = []
         before = (self.status, self.counter.gold, self.screen.key, list(self.owned), self.hero.get(), self.build["name"])
         self.status = WAITING if screen is None else None
@@ -1447,32 +1543,25 @@ class App:
         return True
 
     def note_purchase(self, spent, shop, now):
-        """Потрачено ровно столько, сколько стоил один из товаров или вся колонка: значит, это и купили."""
-        if not spent:
-            return
-        same = {(o.name, o.is_trinket) for o in shop.offers if o.price == spent and not o.owned}
-        left = [name for name, _ in now.goals]
-        bought = [o for o in shop.offers if o.trinket and not o.is_trinket and not o.owned]
-        whole = {name for name, total in shop.totals.items() if total == spent and name not in left}
-        if len(whole) == 1:
-            target = whole.pop()
-            self.trinkets += [o.trinket for o in bought if o.goal == target]
-            self.assemble(target)
-        elif len(same) == 1:
-            name, is_trinket = same.pop()
-            if is_trinket:
-                return  # её запомнит экран вставки
-            self.trinkets += [o.trinket for o in bought if o.name == name and o.price == spent][:1]
-            if name in self.owned:
-                return
-            if any(offer.kind == "craft" and offer.name == name for offer in shop.offers):
-                self.assemble(name)
-                return
-            self.owned.append(name)
-            for target, parts in self.knowledge.parts.items():
-                if all(part in self.owned for part in parts) and target in shop.totals:
-                    self.assemble(target)
-                    break
+        """По потраченному узнаёт, что купили. За одно чтение бывает и несколько покупок подряд."""
+        for offer in find_purchase(spent, shop, now):
+            if offer.kind == "life" or offer.is_trinket:
+                continue  # примочку запомнит экран вставки
+            if offer.kind == "column":
+                self.trinkets += [o.trinket for o in shop.offers if o.goal == offer.name and o.trinket and not o.owned]
+                self.assemble(offer.name)
+                continue
+            if offer.trinket:
+                self.trinkets.append(offer.trinket)
+            if offer.kind == "craft":
+                self.assemble(offer.name)
+            elif offer.name not in self.owned:
+                self.owned.append(offer.name)
+                left = [name for name, _ in now.goals]
+                for target, parts in self.knowledge.parts.items():
+                    if target in shop.totals and target not in left and all(part in self.owned for part in parts):
+                        self.assemble(target)
+                        break
 
     def assemble(self, target):
         parts = self.knowledge.parts.get(target, [])
@@ -1488,6 +1577,13 @@ class App:
         parts = [offer for offer in screen.offers if offer.goal and not screen.free]
         have = {offer.name for offer in parts if offer.owned}
         missing = {offer.name for offer in parts if offer.price is not None} - have
+        if screen.gold is not None and screen.gold != self.counter.gold:
+            missing = set()  # покупка ещё не посчитана: сначала узнаем, что купили
+        # Детали снова в продаже, а были все: значит, предмет собрался, а не пропал.
+        ready = [target for target, needed in self.knowledge.parts.items() if missing.intersection(needed)
+                 and target not in screen.totals and all(part in self.owned for part in needed)]
+        if ready:
+            self.assemble(max(ready, key=lambda target: len(self.knowledge.parts[target])))
         self.owned = [item for item in self.owned if item not in missing]
         self.owned += [name for name in sorted(have) if name not in self.owned]
 
@@ -1568,7 +1664,7 @@ class App:
         if not self.owned:
             self.text(self.body, "Пока пусто. Покупки появятся сами, когда программа увидит инвентарь.", Look.DIM, 11,
                       wrap=self.WIDTH - 50).pack(anchor="w")
-        extra = {name: back for back, name in self.knowledge.spare(build, self.owned)}
+        extra = {name: back for back, name in self.knowledge.spare(hero, build, self.owned)}
         for name in self.owned:
             row = self.tk.Frame(self.body, bg=Look.WOOD)
             row.pack(fill="x", pady=(0, 4))
