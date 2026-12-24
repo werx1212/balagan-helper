@@ -7,6 +7,7 @@
 и не обращается к процессу игры.
 """
 import argparse
+import copy
 import difflib
 import itertools
 import json
@@ -18,7 +19,7 @@ import time
 from pathlib import Path
 
 from digits import Digits
-from slots import Icons, SouvenirIcons, backpack_scores, count_lives, has_discount, is_pinned, read_inventory, read_slots
+from slots import Icons, SouvenirIcons, backpack_scores, count_lives, has_discount, has_waiting_trinket, is_pinned, read_inventory, read_slots, read_sockets
 
 FOLDER = Path(__file__).resolve().parent
 CONFIG_FILE = FOLDER / "config.json"
@@ -34,6 +35,7 @@ AFTER_REROLL = 700       # столько золота должно остать
 SAVE_RATIO = 0.5         # не тратимся на товар, если он вдвое слабее того, на что копим
 DISCOUNT = 0.2           # значок «Скидка 20%»
 DISCOUNT_BONUS = 1.15    # во столько раз привлекательнее полезный предмет со скидкой
+WAIT_WEIGHT = 0.6        # примочка, которой пока некуда встать, ценится ниже
 WEAK_TRINKET = 8         # примочка слабее этого не стоит своей наценки
 TRINKET_MARKUP = {"обычная": 250, "необычная": 500, "редкая": 800}  # наценка за примочку на предмете, снято с лавки
 CURSE = 4                # штраф за жуткую примочку на предмете
@@ -351,6 +353,7 @@ class Offer:
         self.rarity = None        # у карточки «случайная примочка»
         self.foreign = False      # лежит в колонке, которая сборке не нужна
         self.outside = False      # сборке не нужен: только ради примочки или чтобы достроить начатое
+        self.place = None         # куда встанет отдельная примочка, см. trinket_place
         self.kind = "offer"       # "column": вся колонка сразу, "life": дополнительная жизнь
 
     @property
@@ -382,6 +385,8 @@ class Screen:
         self.slots = []        # предметы инвентаря на экране вставки
         self.inventory, self.cells = [], {}  # предметы списком и по местам
         self.backpack = {}     # {место: {предмет: сходство}} для занятых ячеек рюкзака
+        self.sockets = None    # {предмет: сколько пустых ячеек}, None если точки видны не у всех предметов
+        self.waiting = False   # купленная примочка ждёт справа от инвентаря
         self.unknown = None    # неузнанные места, None если инвентаря не видно
         self.covered = False   # лавку закрыла всплывающая подсказка
         self.souvenirs = []    # взятые сувениры, узнанные по значкам
@@ -402,7 +407,7 @@ class Screen:
     def key(self):
         slots = [(slot.name, slot.empty, slot.filled) for slot in self.slots]
         return (self.free, self.reroll, [offer.key for offer in self.offers], self.totals, self.lives, self.life_price,
-                self.inserting, slots, self.inventory, self.pinned, self.act)
+                self.inserting, slots, self.inventory, self.pinned, self.act, self.sockets, self.waiting)
 
 
 def last_number(text):
@@ -588,9 +593,58 @@ def read_screen(boxes, image, knowledge, digits, icons):
     if screen.hero:
         screen.cells, screen.unknown = read_inventory(image, icons)
         screen.inventory = list(screen.cells.values())
+        sockets = read_sockets(image, screen.cells)
+        if not screen.unknown and set(sockets) == {place for place in screen.cells if place[0] < 2}:
+            screen.sockets = {}
+            for place, empty in sockets.items():
+                name = screen.cells[place]
+                screen.sockets[name] = screen.sockets.get(name, 0) + empty
+        screen.waiting = has_waiting_trinket(image)
         screen.backpack = {place: backpack_scores(image, icons, place[1]) for place in screen.unknown or () if place[0] == 2}
     screen.offers.sort(key=lambda o: (o.box[0] // (200 * unit), o.box[1]))
     return screen
+
+
+def staying(knowledge, hero, build, name, filled=0):
+    """Насколько точно предмет останется до конца: (оценка, почему). При сборке примочки переходят в новый предмет."""
+    kept = {**build["items"], **build["boots"]}
+    if name in kept:
+        return 3, "он остаётся в сборке до конца"
+    targets = [item for item in kept if name in knowledge.all_parts(item)]
+    if targets:
+        return 2.5, f"из него соберётся {max(targets, key=kept.get)}, примочка сохранится"
+    if name and (name in knowledge.boots or any(name in knowledge.all_parts(boots) for boots in knowledge.boots)):
+        return 2, "ботинки останутся с тобой, при улучшении примочка сохранится"
+    if filled > 1:
+        return 1.5, "в него уже вложены примочки, такой предмет не продают"
+    if name in knowledge.wanted(hero, build):
+        return 1.2, "он может пойти в сборку"
+    return 1, "других подходящих ячеек нет"
+
+
+def next_item(knowledge, build, owned):
+    """Предмет сборки, который ещё предстоит собрать: в нём появятся новые ячейки."""
+    left = {item: share for item, share in {**build["boots"], **build["items"]}.items() if item not in owned}
+    return max(left, key=left.get, default=None)
+
+
+def free_places(knowledge, hero, build, screen):
+    """Предметы с пустыми ячейками, которые стоит занимать: от самых надёжных, по разу на каждую ячейку."""
+    rated = sorted(screen.sockets or {}, key=lambda item: -staying(knowledge, hero, build, item)[0])
+    return [item for item in rated if staying(knowledge, hero, build, item)[0] > 1 for _ in range(screen.sockets[item])]
+
+
+def trinket_place(knowledge, hero, build, screen, owned):
+    """Куда денется купленная примочка: ("now", предмет), ("wait", будущий предмет), ("none", None) или None, если ячеек не видно."""
+    if screen.sockets is None:
+        return None
+    free = free_places(knowledge, hero, build, screen)
+    if len(free) > screen.waiting:  # первую ячейку займёт та, что уже ждёт
+        return "now", free[screen.waiting]
+    future = next_item(knowledge, build, owned)
+    if screen.waiting or screen.last_shop or not future:
+        return "none", None
+    return "wait", future
 
 
 def judge(knowledge, hero, build, screen, owned):
@@ -631,6 +685,11 @@ def judge(knowledge, hero, build, screen, owned):
                 reasons.append("достроить начатое")
         if offer.trinket:
             bonus = knowledge.trinket_value(build, offer.trinket)
+            offer.place = trinket_place(knowledge, hero, build, screen, owned) if offer.is_trinket else None
+            if offer.place and offer.place[0] == "wait":
+                bonus = bonus * WAIT_WEIGHT if bonus >= LOOSE_VALUE else 0  # слабую ради ожидания не берём
+            elif offer.place and offer.place[0] == "none":
+                bonus = 0
             if offer.outside:
                 bonus *= knowledge.host_weight(offer, offer.price)
             value += bonus
@@ -662,7 +721,7 @@ def title(offer):
 def candidates(knowledge, hero, build, screen, owned, offers):
     """Всё, что можно купить: [(очки, товар, пояснение)]. Кроме отдельных товаров это колонка целиком и жизнь."""
     part = Screen()
-    part.offers = offers
+    part.offers, part.sockets, part.waiting, part.last_shop = offers, screen.sockets, screen.waiting, screen.last_shop
     rated = judge(knowledge, hero, build, part, owned)
     result = [(value, offer, note) for offer, (value, note) in zip(offers, rated)]
     values, wanted = knowledge.values(hero, build, owned), knowledge.wanted(hero, build)
@@ -698,6 +757,26 @@ def make_plan(knowledge, hero, build, gold, screen, owned, reroll_price, income)
     """Раскладывает всё золото: что купить по порядку, что закрепить, на что копить."""
     owned, offers, bought_life, steps, pins = list(owned), list(screen.offers), False, [], []
     wanted = knowledge.wanted(hero, build)
+    screen = copy.copy(screen)  # ячейки по ходу плана меняются
+    screen.sockets = None if screen.sockets is None else dict(screen.sockets)
+
+    def fill_sockets(offer):
+        """Как покупка меняет ячейки: у каждой детали своя, при сборке они складываются."""
+        if screen.sockets is None:
+            return
+        if offer.is_trinket:
+            state, item = offer.place or (None, None)
+            if state == "now":
+                screen.sockets[item] -= 1
+            elif state == "wait":
+                screen.waiting = True
+        elif offer.kind == "column":
+            parts = [o for o in offers if o.goal == offer.name]
+            screen.sockets[offer.name] = sum(screen.sockets.pop(o.name, 0) if o.owned else not o.trinket for o in parts)
+        elif offer.kind == "craft":
+            screen.sockets[offer.name] = sum(screen.sockets.pop(part, 0) for part in knowledge.parts.get(offer.name, []))
+        elif offer.kind == "offer" and not offer.trinket and offer.name not in knowledge.parts:
+            screen.sockets[offer.name] = 1
 
     def cheaper(offer):
         """Есть ли в лавке такая же вещь дешевле. С хорошей примочкой это уже другая вещь."""
@@ -790,6 +869,8 @@ def make_plan(knowledge, hero, build, gold, screen, owned, reroll_price, income)
         _, best, note = min(ready, key=lambda c: (-c[0], c[1].price))  # при равной пользе дешевле
         steps.append((best, note))
         gold -= best.price
+        best.place = best.place and tuple(best.place)
+        fill_sockets(best)
         if best.kind == "life":
             bought_life = True
         elif best.kind == "column":
@@ -827,7 +908,7 @@ def pin_name(pin, offer=None):
     return f"{pin} ради {offer.name}" if offer and offer.foreign else pin
 
 
-def advise_slot(knowledge, build, screen):
+def advise_slot(knowledge, hero, build, screen):
     """Куда вставить примочку: (совет, предмет из сетки или None)."""
     if not screen.inserting:
         return "Не разобрал примочку. Вставляй в предмет, который не продашь", None
@@ -835,33 +916,26 @@ def advise_slot(knowledge, build, screen):
     free = [slot for slot in screen.slots if slot.empty]
     if not free:
         return f"Пустых ячеек нет. Оставь примочку {ability} до новой детали", None
-    kept = {**build["items"], **build["boots"]}
 
-    def staying(slot):
-        """Насколько точно предмет останется до конца. При сборке примочки переходят в новый предмет."""
-        if slot.name in kept:
-            return 3, "он остаётся в сборке до конца"
-        targets = [item for item in kept if slot.name in knowledge.all_parts(item)]
-        if targets:
-            return 2.5, f"из него соберётся {max(targets, key=kept.get)}, примочка сохранится"
-        if slot.name and any(slot.name in knowledge.all_parts(boots) for boots in knowledge.boots):
-            return 2, "ботинки останутся с тобой, при улучшении примочка сохранится"
-        if slot.filled > 1:
-            return 1.5, "в него уже вложены примочки, такой предмет не продают"
-        return 1, "других подходящих ячеек нет"
+    def stay(slot):
+        return staying(knowledge, hero, build, slot.name, slot.filled)
 
+    future = next_item(knowledge, build, [slot.name for slot in screen.slots])
+    if (all(slot.name for slot in free) and max(stay(slot)[0] for slot in free) <= 1 and future and not screen.last_shop
+            and (ability in AMPLIFIERS or knowledge.trinket_value(build, screen.inserting) >= LOOSE_VALUE)):
+        return f"Пока не вставляй примочку {ability}: эти предметы сборке не нужны, подожди деталь для {future}", None
     if len(free) == 1:
         return f"Вставь примочку {ability} в {free[0].name or 'отмеченный предмет'}: в других предметах пустых ячеек нет", free[0]
     amplifier = ability in AMPLIFIERS
     useful = amplifier or knowledge.trinket_value(build, screen.inserting) >= MIN_VALUE
     if amplifier:
-        best = max(free, key=lambda slot: (slot.filled, staying(slot)[0]))
+        best = max(free, key=lambda slot: (slot.filled, stay(slot)[0]))
         reason = "она усиливает соседние примочки, а здесь их больше всего"
     elif useful:
-        best = max(free, key=lambda slot: (staying(slot)[0], slot.filled))
-        reason = staying(best)[1]
+        best = max(free, key=lambda slot: (stay(slot)[0], slot.filled))
+        reason = stay(best)[1]
     else:
-        best = min(free, key=lambda slot: (staying(slot)[0], slot.filled))
+        best = min(free, key=lambda slot: (stay(slot)[0], slot.filled))
         reason = "для сборки она слабая, хорошие ячейки прибереги"
     return f"Вставь примочку {ability} в {best.name or 'отмеченный предмет'}: {reason}", best
 
@@ -891,7 +965,7 @@ class Advice:
 
 def advise(knowledge, hero, build, gold, screen, owned, reroll_price, income=None):
     if screen.slots:
-        text, slot = advise_slot(knowledge, build, screen)
+        text, slot = advise_slot(knowledge, hero, build, screen)
         head, _, note = text.partition(": ")
         return Advice(text, [Step(head, note, slot.box if slot else None, "сюда")])
     rated = judge(knowledge, hero, build, screen, owned)
@@ -921,6 +995,25 @@ def advise(knowledge, hero, build, gold, screen, owned, reroll_price, income=Non
         lines.append(f"Купи {names[0]}" + (f", потом {', '.join(names[1:])}" if names[1:] else ""))
         steps = [Step(f"Купи {title(offer)}", f"{offer.price}{' со скидкой' if offer.discount else ''}, {note}",
                       offer.box, note, offer) for offer, note in plan.steps]
+    for step in steps:
+        offer = step.offer
+        if offer.is_trinket and offer.place:
+            state, item = offer.place
+            what = (f"Примочку {offer.name} вставь в {item}" if state == "now"
+                    else f"Примочку {offer.name} придержи: вставишь в деталь для {item}")
+            lines.append(what)
+            step.note += "; " + (f"вставь в {item}" if state == "now" else f"придержи до детали для {item}")
+    free = free_places(knowledge, hero, build, screen)
+    if screen.waiting and free:
+        lines.insert(0, f"Купленную примочку вставь в {free[0]}")
+        steps.insert(0, Step(f"Вставь купленную примочку в {free[0]}", "она лежит справа от инвентаря"))
+    if not any(offer.is_trinket for offer, _ in plan.steps):
+        for offer in screen.offers:
+            if (offer.is_trinket and offer.price and offer.price <= gold and offer.place and offer.place[0] == "none"
+                    and knowledge.trinket_value(build, offer.trinket) >= LOOSE_VALUE):
+                why = "одна уже ждёт свободной ячейки" if screen.waiting and not free else "ячейку займёт та, что уже куплена" if free else "вставить её некуда"
+                lines.append(f"Примочку {offer.name} не бери: {why}")
+                steps.append(Step(f"Не бери примочку {offer.name}", why))
     wanted = [offer for offer, _ in plan.steps] + [offer for _, offer in plan.pins] + [c[1] for c in plan.dear[:1]]
     busy = {part for goal in [offer.goal or (offer.name if offer.kind == "craft" else "") for offer in wanted]
             for part in knowledge.all_parts(goal)}  # пригодится для того, что советуем
@@ -1345,6 +1438,7 @@ class App:
         self.owned = []
         self.screen = Screen()
         self.shop, self.last_view, self.places = Screen(), None, {}
+        self.sockets = self.sockets_seen = (None, False)  # (пустые ячейки по предметам, ждёт ли примочка)
         self.waiting, self.waits = None, 0
         self.covered_gold = None  # золото на прошлом кадре, закрытом подсказкой
         self.income, self.shop_earned, self.fighting = None, 0, False
@@ -1508,6 +1602,7 @@ class App:
                 self.render()
             return  # лавка ещё открывается или прочиталась с ошибкой: ждём повторного чтения
         self.sync_owned(screen)
+        self.note_sockets(screen)
         self.knowledge.learn_recipes(screen)
         # Лавка меняется раньше, чем подтвердится новое золото, поэтому помним её вместе со старым.
         if screen.offers and (screen.free or self.counter.gold in (None, screen.gold)):
@@ -1539,6 +1634,18 @@ class App:
             self.change_hero()
             self.reset()
             self.hero_sure, self.other_hero = not screen.picking, (None, 0)
+
+    def note_sockets(self, screen):
+        """Пустым ячейкам верим после двух одинаковых чтений. Точки бывают не видны: тогда помним прежние."""
+        if screen.hero != self.hero.get():  # щёлкнули по союзнику, и внизу его предметы
+            screen.sockets, screen.waiting = None, False
+            return
+        seen, self.sockets_seen = self.sockets_seen, (screen.sockets, screen.waiting)
+        if screen.sockets is not None and seen == self.sockets_seen:
+            self.sockets = seen
+        names = {name for place, name in screen.cells.items() if place[0] < 2}
+        known = self.sockets[0] is not None and set(self.sockets[0]) == names
+        screen.sockets, screen.waiting = self.sockets if known else (None, False)
 
     def note_trinket(self, screen):
         """Запоминает примочку, когда просят выбрать ячейку. Один и тот же экран читается много раз."""
@@ -1728,6 +1835,7 @@ class App:
         self.owned, self.trinkets, self.act = [], [], 1
         self.hero_sure, self.other_hero = False, (None, 0)
         self.shop, self.last_view, self.places = Screen(), None, {}
+        self.sockets = self.sockets_seen = (None, False)  # (пустые ячейки по предметам, ждёт ли примочка)
         self.waiting, self.waits = None, 0
         self.income, self.shop_earned, self.fighting = None, 0, False
         self.counter = GoldCounter()

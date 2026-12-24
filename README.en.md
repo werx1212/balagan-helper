@@ -16,7 +16,7 @@ Some in-game terms on this page are our own translations, so the English version
 
 - In the shop, it says what to buy, pin, unpin or sell, what to save for, and whether to reroll the goods.
 - When Помятыш offers you a choice, it shows which souvenir or reward to take.
-- When you have a trinket to insert, it picks the item for it.
+- Watches the free trinket sockets in your items and tells you whether to insert a trinket now, keep it for a later item, or skip it.
 - It recognizes your hero and picks a build that fits what you already have. You can also choose the hero and build yourself.
 - It tracks your gold: how much you have, earned and spent.
 

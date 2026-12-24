@@ -136,6 +136,59 @@ def read_inventory(image, icons):
     return names, unknown
 
 
+DOTS = [(9, 51), (18, 46), (9, 41), (18, 36), (9, 31), (18, 26)]  # точки ячеек на картинке предмета, по порядку
+
+
+def read_dot(image, x, y, unit):
+    """Точка ячейки на предмете в инвентаре: "empty" (серая с белым бликом), "filled" (яркая цветная) или None."""
+    rows, columns = numpy.mgrid[-8:9, -8:9]
+    distance = numpy.hypot(columns, rows)
+    core, edge, glint = distance <= 2.6, (distance >= 4.6) & (distance <= 6.6), (
+        (distance >= 3.4) & (distance <= 5.6) & (columns >= 0) & (rows >= 0) & (columns + rows >= 4))
+    for dx in (0, 1, -1):
+        for dy in (1, 0, -1):
+            patch = crop(image, (x + dx - 8.5) * unit, (y + dy - 8.5) * unit, (x + dx + 8.5) * unit, (y + dy + 8.5) * unit)
+            if patch is None:
+                return None
+            patch = cv2.resize(patch, (17, 17), interpolation=cv2.INTER_AREA).astype(int)
+            middle = patch[core]
+            light, color, spread = middle.max(axis=1).mean(), numpy.ptp(middle, axis=1).mean(), middle.std(axis=0).mean()
+            if light > 215 and color > 165 and spread < 40 and (patch[edge].max(axis=1) < 110).mean() > 0.15:
+                return "filled"
+            if 35 < light < 85 and color < 16 and spread < 14 and patch[glint].min(axis=1).max() > 140:
+                return "empty"
+    return None
+
+
+def read_sockets(image, places):
+    """places: {(ряд, столбец): предмет} из read_inventory. Возвращает {место: сколько пустых ячеек}, где точки видны."""
+    height, width = image.shape[:2]
+    unit, result = height / 1440, {}
+    for row, column in places:
+        if row == 2:
+            continue  # в рюкзаке предмет не работает, и точки там мельче
+        states = []
+        for x, y in DOTS:
+            state = read_dot(image, width / 2 / unit + 197 + 88 * column + x, 1257 + 64 * row + y, unit)
+            if state is None:
+                break
+            states.append(state)
+        if states:
+            result[row, column] = states.count("empty")
+    return result
+
+
+def has_waiting_trinket(image):
+    """Лежит ли справа от инвентаря купленная, но не вставленная примочка: цветная шестерёнка."""
+    height, width = image.shape[:2]
+    unit = height / 1440
+    patch = crop(image, width / 2 + 475 * unit, 1289 * unit, width / 2 + 511 * unit, 1325 * unit)
+    if patch is None:
+        return False
+    patch = patch.astype(int)
+    return bool(((numpy.ptp(patch, axis=2) > 90) & (patch.max(axis=2) > 110)).mean() > 0.2)
+
+
 class SouvenirIcons:
     """Взятые сувениры видны только значками справа внизу. Значок запоминаем с карточки, где рядом есть название."""
     SIZE = 51           # сторона середины значка у надписи «Сувениры» при высоте 1440
