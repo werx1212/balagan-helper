@@ -44,7 +44,7 @@ Windows may warn you that the file came from the internet and its publisher is u
 
 Start the program, then the game. There is nothing else to set up: advice appears when you open the shop or talk to Помятыш.
 
-The helper has its own window next to the game. It shows your gold, the current build and the items you have bought. The buttons and the checkbox in it are in Russian:
+The helper has its own window next to the game. It shows your gold, the current build and the items you have bought. The buttons and checkboxes in it are in Russian:
 
 - «Топ сборок» lists the strongest builds across all heroes.
 - «Новый забег» starts over for a new run.
