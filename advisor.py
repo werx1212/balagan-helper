@@ -19,6 +19,7 @@ import time
 from pathlib import Path
 
 from digits import Digits
+from journal import Journal
 from slots import Icons, SouvenirIcons, backpack_scores, count_lives, has_discount, has_waiting_trinket, is_pinned, read_inventory, read_slots, read_sockets
 
 FOLDER = Path(__file__).resolve().parent
@@ -75,7 +76,7 @@ NEXT_SOUVENIRS = (50, 45, 40)  # следующие по популярност�
 OWN_COLUMN_BONUS = 5     # деталь в колонке нужного предмета лучше такой же в чужой: колонку можно закрепить
 SPARE_SOUVENIR = 30      # сувенир из советов редакции сайта для героя
 DEFAULT_CONFIG = {"hero": "Legion Commander", "build": None, "reroll_price": 75,
-                  "overlay": True, "auto": True}
+                  "overlay": True, "auto": True, "journal": False}
 
 
 # Модуль русского языка путает похожие буквы: ТООТН, ВИ6НТ. Возвращаем их в латиницу.
@@ -1434,6 +1435,7 @@ class App:
         self.tk = tk
         self.knowledge = Knowledge()
         self.config = load_config()
+        self.journal = Journal(on=self.config["journal"])
         self.counter = GoldCounter()
         self.owned = []
         self.screen = Screen()
@@ -1497,11 +1499,10 @@ class App:
         self.overlay_on = tk.BooleanVar(value=self.config["overlay"])
         if sys.platform == "win32":
             self.overlay = Overlay(tk, root)
-            tk.Checkbutton(root, text="Подсказки поверх игры", variable=self.overlay_on, command=self.toggle_overlay,
-                           bg=Look.WOOD, fg=Look.TEXT, selectcolor=Look.BOARD, activebackground=Look.WOOD,
-                           activeforeground=Look.BRASS, highlightthickness=2, highlightbackground=Look.WOOD,
-                           highlightcolor=Look.BRASS, font=(Look.font, 11), cursor="hand2",
-                           bd=0).pack(side="bottom", anchor="w", padx=12)
+            self.check("Подсказки поверх игры", self.overlay_on, self.toggle_overlay)
+        self.journal_on = tk.BooleanVar(value=self.config["journal"])
+        self.journal_box = self.check("Записывать забег в файл на этом компьютере",
+                                      self.journal_on, self.toggle_journal)
 
         self.list = tk.Canvas(root, bg=Look.WOOD, highlightthickness=0, width=self.WIDTH, height=200)
         scroll = ttk.Scrollbar(root, command=self.list.yview)
@@ -1517,6 +1518,15 @@ class App:
         self.scanner = threading.Thread(target=scan_loop, args=(self,), daemon=True)
         self.scanner.start()
         root.after(100, self.poll)
+
+    def check(self, text, variable, command):
+        box = self.tk.Checkbutton(self.root, text=text, variable=variable, command=command,
+                            bg=Look.WOOD, fg=Look.TEXT, selectcolor=Look.BOARD, activebackground=Look.WOOD,
+                            activeforeground=Look.BRASS, highlightthickness=2, highlightbackground=Look.WOOD,
+                            highlightcolor=Look.BRASS, font=(Look.font, 11), cursor="hand2",
+                            bd=0)
+        box.pack(side="bottom", anchor="w", padx=12)
+        return box
 
     def style_lists(self, ttk):
         style = ttk.Style(self.root)
@@ -1611,6 +1621,8 @@ class App:
         self.pick_build()
         if before != (self.status, self.counter.gold, screen.key, self.owned, self.hero.get(), self.build["name"]):
             self.render()
+        if self.shop is screen:
+            self.log(self.journal.shop(screen, self.state(), self.advice.text))
         self.draw_overlay()
 
     def watch_hero(self, screen):
@@ -1678,7 +1690,10 @@ class App:
 
     def note_purchase(self, spent, shop, now):
         """По потраченному узнаёт, что купили. За одно чтение бывает и несколько покупок подряд."""
-        for offer in find_purchase(spent, shop, now):
+        found = find_purchase(spent, shop, now)
+        if spent > 0:
+            self.log(self.journal.write("buy", spent=spent, items=[offer.name for offer in found], **self.state()))
+        for offer in found:
             if offer.kind == "life" or offer.is_trinket:
                 continue  # примочку запомнит экран вставки
             if offer.kind == "column":
@@ -1696,6 +1711,25 @@ class App:
                     if target in shop.totals and target not in left and all(part in self.owned for part in parts):
                         self.assemble(target)
                         break
+
+    def state(self):
+        """Что записываем о забеге. Ников и снимков здесь нет."""
+        return {"hero": self.hero.get(), "build": self.build["name"], "act": self.act, "gold": self.counter.gold,
+                "owned": list(self.owned), "trinkets": list(self.trinkets)}
+
+    def end_journal(self):
+        end = {key: value for key, value in self.state().items() if key not in ("hero", "build")}  # герой мог уже смениться
+        self.journal.end({**end, "lives": self.shop.lives})
+
+    def log(self, saved):
+        if not saved:  # диск полон или файл занят: снимаем галочку, чтобы это было видно
+            self.journal_on.set(False)
+            self.journal_box.config(text="Не получилось записать в history.jsonl")
+            self.toggle_journal()
+
+    def toggle_journal(self):
+        self.config["journal"] = self.journal.on = self.journal_on.get()
+        self.save_config()
 
     def assemble(self, target):
         parts = self.knowledge.parts.get(target, [])
@@ -1832,6 +1866,7 @@ class App:
         self.render()
 
     def reset(self):
+        self.end_journal()
         self.owned, self.trinkets, self.act = [], [], 1
         self.hero_sure, self.other_hero = False, (None, 0)
         self.shop, self.last_view, self.places = Screen(), None, {}
@@ -1905,6 +1940,7 @@ class App:
 
     def close(self):
         self.stopped.set()
+        self.end_journal()
         self.root.destroy()
         self.scanner.join(timeout=5)  # дать распознаванию закончить кадр
 

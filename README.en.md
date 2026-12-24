@@ -50,6 +50,8 @@ The helper has its own window next to the game. It shows your gold, the current 
 - «Новый забег» starts over for a new run.
 - «Подсказки поверх игры» turns the hints on top of the game on and off. With them off, the advice stays in the window.
 
+The checkbox «Записывать забег в файл на этом компьютере» (record the run to a file on this computer) is off at first. If you turn it on, the program adds what the shop offered, what you bought and what it advised to `history.jsonl` in its own folder. These records can be used later to improve the advice. It is plain text with no screenshots or nicknames, and the program never sends it anywhere. You can delete the file at any time.
+
 ## If something doesn't work
 
 The program says «Жду окно Dota 2» (waiting for the Dota 2 window). The game has to be open and in front of other windows, and the display mode has to be borderless window.
@@ -89,6 +91,7 @@ python advisor.py --image tests/shop_real.jpg
 
 - `advisor.py`: the window, screen reading and advice.
 - `digits.py`, `slots.py`: recognition of prices and item pictures.
+- `journal.py`: records runs to a file when that is turned on.
 - `data.json`: heroes, builds, recipes and prices. `update_data.py` updates part of this data.
 - `tests`: pictures from the game for checking.
 - `experiments/lua-bridge`: a separate unfinished experiment with bots in a local lobby, using the official Dota 2 bot API. The helper doesn't use it.
