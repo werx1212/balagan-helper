@@ -32,7 +32,7 @@ You don't need to know how to program.
 
 ## How to start it
 
-1. [Download the program](https://github.com/werx1212/balagan-helper/archive/refs/heads/main.zip).
+1. [Download the program](https://github.com/werx1212/dota2-midway-of-madness-helper/archive/refs/heads/main.zip).
 2. Unpack it: right-click the file and choose "Extract All". The program will not start from inside the archive.
 3. Open the unpacked folder and double-click `start.bat` (Windows may show it as just `start`).
 
@@ -58,7 +58,7 @@ The program says «В Windows нет распознавания русского
 
 The libraries didn't install («Библиотеки не установились»). Check your internet connection and open `start.bat` again.
 
-The advice looks odd or something is missing. Write in [Issues](https://github.com/werx1212/balagan-helper/issues) and attach a screenshot of the shop. It's a good idea to cover your nickname first.
+The advice looks odd or something is missing. Write in [Issues](https://github.com/werx1212/dota2-midway-of-madness-helper/issues) and attach a screenshot of the shop. It's a good idea to cover your nickname first.
 
 ## Is this a cheat?
 
