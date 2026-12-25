@@ -71,6 +71,7 @@ INCOME_SPREAD = 1.5      # доход за босса или пропущенн�
 USELESS_HOST = 0.5
 MAIN_TRINKET_WEIGHT = 0.8  # но примочка на способность, на которой держится сборка, важнее детали
 GENERAL_WEIGHT = 0.5     # предмет популярен на герое, но не входит в выбранную сборку
+NOTED_WINS = 10          # с такой поправки по победам говорим о ней в пояснении
 SOUVENIR_VALUE = 60      # сувенир, на котором держится сборка
 NEXT_SOUVENIRS = (50, 45, 40)  # следующие по популярности сувениры сборки
 OWN_COLUMN_BONUS = 5     # деталь в колонке нужного предмета лучше такой же в чужой: колонку можно закрепить
@@ -137,6 +138,7 @@ class Knowledge:
         self.heroes, self.parts, self.prices = data["heroes"], data["parts"], data["prices"]
         self.souvenir_prices = data["souvenir_prices"]
         self.costs, self.recipe_costs = data["costs"], data["recipe_costs"]
+        self.item_wins = data.get("item_wins", {})  # поправки по победам, считает train_items.py
         self.boots = {name for hero in self.heroes.values() for source in (hero, *hero["builds"])
                       for name in source["boots"]} | {"Power Treads", "Phase Boots", "Arcane Boots", "Tranquil Boots"}
         items = set(self.parts) | set(self.prices) | set(self.souvenir_prices) | set(data["item_names"])
@@ -209,14 +211,16 @@ class Knowledge:
         return result
 
     def targets(self, hero_name, build, owned):
-        """К чему идём: {предмет: доля забегов}."""
+        """К чему идём: {предмет: доля забегов с поправкой на то, как часто с ним побеждают}."""
         hero = self.heroes[hero_name]
         targets = {item: share * GENERAL_WEIGHT for item, share in hero["items"].items()}
         targets.update(build["items"])
-        targets.update(self.souvenirs(hero_name, build))
         all_boots = {**hero["boots"], **build["boots"]}
         if not any(item in all_boots for item in owned):
             targets.update(all_boots)  # ботинки от сборки почти не зависят
+        for item, share in targets.items():  # больше чем вдвое не поднимаем: редкий предмет герою может не подходить
+            targets[item] = max(share + min(self.item_wins.get(item, 0), share), 0)
+        targets.update(self.souvenirs(hero_name, build))
         return targets
 
     def build_values(self, hero_name, build, owned):
@@ -679,7 +683,10 @@ def judge(knowledge, hero, build, screen, owned):
             elif target != offer.name:
                 reasons.append(f"деталь для {target}")
             elif offer.name in build["items"] or offer.name in build["boots"]:
-                reasons.append(f"в сборке у {value:.0f} % игроков")
+                share = build["items"].get(offer.name) or build["boots"][offer.name]
+                wins = knowledge.item_wins.get(offer.name, 0)
+                reasons.append(f"в сборке у {share:.0f} % игроков"
+                               + (", с ним чаще побеждают" if wins >= NOTED_WINS else ", но с ним реже побеждают" if wins <= -NOTED_WINS else ""))
             elif offer.name in knowledge.heroes[hero]["items"]:
                 reasons.append("запасной вариант")
             else:

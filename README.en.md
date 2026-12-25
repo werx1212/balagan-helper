@@ -70,7 +70,7 @@ Still, the program is unofficial. Valve has not reviewed or approved it, so usin
 
 ## How far to trust it
 
-The statistics come from [battlepass.ru](https://battlepass.ru) (in Russian) and were collected on December 21–23, 2026. New patches may make them outdated. Some values, such as how much an extra life is worth, are our own guesses, so treat the advice as a hint and not as the only right move.
+The statistics come from [battlepass.ru](https://battlepass.ru) (in Russian) and were collected on December 21–23, 2026. Item ratings are adjusted using 5,387 runs from [OpenDota](https://www.opendota.com) that reached the final fight: items that win more often rank higher. New patches may make them outdated. Some values, such as how much an extra life is worth, are our own guesses, so treat the advice as a hint and not as the only right move.
 
 The program was tested in runs as Gyrocopter and Mars on a 2560x1440 screen. For 1920x1080 and 4K, only resized pictures were tried, and at 1600x900 some goods and prices are missed.
 
@@ -93,6 +93,7 @@ python advisor.py --image tests/shop_real.jpg
 - `digits.py`, `slots.py`: recognition of prices and item pictures.
 - `journal.py`: records runs to a file when that is turned on.
 - `data.json`: heroes, builds, recipes and prices. `update_data.py` updates part of this data.
+- `collect_matches.py`, `train_items.py`: collect runs from OpenDota and work out the win-based item adjustments. `opendota_ids.json` maps hero and item ids to names.
 - `tests`: pictures from the game for checking.
 - `experiments/lua-bridge`: a separate unfinished experiment with bots in a local lobby, using the official Dota 2 bot API. The helper doesn't use it.
 
