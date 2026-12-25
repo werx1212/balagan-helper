@@ -18,7 +18,7 @@ FOLDER = Path(__file__).resolve().parent
 DATA_FILE = FOLDER / "data.json"
 MIN_COUNT = 30     # предмет, который встретился реже, не оцениваем
 PENALTY = 10       # сила сглаживания: чем больше, тем ближе поправки к нулю
-WIN_POINTS = 200   # во сколько очков переводим единицу влияния на логарифм шансов
+WIN_POINTS = 100   # во сколько очков переводим единицу влияния на логарифм шансов
 FOLDS = 5
 
 
@@ -75,12 +75,16 @@ class Runs:
         advised = {item for hero in knowledge.heroes.values() for source in (hero, *hero["builds"])
                    for item in (*source["items"], *source["boots"])}
         points = {item: value for item, value in zip(self.items, weights) if item in advised}
-        # Готовый предмет почти всегда лучше детали, поэтому сравниваем готовые между собой.
         counts = {item: self.item_table[rows, self.items.index(item)].sum() for item in points if item not in parts}
-        usual = sum(points[item] * count for item, count in counts.items()) / sum(counts.values())
+
+        def usual(boots):
+            """Обычная оценка готового предмета. Обувь нужна каждому и одна, поэтому её сравниваем только с обувью."""
+            same = {item: count for item, count in counts.items() if (item in knowledge.boots) == boots}
+            return sum(points[item] * count for item, count in same.items()) / sum(same.values())
+        averages = {boots: usual(boots) for boots in (True, False)}
+        result = {item: round(value - averages[item in knowledge.boots]) for item, value in points.items()}
         # Деталь в финале значит, что предмет не успели собрать. Это не повод считать её плохой.
-        return {item: round(value - usual) for item, value in points.items()
-                if round(value - usual) and not (value < usual and item in parts)}
+        return {item: value for item, value in result.items() if value and not (value < 0 and item in parts)}
 
     def build_scores(self, knowledge):
         """Сколько очков дают советы предметам команды и сколько там нужных предметов.
