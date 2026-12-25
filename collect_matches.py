@@ -5,6 +5,7 @@
 """
 import argparse
 import hashlib
+import http.client
 import json
 import random
 import time
@@ -14,6 +15,8 @@ import urllib.request
 API = "https://api.opendota.com/api"
 EVENT_MODE, EVENT_LOBBY = 19, 12
 FINAL_DURATION = 36 * 60   # до этой минуты никто не побеждает: такие забеги не дошли до финала
+MINUTE_WAIT = 65           # столько секунд ждём, если кончился минутный лимит
+MINUTE_TRIES = 5           # и столько раз подряд, потом останавливаемся
 PAUSE = 1.1                # без ключа OpenDota разрешает 60 запросов в минуту
 RESERVE = 20               # столько запросов дневного лимита не трогаем
 MATCHES_PER_DAY = 2_000_000  # примерно столько номеров матчей Dota 2 раздаёт за сутки
@@ -25,7 +28,7 @@ class LimitReached(Exception):
 
 class Client:
     def __init__(self, calls):
-        self.calls, self.next_time = calls, 0
+        self.calls, self.next_time, self.waits = calls, 0, 0
 
     def get(self, path):
         if self.calls <= 0:
@@ -38,12 +41,18 @@ class Client:
             with urllib.request.urlopen(request, timeout=30) as response:
                 if int(response.headers.get("x-rate-limit-remaining-day", RESERVE + 1)) <= RESERVE:
                     self.calls = 0
+                self.waits = 0
                 return json.load(response)
         except urllib.error.HTTPError as error:
             if error.code == 429:
-                raise LimitReached("OpenDota ответил, что лимит исчерпан") from error
+                self.waits += 1
+                if int(error.headers.get("x-rate-limit-remaining-day") or 0) <= RESERVE or self.waits > MINUTE_TRIES:
+                    raise LimitReached("OpenDota ответил, что лимит исчерпан") from error
+                print("Минутный лимит, жду", flush=True)
+                self.next_time = time.monotonic() + MINUTE_WAIT
+                return self.get(path)
             print(f"{path}: ошибка {error.code}, пропускаю", flush=True)
-        except (urllib.error.URLError, TimeoutError) as error:
+        except (OSError, http.client.HTTPException, json.JSONDecodeError) as error:
             print(f"{path}: {error}, пропускаю", flush=True)
         return None
 
